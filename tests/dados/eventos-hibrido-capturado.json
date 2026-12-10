@@ -1,0 +1,5746 @@
+[
+ {
+  "registro": 3962,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1787559822.0,
+  "inserts": [
+   "2026-08-24T08:23:42.6648850Z",
+   "2026-08-24T08:23:42.6640747Z",
+   "0",
+   "1",
+   "\\Device\\HarddiskVolume5\\Windows\\System32\\svchost.exe",
+   "11108",
+   "2026-08-24T05:23:42.6648850Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 21646,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1787648524.0,
+  "inserts": [
+   "2026-08-25T09:02:04.7462400Z",
+   "2026-08-25T09:02:04.7461489Z",
+   "0",
+   "1",
+   "\\Device\\HarddiskVolume5\\Windows\\System32\\svchost.exe",
+   "18760",
+   "2026-08-25T06:02:04.7462400Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 23677,
+  "id": 6006,
+  "origem": "EventLog",
+  "quando": 1787658835.0,
+  "inserts": null
+ },
+ {
+  "registro": 23689,
+  "id": 6005,
+  "origem": "EventLog",
+  "quando": 1787658868.0,
+  "inserts": null
+ },
+ {
+  "registro": 23693,
+  "id": 109,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1787658840.0,
+  "inserts": [
+   "5",
+   "0",
+   "5"
+  ]
+ },
+ {
+  "registro": 23695,
+  "id": 13,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1787658841.0,
+  "inserts": [
+   "2026-08-25T11:54:01.8377983Z"
+  ]
+ },
+ {
+  "registro": 23696,
+  "id": 12,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1787658854.0,
+  "inserts": [
+   "10",
+   "0",
+   "26100",
+   "9168",
+   "0",
+   "0",
+   "2026-08-25T11:54:14.5000000Z"
+  ]
+ },
+ {
+  "registro": 23704,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1787658854.0,
+  "inserts": [
+   "0",
+   " NOEXECUTE=OPTIN  HYPERVISORLAUNCHTYPE=AUTO  FVEBOOT=2666496"
+  ]
+ },
+ {
+  "registro": 24018,
+  "id": 6006,
+  "origem": "EventLog",
+  "quando": 1787702145.0,
+  "inserts": null
+ },
+ {
+  "registro": 24029,
+  "id": 6005,
+  "origem": "EventLog",
+  "quando": 1787702173.0,
+  "inserts": null
+ },
+ {
+  "registro": 24033,
+  "id": 109,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1787702146.0,
+  "inserts": [
+   "5",
+   "0",
+   "5"
+  ]
+ },
+ {
+  "registro": 24035,
+  "id": 13,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1787702147.0,
+  "inserts": [
+   "2026-08-25T23:55:47.7331430Z"
+  ]
+ },
+ {
+  "registro": 24036,
+  "id": 12,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1787702160.0,
+  "inserts": [
+   "10",
+   "0",
+   "26100",
+   "9168",
+   "0",
+   "0",
+   "2026-08-25T23:56:00.5000000Z"
+  ]
+ },
+ {
+  "registro": 24044,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1787702160.0,
+  "inserts": [
+   "0",
+   " NOEXECUTE=OPTIN  HYPERVISORLAUNCHTYPE=AUTO  FVEBOOT=2666496"
+  ]
+ },
+ {
+  "registro": 24214,
+  "id": 42,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1787715600.0,
+  "inserts": [
+   "6",
+   "5",
+   "4",
+   "0",
+   "1"
+  ]
+ },
+ {
+  "registro": 24217,
+  "id": 107,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1787715613.0,
+  "inserts": [
+   "6",
+   "5",
+   "5",
+   "1601-01-01T00:00:00.0000000Z",
+   "1601-01-01T00:00:00.0000000Z",
+   "0",
+   "0"
+  ]
+ },
+ {
+  "registro": 24218,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1787736212.0,
+  "inserts": [
+   "2026-08-26T09:23:32.5000000Z",
+   "2026-08-26T03:40:13.7992977Z",
+   "20598700",
+   "2",
+   "",
+   "4",
+   "2026-08-26T06:23:32.5000000Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 24226,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1787736213.0,
+  "inserts": [
+   "1",
+   "?"
+  ]
+ },
+ {
+  "registro": 24232,
+  "id": 1,
+  "origem": "Microsoft-Windows-Power-Troubleshooter",
+  "quando": 1787736215.0,
+  "inserts": [
+   "2026-08-26T03:39:56.2784654Z",
+   "2026-08-26T09:23:33.9816992Z",
+   "15694",
+   "1481",
+   "1418",
+   "10280",
+   "1760",
+   "2381",
+   "379040",
+   "1979728129",
+   "6",
+   "5",
+   "0",
+   "0",
+   "",
+   "0",
+   "0",
+   "0",
+   "",
+   "",
+   "94"
+  ]
+ },
+ {
+  "registro": 24324,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1787820064.0,
+  "inserts": [
+   "2026-08-27T08:41:04.5616224Z",
+   "2026-08-27T08:41:03.1996177Z",
+   "1362",
+   "1",
+   "\\Device\\HarddiskVolume5\\Windows\\System32\\svchost.exe",
+   "21688",
+   "2026-08-27T05:41:04.5616224Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 24327,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1787820064.0,
+  "inserts": [
+   "2026-08-27T08:41:04.5631662Z",
+   "2026-08-27T08:41:04.5624156Z",
+   "0",
+   "1",
+   "\\Device\\HarddiskVolume5\\Windows\\System32\\svchost.exe",
+   "21688",
+   "2026-08-27T05:41:04.5631662Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 24329,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1787820064.0,
+  "inserts": [
+   "2026-08-27T08:41:04.5637351Z",
+   "2026-08-27T08:41:04.5633906Z",
+   "0",
+   "1",
+   "\\Device\\HarddiskVolume5\\Windows\\System32\\svchost.exe",
+   "21688",
+   "2026-08-27T05:41:04.5637351Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 24351,
+  "id": 42,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1787823795.0,
+  "inserts": [
+   "6",
+   "5",
+   "4",
+   "0",
+   "2"
+  ]
+ },
+ {
+  "registro": 24357,
+  "id": 107,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1787823799.0,
+  "inserts": [
+   "6",
+   "5",
+   "5",
+   "1601-01-01T00:00:00.0000000Z",
+   "1601-01-01T00:00:00.0000000Z",
+   "0",
+   "0"
+  ]
+ },
+ {
+  "registro": 24358,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1787823831.0,
+  "inserts": [
+   "2026-08-27T09:43:51.5000000Z",
+   "2026-08-27T09:43:19.3953901Z",
+   "32104",
+   "2",
+   "",
+   "4",
+   "2026-08-27T06:43:51.5000000Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 24363,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1787823832.0,
+  "inserts": [
+   "1",
+   "?"
+  ]
+ },
+ {
+  "registro": 24369,
+  "id": 1,
+  "origem": "Microsoft-Windows-Power-Troubleshooter",
+  "quando": 1787823834.0,
+  "inserts": [
+   "2026-08-27T09:43:15.4043724Z",
+   "2026-08-27T09:43:52.9815977Z",
+   "1396",
+   "1481",
+   "1416",
+   "10267",
+   "1921",
+   "2808",
+   "446353",
+   "1979728129",
+   "6",
+   "5",
+   "0",
+   "0",
+   "",
+   "0",
+   "0",
+   "0",
+   "",
+   "",
+   "87"
+  ]
+ },
+ {
+  "registro": 24518,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1787903722.0,
+  "inserts": [
+   "2026-08-28T07:55:22.7570607Z",
+   "2026-08-28T07:55:22.7565493Z",
+   "0",
+   "1",
+   "\\Device\\HarddiskVolume5\\Windows\\System32\\svchost.exe",
+   "14952",
+   "2026-08-28T04:55:22.7570607Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 24663,
+  "id": 42,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1787954765.0,
+  "inserts": [
+   "6",
+   "5",
+   "4",
+   "0",
+   "3"
+  ]
+ },
+ {
+  "registro": 24664,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1787954770.0,
+  "inserts": [
+   "2026-08-28T22:06:09.5000000Z",
+   "2026-08-28T22:06:10.8179232Z",
+   "-1317",
+   "2",
+   "",
+   "4",
+   "2026-08-28T19:06:09.5000000Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 24675,
+  "id": 107,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1787954774.0,
+  "inserts": [
+   "6",
+   "5",
+   "5",
+   "1601-01-01T00:00:00.0000000Z",
+   "1601-01-01T00:00:00.0000000Z",
+   "0",
+   "0"
+  ]
+ },
+ {
+  "registro": 24676,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1787996441.0,
+  "inserts": [
+   "2026-08-29T09:40:41.5000000Z",
+   "2026-08-28T22:06:14.8978605Z",
+   "41666602",
+   "2",
+   "",
+   "4",
+   "2026-08-29T06:40:41.5000000Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 24679,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1787996442.0,
+  "inserts": [
+   "1",
+   "?"
+  ]
+ },
+ {
+  "registro": 24705,
+  "id": 1,
+  "origem": "Microsoft-Windows-Power-Troubleshooter",
+  "quando": 1787996443.0,
+  "inserts": [
+   "2026-08-28T22:06:05.7643012Z",
+   "2026-08-29T09:40:42.8844788Z",
+   "5057",
+   "1384",
+   "1379",
+   "11519",
+   "4644",
+   "5623",
+   "952620",
+   "1979728141",
+   "6",
+   "5",
+   "0",
+   "0",
+   "",
+   "0",
+   "0",
+   "0",
+   "",
+   "",
+   "88"
+  ]
+ },
+ {
+  "registro": 24761,
+  "id": 6006,
+  "origem": "EventLog",
+  "quando": 1788018057.0,
+  "inserts": null
+ },
+ {
+  "registro": 24772,
+  "id": 6005,
+  "origem": "EventLog",
+  "quando": 1788024360.0,
+  "inserts": null
+ },
+ {
+  "registro": 24776,
+  "id": 109,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1788018059.0,
+  "inserts": [
+   "5",
+   "0",
+   "5"
+  ]
+ },
+ {
+  "registro": 24778,
+  "id": 13,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1788018060.0,
+  "inserts": [
+   "2026-08-29T15:41:00.0598462Z"
+  ]
+ },
+ {
+  "registro": 24779,
+  "id": 12,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1788024347.0,
+  "inserts": [
+   "10",
+   "0",
+   "26100",
+   "9168",
+   "0",
+   "0",
+   "2026-08-29T17:25:47.5000000Z"
+  ]
+ },
+ {
+  "registro": 24787,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1788024347.0,
+  "inserts": [
+   "0",
+   " NOEXECUTE=OPTIN  HYPERVISORLAUNCHTYPE=AUTO  FVEBOOT=2666496"
+  ]
+ },
+ {
+  "registro": 25030,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1788074245.0,
+  "inserts": [
+   "2026-08-30T07:17:25.7907105Z",
+   "2026-08-30T07:17:25.7907641Z",
+   "0",
+   "1",
+   "\\Device\\HarddiskVolume5\\Windows\\System32\\svchost.exe",
+   "20376",
+   "2026-08-30T04:17:25.7907105Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 25127,
+  "id": 42,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1788124176.0,
+  "inserts": [
+   "6",
+   "5",
+   "4",
+   "0",
+   "1"
+  ]
+ },
+ {
+  "registro": 25137,
+  "id": 107,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1788124179.0,
+  "inserts": [
+   "6",
+   "5",
+   "5",
+   "1601-01-01T00:00:00.0000000Z",
+   "1601-01-01T00:00:00.0000000Z",
+   "0",
+   "0"
+  ]
+ },
+ {
+  "registro": 25138,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1788167580.0,
+  "inserts": [
+   "2026-08-31T09:13:00.5000000Z",
+   "2026-08-30T21:09:39.5142310Z",
+   "43400985",
+   "2",
+   "",
+   "4",
+   "2026-08-31T06:13:00.5000000Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 25141,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1788167581.0,
+  "inserts": [
+   "1",
+   "?"
+  ]
+ },
+ {
+  "registro": 25152,
+  "id": 1,
+  "origem": "Microsoft-Windows-Power-Troubleshooter",
+  "quando": 1788167582.0,
+  "inserts": [
+   "2026-08-30T21:09:31.9011311Z",
+   "2026-08-31T09:13:01.9340921Z",
+   "5548",
+   "1433",
+   "1430",
+   "10581",
+   "2009",
+   "2906",
+   "464345",
+   "1979728129",
+   "6",
+   "5",
+   "0",
+   "0",
+   "",
+   "0",
+   "0",
+   "0",
+   "",
+   "",
+   "83"
+  ]
+ },
+ {
+  "registro": 25201,
+  "id": 6006,
+  "origem": "EventLog",
+  "quando": 1788169572.0,
+  "inserts": null
+ },
+ {
+  "registro": 25213,
+  "id": 6005,
+  "origem": "EventLog",
+  "quando": 1788169601.0,
+  "inserts": null
+ },
+ {
+  "registro": 25217,
+  "id": 109,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1788169573.0,
+  "inserts": [
+   "5",
+   "0",
+   "5"
+  ]
+ },
+ {
+  "registro": 25219,
+  "id": 13,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1788169574.0,
+  "inserts": [
+   "2026-08-31T09:46:14.3161164Z"
+  ]
+ },
+ {
+  "registro": 25220,
+  "id": 12,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1788169587.0,
+  "inserts": [
+   "10",
+   "0",
+   "26100",
+   "9168",
+   "0",
+   "0",
+   "2026-08-31T09:46:27.5000000Z"
+  ]
+ },
+ {
+  "registro": 25228,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1788169587.0,
+  "inserts": [
+   "0",
+   " NOEXECUTE=OPTIN  HYPERVISORLAUNCHTYPE=AUTO  FVEBOOT=2666496"
+  ]
+ },
+ {
+  "registro": 25486,
+  "id": 42,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1788240941.0,
+  "inserts": [
+   "6",
+   "5",
+   "4",
+   "0",
+   "1"
+  ]
+ },
+ {
+  "registro": 25487,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1788240944.0,
+  "inserts": [
+   "2026-09-01T05:35:42.5000000Z",
+   "2026-09-01T05:35:44.2649303Z",
+   "-1764",
+   "2",
+   "",
+   "4",
+   "2026-09-01T02:35:42.5000000Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 25492,
+  "id": 107,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1788240946.0,
+  "inserts": [
+   "6",
+   "5",
+   "5",
+   "1601-01-01T00:00:00.0000000Z",
+   "1601-01-01T00:00:00.0000000Z",
+   "0",
+   "0"
+  ]
+ },
+ {
+  "registro": 25493,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1788256500.0,
+  "inserts": [
+   "2026-09-01T09:55:00.5000000Z",
+   "2026-09-01T05:35:46.2532514Z",
+   "15554246",
+   "2",
+   "",
+   "4",
+   "2026-09-01T06:55:00.5000000Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 25496,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1788256501.0,
+  "inserts": [
+   "1",
+   "?"
+  ]
+ },
+ {
+  "registro": 25506,
+  "id": 1,
+  "origem": "Microsoft-Windows-Power-Troubleshooter",
+  "quando": 1788256503.0,
+  "inserts": [
+   "2026-09-01T05:35:41.3639540Z",
+   "2026-09-01T09:55:01.9349035Z",
+   "2900",
+   "1434",
+   "1430",
+   "15586",
+   "2021",
+   "2845",
+   "460762",
+   "1979728129",
+   "6",
+   "5",
+   "0",
+   "0",
+   "",
+   "0",
+   "0",
+   "0",
+   "",
+   "",
+   "70"
+  ]
+ },
+ {
+  "registro": 25522,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1788256562.0,
+  "inserts": [
+   "2026-09-01T09:56:02.1347907Z",
+   "2026-09-01T09:55:59.5507415Z",
+   "2584",
+   "1",
+   "\\Device\\HarddiskVolume5\\Windows\\System32\\svchost.exe",
+   "2552",
+   "2026-09-01T06:56:02.1347907Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 25525,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1788256562.0,
+  "inserts": [
+   "2026-09-01T09:56:02.1364118Z",
+   "2026-09-01T09:56:02.1364069Z",
+   "0",
+   "1",
+   "\\Device\\HarddiskVolume5\\Windows\\System32\\svchost.exe",
+   "2552",
+   "2026-09-01T06:56:02.1364118Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 25527,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1788256562.0,
+  "inserts": [
+   "2026-09-01T09:56:02.1377082Z",
+   "2026-09-01T09:56:02.1373729Z",
+   "0",
+   "1",
+   "\\Device\\HarddiskVolume5\\Windows\\System32\\svchost.exe",
+   "2552",
+   "2026-09-01T06:56:02.1377082Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 25604,
+  "id": 6006,
+  "origem": "EventLog",
+  "quando": 1788291139.0,
+  "inserts": null
+ },
+ {
+  "registro": 25614,
+  "id": 6005,
+  "origem": "EventLog",
+  "quando": 1788291174.0,
+  "inserts": null
+ },
+ {
+  "registro": 25618,
+  "id": 109,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1788291144.0,
+  "inserts": [
+   "5",
+   "0",
+   "5"
+  ]
+ },
+ {
+  "registro": 25620,
+  "id": 13,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1788291146.0,
+  "inserts": [
+   "2026-09-01T19:32:26.1961098Z"
+  ]
+ },
+ {
+  "registro": 25621,
+  "id": 12,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1788291159.0,
+  "inserts": [
+   "10",
+   "0",
+   "26100",
+   "9168",
+   "0",
+   "0",
+   "2026-09-01T19:32:39.5000000Z"
+  ]
+ },
+ {
+  "registro": 25629,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1788291159.0,
+  "inserts": [
+   "0",
+   " NOEXECUTE=OPTIN  HYPERVISORLAUNCHTYPE=AUTO  FVEBOOT=2666496"
+  ]
+ },
+ {
+  "registro": 25857,
+  "id": 42,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1788315097.0,
+  "inserts": [
+   "6",
+   "5",
+   "4",
+   "0",
+   "1"
+  ]
+ },
+ {
+  "registro": 25863,
+  "id": 107,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1788315105.0,
+  "inserts": [
+   "6",
+   "5",
+   "5",
+   "1601-01-01T00:00:00.0000000Z",
+   "1601-01-01T00:00:00.0000000Z",
+   "0",
+   "0"
+  ]
+ },
+ {
+  "registro": 25864,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1788339509.0,
+  "inserts": [
+   "2026-09-02T08:58:29.5000000Z",
+   "2026-09-02T02:11:45.8242322Z",
+   "24403675",
+   "2",
+   "",
+   "4",
+   "2026-09-02T05:58:29.5000000Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 25871,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1788339510.0,
+  "inserts": [
+   "1",
+   "?"
+  ]
+ },
+ {
+  "registro": 25882,
+  "id": 1,
+  "origem": "Microsoft-Windows-Power-Troubleshooter",
+  "quando": 1788339511.0,
+  "inserts": [
+   "2026-09-02T02:11:37.0964300Z",
+   "2026-09-02T08:58:30.9281990Z",
+   "5051",
+   "1427",
+   "1421",
+   "10348",
+   "3934",
+   "5673",
+   "937223",
+   "1979728141",
+   "6",
+   "5",
+   "0",
+   "0",
+   "",
+   "0",
+   "0",
+   "0",
+   "",
+   "",
+   "89"
+  ]
+ },
+ {
+  "registro": 25902,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1788339566.0,
+  "inserts": [
+   "2026-09-02T08:59:26.9167456Z",
+   "2026-09-02T08:59:26.9148498Z",
+   "1",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "10232",
+   "2026-09-02T05:59:26.9167456Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 26074,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1788422936.0,
+  "inserts": [
+   "2026-09-03T08:08:56.7181236Z",
+   "2026-09-03T08:08:56.7181502Z",
+   "0",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "13664",
+   "2026-09-03T05:08:56.7181236Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 26090,
+  "id": 6006,
+  "origem": "EventLog",
+  "quando": 1788427823.0,
+  "inserts": null
+ },
+ {
+  "registro": 26101,
+  "id": 6005,
+  "origem": "EventLog",
+  "quando": 1788427854.0,
+  "inserts": null
+ },
+ {
+  "registro": 26105,
+  "id": 109,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1788427824.0,
+  "inserts": [
+   "5",
+   "0",
+   "5"
+  ]
+ },
+ {
+  "registro": 26107,
+  "id": 13,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1788427825.0,
+  "inserts": [
+   "2026-09-03T09:30:25.8017763Z"
+  ]
+ },
+ {
+  "registro": 26108,
+  "id": 12,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1788427839.0,
+  "inserts": [
+   "10",
+   "0",
+   "26100",
+   "9168",
+   "0",
+   "0",
+   "2026-09-03T09:30:39.5000000Z"
+  ]
+ },
+ {
+  "registro": 26116,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1788427839.0,
+  "inserts": [
+   "0",
+   " NOEXECUTE=OPTIN  HYPERVISORLAUNCHTYPE=AUTO  FVEBOOT=2666496"
+  ]
+ },
+ {
+  "registro": 26394,
+  "id": 6006,
+  "origem": "EventLog",
+  "quando": 1788458728.0,
+  "inserts": null
+ },
+ {
+  "registro": 26406,
+  "id": 6005,
+  "origem": "EventLog",
+  "quando": 1788463725.0,
+  "inserts": null
+ },
+ {
+  "registro": 26410,
+  "id": 109,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1788458733.0,
+  "inserts": [
+   "5",
+   "0",
+   "5"
+  ]
+ },
+ {
+  "registro": 26412,
+  "id": 13,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1788458735.0,
+  "inserts": [
+   "2026-09-03T18:05:35.3086543Z"
+  ]
+ },
+ {
+  "registro": 26413,
+  "id": 12,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1788463712.0,
+  "inserts": [
+   "10",
+   "0",
+   "26100",
+   "9168",
+   "0",
+   "0",
+   "2026-09-03T19:28:32.5000000Z"
+  ]
+ },
+ {
+  "registro": 26421,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1788463712.0,
+  "inserts": [
+   "0",
+   " NOEXECUTE=OPTIN  HYPERVISORLAUNCHTYPE=AUTO  FVEBOOT=2666496"
+  ]
+ },
+ {
+  "registro": 26593,
+  "id": 6006,
+  "origem": "EventLog",
+  "quando": 1788463754.0,
+  "inserts": null
+ },
+ {
+  "registro": 26600,
+  "id": 6005,
+  "origem": "EventLog",
+  "quando": 1788463787.0,
+  "inserts": null
+ },
+ {
+  "registro": 26606,
+  "id": 109,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1788463759.0,
+  "inserts": [
+   "5",
+   "0",
+   "5"
+  ]
+ },
+ {
+  "registro": 26608,
+  "id": 13,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1788463760.0,
+  "inserts": [
+   "2026-09-03T19:29:20.1856602Z"
+  ]
+ },
+ {
+  "registro": 26609,
+  "id": 12,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1788463773.0,
+  "inserts": [
+   "10",
+   "0",
+   "26100",
+   "9168",
+   "0",
+   "0",
+   "2026-09-03T19:29:33.5000000Z"
+  ]
+ },
+ {
+  "registro": 26617,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1788463773.0,
+  "inserts": [
+   "0",
+   " NOEXECUTE=OPTIN  HYPERVISORLAUNCHTYPE=AUTO  FVEBOOT=2666496"
+  ]
+ },
+ {
+  "registro": 26805,
+  "id": 42,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1788503991.0,
+  "inserts": [
+   "6",
+   "5",
+   "4",
+   "0",
+   "1"
+  ]
+ },
+ {
+  "registro": 26810,
+  "id": 107,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1788503994.0,
+  "inserts": [
+   "6",
+   "5",
+   "5",
+   "1601-01-01T00:00:00.0000000Z",
+   "1601-01-01T00:00:00.0000000Z",
+   "0",
+   "0"
+  ]
+ },
+ {
+  "registro": 26811,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1788513986.0,
+  "inserts": [
+   "2026-09-04T09:26:26.5000000Z",
+   "2026-09-04T06:39:54.8307562Z",
+   "9991669",
+   "2",
+   "",
+   "4",
+   "2026-09-04T06:26:26.5000000Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 26814,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1788513987.0,
+  "inserts": [
+   "1",
+   "?"
+  ]
+ },
+ {
+  "registro": 26821,
+  "id": 1,
+  "origem": "Microsoft-Windows-Power-Troubleshooter",
+  "quando": 1788513989.0,
+  "inserts": [
+   "2026-09-04T06:39:46.3623817Z",
+   "2026-09-04T09:26:27.9412871Z",
+   "6492",
+   "1440",
+   "1436",
+   "10358",
+   "1966",
+   "2948",
+   "470337",
+   "1979728129",
+   "6",
+   "5",
+   "0",
+   "0",
+   "",
+   "0",
+   "0",
+   "0",
+   "",
+   "",
+   "79"
+  ]
+ },
+ {
+  "registro": 26837,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1788514045.0,
+  "inserts": [
+   "2026-09-04T09:27:25.5622272Z",
+   "2026-09-04T09:27:25.5614909Z",
+   "0",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "2760",
+   "2026-09-04T06:27:25.5622272Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 26971,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1788593885.0,
+  "inserts": [
+   "2026-09-05T07:38:05.1140377Z",
+   "2026-09-05T07:38:05.1140107Z",
+   "0",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "14268",
+   "2026-09-05T04:38:05.1140377Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 27081,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1788680366.0,
+  "inserts": [
+   "2026-09-06T07:39:26.9385121Z",
+   "2026-09-06T07:39:26.9382042Z",
+   "0",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "12800",
+   "2026-09-06T04:39:26.9385121Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 27120,
+  "id": 42,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1788719388.0,
+  "inserts": [
+   "6",
+   "5",
+   "4",
+   "0",
+   "2"
+  ]
+ },
+ {
+  "registro": 27121,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1788719389.0,
+  "inserts": [
+   "2026-09-06T18:29:48.5000000Z",
+   "2026-09-06T18:29:49.9240989Z",
+   "-1424",
+   "2",
+   "",
+   "4",
+   "2026-09-06T15:29:48.5000000Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 27131,
+  "id": 107,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1788719392.0,
+  "inserts": [
+   "6",
+   "5",
+   "5",
+   "1601-01-01T00:00:00.0000000Z",
+   "1601-01-01T00:00:00.0000000Z",
+   "0",
+   "0"
+  ]
+ },
+ {
+  "registro": 27132,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1788736653.0,
+  "inserts": [
+   "2026-09-06T23:17:33.5000000Z",
+   "2026-09-06T18:29:52.1299964Z",
+   "17261370",
+   "2",
+   "",
+   "4",
+   "2026-09-06T20:17:33.5000000Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 27135,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1788736654.0,
+  "inserts": [
+   "1",
+   "?"
+  ]
+ },
+ {
+  "registro": 27145,
+  "id": 1,
+  "origem": "Microsoft-Windows-Power-Troubleshooter",
+  "quando": 1788736655.0,
+  "inserts": [
+   "2026-09-06T18:29:47.8459604Z",
+   "2026-09-06T23:17:34.9146336Z",
+   "2085",
+   "1413",
+   "1410",
+   "10611",
+   "5504",
+   "6486",
+   "1111675",
+   "1979728141",
+   "6",
+   "5",
+   "0",
+   "0",
+   "",
+   "0",
+   "0",
+   "0",
+   "",
+   "",
+   "94"
+  ]
+ },
+ {
+  "registro": 27202,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1788770429.0,
+  "inserts": [
+   "2026-09-07T08:40:29.4290017Z",
+   "2026-09-07T08:40:27.4013892Z",
+   "2027",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "19684",
+   "2026-09-07T05:40:29.4290017Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 27205,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1788770429.0,
+  "inserts": [
+   "2026-09-07T08:40:29.4302958Z",
+   "2026-09-07T08:40:29.4294267Z",
+   "0",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "19684",
+   "2026-09-07T05:40:29.4302958Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 27207,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1788770429.0,
+  "inserts": [
+   "2026-09-07T08:40:29.4310127Z",
+   "2026-09-07T08:40:29.4303843Z",
+   "0",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "19684",
+   "2026-09-07T05:40:29.4310127Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 27281,
+  "id": 12,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1788777986.0,
+  "inserts": [
+   "10",
+   "0",
+   "26100",
+   "9168",
+   "0",
+   "0",
+   "2026-09-07T10:46:26.5000000Z"
+  ]
+ },
+ {
+  "registro": 27292,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1788777986.0,
+  "inserts": [
+   "0",
+   " NOEXECUTE=OPTIN  HYPERVISORLAUNCHTYPE=AUTO  FVEBOOT=2666496"
+  ]
+ },
+ {
+  "registro": 27302,
+  "id": 6008,
+  "origem": "EventLog",
+  "quando": 1788778000.0,
+  "inserts": [
+   "07:24:04",
+   "‎07/‎09/‎2026",
+   "",
+   "",
+   "312868",
+   "",
+   ""
+  ]
+ },
+ {
+  "registro": 27304,
+  "id": 6005,
+  "origem": "EventLog",
+  "quando": 1788778000.0,
+  "inserts": null
+ },
+ {
+  "registro": 27318,
+  "id": 41,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1788777989.0,
+  "inserts": [
+   "0",
+   "0x0",
+   "0x0",
+   "0x0",
+   "0x0",
+   "6",
+   "134332514713456089",
+   "3221225684",
+   "16",
+   "false",
+   "4",
+   "10",
+   "false",
+   "0",
+   "10",
+   "false",
+   "false",
+   "0",
+   "0",
+   "3",
+   "0"
+  ]
+ },
+ {
+  "registro": 27616,
+  "id": 6006,
+  "origem": "EventLog",
+  "quando": 1788832821.0,
+  "inserts": null
+ },
+ {
+  "registro": 27627,
+  "id": 6005,
+  "origem": "EventLog",
+  "quando": 1788857428.0,
+  "inserts": null
+ },
+ {
+  "registro": 27631,
+  "id": 109,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1788832826.0,
+  "inserts": [
+   "4",
+   "0",
+   "5"
+  ]
+ },
+ {
+  "registro": 27633,
+  "id": 13,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1788832828.0,
+  "inserts": [
+   "2026-09-08T02:00:28.2026178Z"
+  ]
+ },
+ {
+  "registro": 27634,
+  "id": 12,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1788857413.0,
+  "inserts": [
+   "10",
+   "0",
+   "26100",
+   "9168",
+   "0",
+   "0",
+   "2026-09-08T08:50:13.5000000Z"
+  ]
+ },
+ {
+  "registro": 27642,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1788857413.0,
+  "inserts": [
+   "0",
+   " NOEXECUTE=OPTIN  HYPERVISORLAUNCHTYPE=AUTO  FVEBOOT=2666496"
+  ]
+ },
+ {
+  "registro": 27962,
+  "id": 42,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1788914060.0,
+  "inserts": [
+   "6",
+   "5",
+   "4",
+   "0",
+   "1"
+  ]
+ },
+ {
+  "registro": 27972,
+  "id": 107,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1788914065.0,
+  "inserts": [
+   "6",
+   "5",
+   "5",
+   "1601-01-01T00:00:00.0000000Z",
+   "1601-01-01T00:00:00.0000000Z",
+   "0",
+   "0"
+  ]
+ },
+ {
+  "registro": 27973,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1788946576.0,
+  "inserts": [
+   "2026-09-09T09:36:16.5000000Z",
+   "2026-09-09T00:34:25.3265781Z",
+   "32511173",
+   "2",
+   "",
+   "4",
+   "2026-09-09T06:36:16.5000000Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 27976,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1788946577.0,
+  "inserts": [
+   "1",
+   "?"
+  ]
+ },
+ {
+  "registro": 27988,
+  "id": 1,
+  "origem": "Microsoft-Windows-Power-Troubleshooter",
+  "quando": 1788946578.0,
+  "inserts": [
+   "2026-09-09T00:34:20.6787222Z",
+   "2026-09-09T09:36:17.8954931Z",
+   "2589",
+   "1394",
+   "1389",
+   "10490",
+   "4360",
+   "5616",
+   "935058",
+   "1979728141",
+   "6",
+   "5",
+   "0",
+   "0",
+   "",
+   "0",
+   "0",
+   "0",
+   "",
+   "",
+   "87"
+  ]
+ },
+ {
+  "registro": 28022,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1788946699.0,
+  "inserts": [
+   "2026-09-09T09:38:19.1318317Z",
+   "2026-09-09T09:38:16.9146624Z",
+   "2217",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "25392",
+   "2026-09-09T06:38:19.1318317Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 28025,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1788946699.0,
+  "inserts": [
+   "2026-09-09T09:38:19.1324809Z",
+   "2026-09-09T09:38:19.1318317Z",
+   "0",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "25392",
+   "2026-09-09T06:38:19.1324809Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 28027,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1788946699.0,
+  "inserts": [
+   "2026-09-09T09:38:19.1333130Z",
+   "2026-09-09T09:38:19.1324809Z",
+   "0",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "25392",
+   "2026-09-09T06:38:19.1333130Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 28184,
+  "id": 6006,
+  "origem": "EventLog",
+  "quando": 1789008831.0,
+  "inserts": null
+ },
+ {
+  "registro": 28195,
+  "id": 6005,
+  "origem": "EventLog",
+  "quando": 1789008870.0,
+  "inserts": null
+ },
+ {
+  "registro": 28199,
+  "id": 109,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1789008832.0,
+  "inserts": [
+   "5",
+   "0",
+   "5"
+  ]
+ },
+ {
+  "registro": 28201,
+  "id": 13,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1789008832.0,
+  "inserts": [
+   "2026-09-10T02:53:52.6976016Z"
+  ]
+ },
+ {
+  "registro": 28202,
+  "id": 12,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1789008845.0,
+  "inserts": [
+   "10",
+   "0",
+   "26100",
+   "9444",
+   "0",
+   "0",
+   "2026-09-10T02:54:05.5000000Z"
+  ]
+ },
+ {
+  "registro": 28210,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1789008845.0,
+  "inserts": [
+   "0",
+   " NOEXECUTE=OPTIN  HYPERVISORLAUNCHTYPE=AUTO  FVEBOOT=2666496"
+  ]
+ },
+ {
+  "registro": 28398,
+  "id": 6006,
+  "origem": "EventLog",
+  "quando": 1789008908.0,
+  "inserts": null
+ },
+ {
+  "registro": 28408,
+  "id": 6005,
+  "origem": "EventLog",
+  "quando": 1789008937.0,
+  "inserts": null
+ },
+ {
+  "registro": 28412,
+  "id": 109,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1789008909.0,
+  "inserts": [
+   "5",
+   "0",
+   "5"
+  ]
+ },
+ {
+  "registro": 28414,
+  "id": 13,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1789008910.0,
+  "inserts": [
+   "2026-09-10T02:55:10.5521215Z"
+  ]
+ },
+ {
+  "registro": 28415,
+  "id": 12,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1789008923.0,
+  "inserts": [
+   "10",
+   "0",
+   "26100",
+   "9444",
+   "0",
+   "0",
+   "2026-09-10T02:55:23.5000000Z"
+  ]
+ },
+ {
+  "registro": 28423,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1789008923.0,
+  "inserts": [
+   "0",
+   " NOEXECUTE=OPTIN  HYPERVISORLAUNCHTYPE=AUTO  FVEBOOT=2666496"
+  ]
+ },
+ {
+  "registro": 28534,
+  "id": 6006,
+  "origem": "EventLog",
+  "quando": 1789008962.0,
+  "inserts": null
+ },
+ {
+  "registro": 28548,
+  "id": 6005,
+  "origem": "EventLog",
+  "quando": 1789047058.0,
+  "inserts": null
+ },
+ {
+  "registro": 28552,
+  "id": 109,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1789008967.0,
+  "inserts": [
+   "4",
+   "0",
+   "5"
+  ]
+ },
+ {
+  "registro": 28554,
+  "id": 13,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1789008967.0,
+  "inserts": [
+   "2026-09-10T02:56:07.9859434Z"
+  ]
+ },
+ {
+  "registro": 28555,
+  "id": 12,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1789047043.0,
+  "inserts": [
+   "10",
+   "0",
+   "26100",
+   "9444",
+   "0",
+   "0",
+   "2026-09-10T13:30:43.5000000Z"
+  ]
+ },
+ {
+  "registro": 28563,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1789047043.0,
+  "inserts": [
+   "0",
+   " NOEXECUTE=OPTIN  HYPERVISORLAUNCHTYPE=AUTO  FVEBOOT=2666496"
+  ]
+ },
+ {
+  "registro": 28821,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1789111742.0,
+  "inserts": [
+   "2026-09-11T07:29:02.9725937Z",
+   "2026-09-11T07:29:02.9723026Z",
+   "0",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "3916",
+   "2026-09-11T04:29:02.9725937Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 28906,
+  "id": 42,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1789165972.0,
+  "inserts": [
+   "6",
+   "5",
+   "4",
+   "0",
+   "1"
+  ]
+ },
+ {
+  "registro": 28917,
+  "id": 107,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1789165977.0,
+  "inserts": [
+   "6",
+   "5",
+   "5",
+   "1601-01-01T00:00:00.0000000Z",
+   "1601-01-01T00:00:00.0000000Z",
+   "0",
+   "0"
+  ]
+ },
+ {
+  "registro": 28918,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1789166271.0,
+  "inserts": [
+   "2026-09-11T22:37:51.5000000Z",
+   "2026-09-11T22:32:57.4247002Z",
+   "294075",
+   "2",
+   "",
+   "4",
+   "2026-09-11T19:37:51.5000000Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 28923,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1789166273.0,
+  "inserts": [
+   "1",
+   "?"
+  ]
+ },
+ {
+  "registro": 28933,
+  "id": 1,
+  "origem": "Microsoft-Windows-Power-Troubleshooter",
+  "quando": 1789166274.0,
+  "inserts": [
+   "2026-09-11T22:32:51.9904964Z",
+   "2026-09-11T22:37:53.0492654Z",
+   "3356",
+   "1549",
+   "1544",
+   "10372",
+   "4271",
+   "6172",
+   "1003196",
+   "1979728141",
+   "6",
+   "5",
+   "0",
+   "0",
+   "",
+   "0",
+   "0",
+   "0",
+   "",
+   "",
+   "72"
+  ]
+ },
+ {
+  "registro": 29002,
+  "id": 6006,
+  "origem": "EventLog",
+  "quando": 1789166941.0,
+  "inserts": null
+ },
+ {
+  "registro": 29014,
+  "id": 6005,
+  "origem": "EventLog",
+  "quando": 1789166972.0,
+  "inserts": null
+ },
+ {
+  "registro": 29018,
+  "id": 109,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1789166942.0,
+  "inserts": [
+   "5",
+   "0",
+   "5"
+  ]
+ },
+ {
+  "registro": 29020,
+  "id": 13,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1789166943.0,
+  "inserts": [
+   "2026-09-11T22:49:03.6506873Z"
+  ]
+ },
+ {
+  "registro": 29021,
+  "id": 12,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1789166957.0,
+  "inserts": [
+   "10",
+   "0",
+   "26100",
+   "9444",
+   "0",
+   "0",
+   "2026-09-11T22:49:17.5000000Z"
+  ]
+ },
+ {
+  "registro": 29029,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1789166957.0,
+  "inserts": [
+   "0",
+   " NOEXECUTE=OPTIN  HYPERVISORLAUNCHTYPE=AUTO  FVEBOOT=2666496"
+  ]
+ },
+ {
+  "registro": 29248,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1789208042.0,
+  "inserts": [
+   "2026-09-12T10:14:02.0743525Z",
+   "2026-09-12T10:14:00.4279377Z",
+   "1646",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "8964",
+   "2026-09-12T07:14:02.0743525Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 29251,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1789208042.0,
+  "inserts": [
+   "2026-09-12T10:14:02.0766149Z",
+   "2026-09-12T10:14:02.0760176Z",
+   "0",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "8964",
+   "2026-09-12T07:14:02.0766149Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 29253,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1789208042.0,
+  "inserts": [
+   "2026-09-12T10:14:02.0774178Z",
+   "2026-09-12T10:14:02.0769695Z",
+   "0",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "8964",
+   "2026-09-12T07:14:02.0774178Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 29260,
+  "id": 42,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1789213137.0,
+  "inserts": [
+   "6",
+   "5",
+   "4",
+   "0",
+   "1"
+  ]
+ },
+ {
+  "registro": 29265,
+  "id": 107,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1789213141.0,
+  "inserts": [
+   "6",
+   "5",
+   "5",
+   "1601-01-01T00:00:00.0000000Z",
+   "1601-01-01T00:00:00.0000000Z",
+   "0",
+   "0"
+  ]
+ },
+ {
+  "registro": 29266,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1789213160.0,
+  "inserts": [
+   "2026-09-12T11:39:20.5000000Z",
+   "2026-09-12T11:39:01.4015287Z",
+   "19098",
+   "2",
+   "",
+   "4",
+   "2026-09-12T08:39:20.5000000Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 29271,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1789213161.0,
+  "inserts": [
+   "1",
+   "?"
+  ]
+ },
+ {
+  "registro": 29276,
+  "id": 1,
+  "origem": "Microsoft-Windows-Power-Troubleshooter",
+  "quando": 1789213162.0,
+  "inserts": [
+   "2026-09-12T11:38:57.0393150Z",
+   "2026-09-12T11:39:21.8738764Z",
+   "2335",
+   "1373",
+   "1368",
+   "10335",
+   "2100",
+   "2919",
+   "454177",
+   "1979728129",
+   "6",
+   "5",
+   "0",
+   "0",
+   "",
+   "0",
+   "0",
+   "0",
+   "",
+   "",
+   "79"
+  ]
+ },
+ {
+  "registro": 29367,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1789287582.0,
+  "inserts": [
+   "2026-09-13T08:19:42.2201913Z",
+   "2026-09-13T08:19:42.2189060Z",
+   "1",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "24284",
+   "2026-09-13T05:19:42.2201913Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 29414,
+  "id": 6006,
+  "origem": "EventLog",
+  "quando": 1789342885.0,
+  "inserts": null
+ },
+ {
+  "registro": 29424,
+  "id": 6005,
+  "origem": "EventLog",
+  "quando": 1789342919.0,
+  "inserts": null
+ },
+ {
+  "registro": 29428,
+  "id": 109,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1789342890.0,
+  "inserts": [
+   "5",
+   "0",
+   "5"
+  ]
+ },
+ {
+  "registro": 29430,
+  "id": 13,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1789342891.0,
+  "inserts": [
+   "2026-09-13T23:41:31.8339249Z"
+  ]
+ },
+ {
+  "registro": 29431,
+  "id": 12,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1789342904.0,
+  "inserts": [
+   "10",
+   "0",
+   "26100",
+   "9444",
+   "0",
+   "0",
+   "2026-09-13T23:41:44.5000000Z"
+  ]
+ },
+ {
+  "registro": 29439,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1789342904.0,
+  "inserts": [
+   "0",
+   " NOEXECUTE=OPTIN  HYPERVISORLAUNCHTYPE=AUTO  FVEBOOT=2666496"
+  ]
+ },
+ {
+  "registro": 29690,
+  "id": 42,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1789416318.0,
+  "inserts": [
+   "6",
+   "5",
+   "4",
+   "0",
+   "1"
+  ]
+ },
+ {
+  "registro": 29691,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1789416319.0,
+  "inserts": [
+   "2026-09-14T20:05:18.5000000Z",
+   "2026-09-14T20:05:19.8498165Z",
+   "-1349",
+   "2",
+   "",
+   "4",
+   "2026-09-14T17:05:18.5000000Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 29701,
+  "id": 107,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1789416321.0,
+  "inserts": [
+   "6",
+   "5",
+   "5",
+   "1601-01-01T00:00:00.0000000Z",
+   "1601-01-01T00:00:00.0000000Z",
+   "0",
+   "0"
+  ]
+ },
+ {
+  "registro": 29702,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1789426911.0,
+  "inserts": [
+   "2026-09-14T23:01:51.5000000Z",
+   "2026-09-14T20:05:21.9493872Z",
+   "10589550",
+   "2",
+   "",
+   "4",
+   "2026-09-14T20:01:51.5000000Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 29707,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1789426912.0,
+  "inserts": [
+   "1",
+   "?"
+  ]
+ },
+ {
+  "registro": 29719,
+  "id": 1,
+  "origem": "Microsoft-Windows-Power-Troubleshooter",
+  "quando": 1789426914.0,
+  "inserts": [
+   "2026-09-14T20:05:17.7887393Z",
+   "2026-09-14T23:01:52.8739946Z",
+   "2068",
+   "1373",
+   "1369",
+   "10810",
+   "3620",
+   "4736",
+   "759615",
+   "1979728141",
+   "6",
+   "5",
+   "0",
+   "0",
+   "",
+   "0",
+   "0",
+   "0",
+   "",
+   "",
+   "80"
+  ]
+ },
+ {
+  "registro": 29839,
+  "id": 42,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1789450290.0,
+  "inserts": [
+   "6",
+   "5",
+   "4",
+   "0",
+   "2"
+  ]
+ },
+ {
+  "registro": 29850,
+  "id": 107,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1789450294.0,
+  "inserts": [
+   "6",
+   "5",
+   "5",
+   "1601-01-01T00:00:00.0000000Z",
+   "1601-01-01T00:00:00.0000000Z",
+   "0",
+   "0"
+  ]
+ },
+ {
+  "registro": 29851,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1789478533.0,
+  "inserts": [
+   "2026-09-15T13:22:13.5000000Z",
+   "2026-09-15T05:31:34.2525920Z",
+   "28239247",
+   "2",
+   "",
+   "4",
+   "2026-09-15T10:22:13.5000000Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 29854,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1789478534.0,
+  "inserts": [
+   "1",
+   "?"
+  ]
+ },
+ {
+  "registro": 29865,
+  "id": 1,
+  "origem": "Microsoft-Windows-Power-Troubleshooter",
+  "quando": 1789478535.0,
+  "inserts": [
+   "2026-09-15T05:31:29.9855015Z",
+   "2026-09-15T13:22:14.9319765Z",
+   "2190",
+   "1431",
+   "1426",
+   "10354",
+   "4634",
+   "6271",
+   "1030587",
+   "1979728141",
+   "6",
+   "5",
+   "0",
+   "0",
+   "",
+   "0",
+   "0",
+   "0",
+   "",
+   "",
+   "75"
+  ]
+ },
+ {
+  "registro": 29885,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1789478594.0,
+  "inserts": [
+   "2026-09-15T13:23:14.1380459Z",
+   "2026-09-15T13:23:12.5152771Z",
+   "1622",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "3356",
+   "2026-09-15T10:23:14.1380459Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 29888,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1789478594.0,
+  "inserts": [
+   "2026-09-15T13:23:14.1388694Z",
+   "2026-09-15T13:23:14.1389120Z",
+   "0",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "3356",
+   "2026-09-15T10:23:14.1388694Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 29890,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1789478594.0,
+  "inserts": [
+   "2026-09-15T13:23:14.1399214Z",
+   "2026-09-15T13:23:14.1396869Z",
+   "0",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "3356",
+   "2026-09-15T10:23:14.1399214Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 29937,
+  "id": 6006,
+  "origem": "EventLog",
+  "quando": 1789511496.0,
+  "inserts": null
+ },
+ {
+  "registro": 29948,
+  "id": 6005,
+  "origem": "EventLog",
+  "quando": 1789511531.0,
+  "inserts": null
+ },
+ {
+  "registro": 29952,
+  "id": 109,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1789511498.0,
+  "inserts": [
+   "5",
+   "0",
+   "5"
+  ]
+ },
+ {
+  "registro": 29954,
+  "id": 13,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1789511499.0,
+  "inserts": [
+   "2026-09-15T22:31:39.3389056Z"
+  ]
+ },
+ {
+  "registro": 29955,
+  "id": 12,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1789511512.0,
+  "inserts": [
+   "10",
+   "0",
+   "26100",
+   "9457",
+   "0",
+   "0",
+   "2026-09-15T22:31:52.5000000Z"
+  ]
+ },
+ {
+  "registro": 29963,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1789511512.0,
+  "inserts": [
+   "0",
+   " NOEXECUTE=OPTIN  HYPERVISORLAUNCHTYPE=AUTO  FVEBOOT=2666496"
+  ]
+ },
+ {
+  "registro": 30123,
+  "id": 6006,
+  "origem": "EventLog",
+  "quando": 1789511557.0,
+  "inserts": null
+ },
+ {
+  "registro": 30133,
+  "id": 6005,
+  "origem": "EventLog",
+  "quando": 1789511586.0,
+  "inserts": null
+ },
+ {
+  "registro": 30137,
+  "id": 109,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1789511559.0,
+  "inserts": [
+   "5",
+   "0",
+   "5"
+  ]
+ },
+ {
+  "registro": 30139,
+  "id": 13,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1789511559.0,
+  "inserts": [
+   "2026-09-15T22:32:39.8060010Z"
+  ]
+ },
+ {
+  "registro": 30140,
+  "id": 12,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1789511572.0,
+  "inserts": [
+   "10",
+   "0",
+   "26100",
+   "9457",
+   "0",
+   "0",
+   "2026-09-15T22:32:52.5000000Z"
+  ]
+ },
+ {
+  "registro": 30148,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1789511572.0,
+  "inserts": [
+   "0",
+   " NOEXECUTE=OPTIN  HYPERVISORLAUNCHTYPE=AUTO  FVEBOOT=2666496"
+  ]
+ },
+ {
+  "registro": 30448,
+  "id": 42,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1789629202.0,
+  "inserts": [
+   "6",
+   "5",
+   "4",
+   "0",
+   "1"
+  ]
+ },
+ {
+  "registro": 30449,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1789629203.0,
+  "inserts": [
+   "2026-09-17T07:13:21.5000000Z",
+   "2026-09-17T07:13:23.2615371Z",
+   "-1761",
+   "2",
+   "",
+   "4",
+   "2026-09-17T04:13:21.5000000Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 30460,
+  "id": 107,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1789629205.0,
+  "inserts": [
+   "6",
+   "5",
+   "5",
+   "1601-01-01T00:00:00.0000000Z",
+   "1601-01-01T00:00:00.0000000Z",
+   "0",
+   "0"
+  ]
+ },
+ {
+  "registro": 30461,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1789638421.0,
+  "inserts": [
+   "2026-09-17T09:47:01.5000000Z",
+   "2026-09-17T07:13:25.3513421Z",
+   "9216148",
+   "2",
+   "",
+   "4",
+   "2026-09-17T06:47:01.5000000Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 30466,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1789638422.0,
+  "inserts": [
+   "1",
+   "?"
+  ]
+ },
+ {
+  "registro": 30477,
+  "id": 1,
+  "origem": "Microsoft-Windows-Power-Troubleshooter",
+  "quando": 1789638424.0,
+  "inserts": [
+   "2026-09-17T07:13:21.7346031Z",
+   "2026-09-17T09:47:02.8856690Z",
+   "1527",
+   "1386",
+   "1381",
+   "10341",
+   "4630",
+   "5680",
+   "947267",
+   "1979728141",
+   "6",
+   "5",
+   "0",
+   "0",
+   "",
+   "0",
+   "0",
+   "0",
+   "",
+   "",
+   "89"
+  ]
+ },
+ {
+  "registro": 30534,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1789648465.0,
+  "inserts": [
+   "2026-09-17T12:34:25.1414939Z",
+   "2026-09-17T12:34:23.1538459Z",
+   "1987",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "20092",
+   "2026-09-17T09:34:25.1414939Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 30537,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1789648465.0,
+  "inserts": [
+   "2026-09-17T12:34:25.1490284Z",
+   "2026-09-17T12:34:25.1490625Z",
+   "0",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "20092",
+   "2026-09-17T09:34:25.1490284Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 30539,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1789648465.0,
+  "inserts": [
+   "2026-09-17T12:34:25.1512267Z",
+   "2026-09-17T12:34:25.1510768Z",
+   "0",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "20092",
+   "2026-09-17T09:34:25.1512267Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 30546,
+  "id": 6006,
+  "origem": "EventLog",
+  "quando": 1789652177.0,
+  "inserts": null
+ },
+ {
+  "registro": 30557,
+  "id": 6005,
+  "origem": "EventLog",
+  "quando": 1789652209.0,
+  "inserts": null
+ },
+ {
+  "registro": 30561,
+  "id": 109,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1789652178.0,
+  "inserts": [
+   "5",
+   "0",
+   "5"
+  ]
+ },
+ {
+  "registro": 30563,
+  "id": 13,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1789652180.0,
+  "inserts": [
+   "2026-09-17T13:36:20.6907928Z"
+  ]
+ },
+ {
+  "registro": 30564,
+  "id": 12,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1789652194.0,
+  "inserts": [
+   "10",
+   "0",
+   "26100",
+   "9457",
+   "0",
+   "0",
+   "2026-09-17T13:36:34.5000000Z"
+  ]
+ },
+ {
+  "registro": 30572,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1789652194.0,
+  "inserts": [
+   "0",
+   " NOEXECUTE=OPTIN  HYPERVISORLAUNCHTYPE=AUTO  FVEBOOT=2666496"
+  ]
+ },
+ {
+  "registro": 30790,
+  "id": 42,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1789675353.0,
+  "inserts": [
+   "6",
+   "5",
+   "4",
+   "0",
+   "1"
+  ]
+ },
+ {
+  "registro": 30796,
+  "id": 107,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1789675356.0,
+  "inserts": [
+   "6",
+   "5",
+   "5",
+   "1601-01-01T00:00:00.0000000Z",
+   "1601-01-01T00:00:00.0000000Z",
+   "0",
+   "0"
+  ]
+ },
+ {
+  "registro": 30797,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1789677425.0,
+  "inserts": [
+   "2026-09-17T20:37:05.5000000Z",
+   "2026-09-17T20:02:36.8517785Z",
+   "2068648",
+   "2",
+   "",
+   "4",
+   "2026-09-17T17:37:05.5000000Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 30802,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1789677426.0,
+  "inserts": [
+   "1",
+   "?"
+  ]
+ },
+ {
+  "registro": 30808,
+  "id": 1,
+  "origem": "Microsoft-Windows-Power-Troubleshooter",
+  "quando": 1789677428.0,
+  "inserts": [
+   "2026-09-17T20:02:33.3928185Z",
+   "2026-09-17T20:37:06.9372528Z",
+   "1442",
+   "1436",
+   "1431",
+   "10344",
+   "1874",
+   "2570",
+   "391134",
+   "1979728129",
+   "6",
+   "5",
+   "0",
+   "0",
+   "",
+   "0",
+   "0",
+   "0",
+   "",
+   "",
+   "57"
+  ]
+ },
+ {
+  "registro": 30921,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1789739541.0,
+  "inserts": [
+   "2026-09-18T13:52:21.9162090Z",
+   "2026-09-18T13:52:21.9158252Z",
+   "0",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "19788",
+   "2026-09-18T10:52:21.9162090Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 31053,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1789803822.0,
+  "inserts": [
+   "2026-09-19T07:43:42.3084678Z",
+   "2026-09-19T07:43:42.3077497Z",
+   "0",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "21904",
+   "2026-09-19T04:43:42.3084678Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 31130,
+  "id": 12,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1789927745.0,
+  "inserts": [
+   "10",
+   "0",
+   "26100",
+   "9457",
+   "0",
+   "0",
+   "2026-09-20T18:09:05.5000000Z"
+  ]
+ },
+ {
+  "registro": 31138,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1789927745.0,
+  "inserts": [
+   "0",
+   " NOEXECUTE=OPTIN  HYPERVISORLAUNCHTYPE=AUTO  FVEBOOT=2666496"
+  ]
+ },
+ {
+  "registro": 31144,
+  "id": 6008,
+  "origem": "EventLog",
+  "quando": 1789927760.0,
+  "inserts": [
+   "15:08:49",
+   "‎20/‎09/‎2026",
+   "",
+   "",
+   "16",
+   "",
+   ""
+  ]
+ },
+ {
+  "registro": 31146,
+  "id": 6005,
+  "origem": "EventLog",
+  "quando": 1789927760.0,
+  "inserts": null
+ },
+ {
+  "registro": 31192,
+  "id": 41,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1789927748.0,
+  "inserts": [
+   "10",
+   "0x28",
+   "0x2",
+   "0x0",
+   "0xfffff802cbc2f006",
+   "0",
+   "0",
+   "0",
+   "0",
+   "false",
+   "0",
+   "0",
+   "false",
+   "0",
+   "0",
+   "false",
+   "false",
+   "0",
+   "0",
+   "3",
+   "0"
+  ]
+ },
+ {
+  "registro": 31315,
+  "id": 12,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1789931606.0,
+  "inserts": [
+   "10",
+   "0",
+   "26100",
+   "9457",
+   "0",
+   "0",
+   "2026-09-20T19:13:26.5000000Z"
+  ]
+ },
+ {
+  "registro": 31326,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1789931606.0,
+  "inserts": [
+   "0",
+   " NOEXECUTE=OPTIN  HYPERVISORLAUNCHTYPE=AUTO  FVEBOOT=2666496"
+  ]
+ },
+ {
+  "registro": 31332,
+  "id": 6008,
+  "origem": "EventLog",
+  "quando": 1789931622.0,
+  "inserts": [
+   "15:09:20",
+   "‎20/‎09/‎2026",
+   "",
+   "",
+   "15",
+   "",
+   ""
+  ]
+ },
+ {
+  "registro": 31334,
+  "id": 6005,
+  "origem": "EventLog",
+  "quando": 1789931622.0,
+  "inserts": null
+ },
+ {
+  "registro": 31350,
+  "id": 41,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1789931609.0,
+  "inserts": [
+   "0",
+   "0x0",
+   "0x0",
+   "0x0",
+   "0x0",
+   "6",
+   "0",
+   "3221225684",
+   "16",
+   "false",
+   "1",
+   "0",
+   "false",
+   "0",
+   "0",
+   "false",
+   "false",
+   "0",
+   "0",
+   "3",
+   "0"
+  ]
+ },
+ {
+  "registro": 31524,
+  "id": 12,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1789942933.0,
+  "inserts": [
+   "10",
+   "0",
+   "26100",
+   "9457",
+   "0",
+   "0",
+   "2026-09-20T22:22:13.5000000Z"
+  ]
+ },
+ {
+  "registro": 31532,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1789942933.0,
+  "inserts": [
+   "0",
+   " NOEXECUTE=OPTIN  HYPERVISORLAUNCHTYPE=AUTO  FVEBOOT=2666496"
+  ]
+ },
+ {
+  "registro": 31542,
+  "id": 6008,
+  "origem": "EventLog",
+  "quando": 1789942949.0,
+  "inserts": [
+   "18:53:42",
+   "‎20/‎09/‎2026",
+   "",
+   "",
+   "9616",
+   "",
+   ""
+  ]
+ },
+ {
+  "registro": 31544,
+  "id": 6005,
+  "origem": "EventLog",
+  "quando": 1789942949.0,
+  "inserts": null
+ },
+ {
+  "registro": 31558,
+  "id": 41,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1789942936.0,
+  "inserts": [
+   "59",
+   "0xc0000005",
+   "0xfffff805c5793a5b",
+   "0xffffc98ac7b3ea50",
+   "0x0",
+   "0",
+   "0",
+   "0",
+   "0",
+   "false",
+   "0",
+   "0",
+   "false",
+   "0",
+   "0",
+   "false",
+   "false",
+   "0",
+   "0",
+   "3",
+   "0"
+  ]
+ },
+ {
+  "registro": 31702,
+  "id": 12,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1789950812.0,
+  "inserts": [
+   "10",
+   "0",
+   "26100",
+   "9457",
+   "0",
+   "0",
+   "2026-09-21T00:33:32.5000000Z"
+  ]
+ },
+ {
+  "registro": 31713,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1789950812.0,
+  "inserts": [
+   "0",
+   " NOEXECUTE=OPTIN  HYPERVISORLAUNCHTYPE=AUTO  FVEBOOT=2666496"
+  ]
+ },
+ {
+  "registro": 31719,
+  "id": 6008,
+  "origem": "EventLog",
+  "quando": 1789950829.0,
+  "inserts": [
+   "20:42:29",
+   "‎20/‎09/‎2026",
+   "",
+   "",
+   "4816",
+   "",
+   ""
+  ]
+ },
+ {
+  "registro": 31721,
+  "id": 6005,
+  "origem": "EventLog",
+  "quando": 1789950829.0,
+  "inserts": null
+ },
+ {
+  "registro": 31737,
+  "id": 41,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1789950814.0,
+  "inserts": [
+   "0",
+   "0x0",
+   "0x0",
+   "0x0",
+   "0x0",
+   "6",
+   "0",
+   "3221225684",
+   "16",
+   "false",
+   "1",
+   "0",
+   "false",
+   "0",
+   "0",
+   "false",
+   "false",
+   "0",
+   "0",
+   "3",
+   "0"
+  ]
+ },
+ {
+  "registro": 31863,
+  "id": 42,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1789950946.0,
+  "inserts": [
+   "6",
+   "5",
+   "4",
+   "0",
+   "1"
+  ]
+ },
+ {
+  "registro": 31864,
+  "id": 107,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1789950948.0,
+  "inserts": [
+   "6",
+   "5",
+   "5",
+   "1601-01-01T00:00:00.0000000Z",
+   "1601-01-01T00:00:00.0000000Z",
+   "0",
+   "0"
+  ]
+ },
+ {
+  "registro": 31865,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1789951080.0,
+  "inserts": [
+   "2026-09-21T00:38:00.5000000Z",
+   "2026-09-21T00:35:48.3413740Z",
+   "132158",
+   "2",
+   "",
+   "4",
+   "2026-09-20T21:38:00.5000000Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 31871,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1789951081.0,
+  "inserts": [
+   "1",
+   "?"
+  ]
+ },
+ {
+  "registro": 31877,
+  "id": 1,
+  "origem": "Microsoft-Windows-Power-Troubleshooter",
+  "quando": 1789951082.0,
+  "inserts": [
+   "2026-09-21T00:35:45.3514711Z",
+   "2026-09-21T00:38:01.9100316Z",
+   "1226",
+   "1409",
+   "1404",
+   "14125",
+   "1402",
+   "2571",
+   "252296",
+   "1979728129",
+   "6",
+   "5",
+   "0",
+   "0",
+   "",
+   "0",
+   "0",
+   "0",
+   "",
+   "",
+   "67"
+  ]
+ },
+ {
+  "registro": 31886,
+  "id": 6008,
+  "origem": "EventLog",
+  "quando": 1789951331.0,
+  "inserts": [
+   "21:33:49",
+   "‎20/‎09/‎2026",
+   "",
+   "",
+   "17",
+   "",
+   ""
+  ]
+ },
+ {
+  "registro": 31887,
+  "id": 12,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1789951316.0,
+  "inserts": [
+   "10",
+   "0",
+   "26100",
+   "9457",
+   "0",
+   "0",
+   "2026-09-21T00:41:56.5000000Z"
+  ]
+ },
+ {
+  "registro": 31890,
+  "id": 6005,
+  "origem": "EventLog",
+  "quando": 1789951331.0,
+  "inserts": null
+ },
+ {
+  "registro": 31901,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1789951316.0,
+  "inserts": [
+   "0",
+   " NOEXECUTE=OPTIN  HYPERVISORLAUNCHTYPE=AUTO  FVEBOOT=2666496"
+  ]
+ },
+ {
+  "registro": 31936,
+  "id": 41,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1789951319.0,
+  "inserts": [
+   "0",
+   "0x0",
+   "0x0",
+   "0x0",
+   "0x0",
+   "6",
+   "0",
+   "3221225684",
+   "16",
+   "false",
+   "2",
+   "2",
+   "false",
+   "0",
+   "2",
+   "false",
+   "false",
+   "0",
+   "0",
+   "3",
+   "0"
+  ]
+ },
+ {
+  "registro": 32125,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1789984860.0,
+  "inserts": [
+   "2026-09-21T10:01:00.0798662Z",
+   "2026-09-21T10:01:00.0784652Z",
+   "1",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "11072",
+   "2026-09-21T07:01:00.0798662Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 32216,
+  "id": 42,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1790029937.0,
+  "inserts": [
+   "6",
+   "5",
+   "4",
+   "0",
+   "1"
+  ]
+ },
+ {
+  "registro": 32227,
+  "id": 107,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1790029940.0,
+  "inserts": [
+   "6",
+   "5",
+   "5",
+   "1601-01-01T00:00:00.0000000Z",
+   "1601-01-01T00:00:00.0000000Z",
+   "0",
+   "0"
+  ]
+ },
+ {
+  "registro": 32228,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1790038263.0,
+  "inserts": [
+   "2026-09-22T00:51:03.5000000Z",
+   "2026-09-21T22:32:20.4223608Z",
+   "8323077",
+   "2",
+   "",
+   "4",
+   "2026-09-21T21:51:03.5000000Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 32233,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1790038264.0,
+  "inserts": [
+   "1",
+   "?"
+  ]
+ },
+ {
+  "registro": 32245,
+  "id": 1,
+  "origem": "Microsoft-Windows-Power-Troubleshooter",
+  "quando": 1790038265.0,
+  "inserts": [
+   "2026-09-21T22:32:17.2637067Z",
+   "2026-09-22T00:51:04.8931795Z",
+   "1229",
+   "1393",
+   "1387",
+   "10303",
+   "3562",
+   "4644",
+   "752989",
+   "1979728141",
+   "6",
+   "5",
+   "0",
+   "0",
+   "",
+   "0",
+   "0",
+   "0",
+   "",
+   "",
+   "67"
+  ]
+ },
+ {
+  "registro": 32298,
+  "id": 42,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1790047515.0,
+  "inserts": [
+   "6",
+   "5",
+   "4",
+   "0",
+   "2"
+  ]
+ },
+ {
+  "registro": 32308,
+  "id": 107,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1790047517.0,
+  "inserts": [
+   "6",
+   "5",
+   "5",
+   "1601-01-01T00:00:00.0000000Z",
+   "1601-01-01T00:00:00.0000000Z",
+   "0",
+   "0"
+  ]
+ },
+ {
+  "registro": 32309,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1790071778.0,
+  "inserts": [
+   "2026-09-22T10:09:38.5000000Z",
+   "2026-09-22T03:25:17.7950455Z",
+   "24260704",
+   "2",
+   "",
+   "4",
+   "2026-09-22T07:09:38.5000000Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 32314,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1790071779.0,
+  "inserts": [
+   "1",
+   "?"
+  ]
+ },
+ {
+  "registro": 32324,
+  "id": 1,
+  "origem": "Microsoft-Windows-Power-Troubleshooter",
+  "quando": 1790071780.0,
+  "inserts": [
+   "2026-09-22T03:25:14.8831909Z",
+   "2026-09-22T10:09:39.9005909Z",
+   "1002",
+   "1400",
+   "1397",
+   "11136",
+   "1727",
+   "2239",
+   "341306",
+   "1979728129",
+   "6",
+   "5",
+   "0",
+   "0",
+   "",
+   "0",
+   "0",
+   "0",
+   "",
+   "",
+   "91"
+  ]
+ },
+ {
+  "registro": 32396,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1790105164.0,
+  "inserts": [
+   "2026-09-22T19:26:04.9666630Z",
+   "2026-09-22T19:26:03.3713397Z",
+   "1595",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "2408",
+   "2026-09-22T16:26:04.9666630Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 32399,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1790105164.0,
+  "inserts": [
+   "2026-09-22T19:26:04.9683830Z",
+   "2026-09-22T19:26:04.9675422Z",
+   "0",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "2408",
+   "2026-09-22T16:26:04.9683830Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 32401,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1790105164.0,
+  "inserts": [
+   "2026-09-22T19:26:04.9698502Z",
+   "2026-09-22T19:26:04.9695325Z",
+   "0",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "2408",
+   "2026-09-22T16:26:04.9698502Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 32413,
+  "id": 42,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1790114643.0,
+  "inserts": [
+   "6",
+   "5",
+   "4",
+   "0",
+   "3"
+  ]
+ },
+ {
+  "registro": 32423,
+  "id": 107,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1790114646.0,
+  "inserts": [
+   "6",
+   "5",
+   "5",
+   "1601-01-01T00:00:00.0000000Z",
+   "1601-01-01T00:00:00.0000000Z",
+   "0",
+   "0"
+  ]
+ },
+ {
+  "registro": 32424,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1790115153.0,
+  "inserts": [
+   "2026-09-22T22:12:33.5000000Z",
+   "2026-09-22T22:04:06.0278401Z",
+   "507472",
+   "2",
+   "",
+   "4",
+   "2026-09-22T19:12:33.5000000Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 32429,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1790115154.0,
+  "inserts": [
+   "1",
+   "?"
+  ]
+ },
+ {
+  "registro": 32439,
+  "id": 1,
+  "origem": "Microsoft-Windows-Power-Troubleshooter",
+  "quando": 1790115155.0,
+  "inserts": [
+   "2026-09-22T22:04:02.7545152Z",
+   "2026-09-22T22:12:34.8806328Z",
+   "1354",
+   "1381",
+   "1378",
+   "10522",
+   "1859",
+   "2342",
+   "361661",
+   "1979728129",
+   "6",
+   "5",
+   "0",
+   "0",
+   "",
+   "0",
+   "0",
+   "0",
+   "",
+   "",
+   "88"
+  ]
+ },
+ {
+  "registro": 32542,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1790151872.0,
+  "inserts": [
+   "2026-09-23T08:24:32.9277040Z",
+   "2026-09-23T08:24:31.8560671Z",
+   "1071",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "19340",
+   "2026-09-23T05:24:32.9277040Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 32545,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1790151872.0,
+  "inserts": [
+   "2026-09-23T08:24:32.9290333Z",
+   "2026-09-23T08:24:32.9283400Z",
+   "0",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "19340",
+   "2026-09-23T05:24:32.9290333Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 32547,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1790151872.0,
+  "inserts": [
+   "2026-09-23T08:24:32.9296659Z",
+   "2026-09-23T08:24:32.9293130Z",
+   "0",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "19340",
+   "2026-09-23T05:24:32.9296659Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 32758,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1790280618.0,
+  "inserts": [
+   "2026-09-24T20:10:18.7986106Z",
+   "2026-09-24T20:10:18.7977941Z",
+   "0",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "6720",
+   "2026-09-24T17:10:18.7986106Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 32780,
+  "id": 42,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1790296628.0,
+  "inserts": [
+   "6",
+   "5",
+   "4",
+   "0",
+   "4"
+  ]
+ },
+ {
+  "registro": 32786,
+  "id": 107,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1790296639.0,
+  "inserts": [
+   "6",
+   "5",
+   "5",
+   "1601-01-01T00:00:00.0000000Z",
+   "1601-01-01T00:00:00.0000000Z",
+   "0",
+   "0"
+  ]
+ },
+ {
+  "registro": 32787,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1790296663.0,
+  "inserts": [
+   "2026-09-25T00:37:43.5000000Z",
+   "2026-09-25T00:37:19.2127723Z",
+   "24287",
+   "2",
+   "",
+   "4",
+   "2026-09-24T21:37:43.5000000Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 32795,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1790296664.0,
+  "inserts": [
+   "1",
+   "?"
+  ]
+ },
+ {
+  "registro": 32806,
+  "id": 1,
+  "origem": "Microsoft-Windows-Power-Troubleshooter",
+  "quando": 1790296666.0,
+  "inserts": [
+   "2026-09-25T00:37:07.6876278Z",
+   "2026-09-25T00:37:44.9795992Z",
+   "8642",
+   "1479",
+   "1472",
+   "10008",
+   "1811",
+   "2353",
+   "357664",
+   "1979728129",
+   "6",
+   "5",
+   "0",
+   "0",
+   "",
+   "0",
+   "0",
+   "0",
+   "",
+   "",
+   "68"
+  ]
+ },
+ {
+  "registro": 32930,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1790341181.0,
+  "inserts": [
+   "2026-09-25T12:59:41.4025237Z",
+   "2026-09-25T12:59:41.4018311Z",
+   "0",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "20712",
+   "2026-09-25T09:59:41.4025237Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 32972,
+  "id": 42,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1790377827.0,
+  "inserts": [
+   "6",
+   "5",
+   "4",
+   "0",
+   "5"
+  ]
+ },
+ {
+  "registro": 32983,
+  "id": 107,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1790377831.0,
+  "inserts": [
+   "6",
+   "5",
+   "5",
+   "1601-01-01T00:00:00.0000000Z",
+   "1601-01-01T00:00:00.0000000Z",
+   "0",
+   "0"
+  ]
+ },
+ {
+  "registro": 32984,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1790416024.0,
+  "inserts": [
+   "2026-09-26T09:47:04.5000000Z",
+   "2026-09-25T23:10:31.2510282Z",
+   "38193248",
+   "2",
+   "",
+   "4",
+   "2026-09-26T06:47:04.5000000Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 32987,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1790416025.0,
+  "inserts": [
+   "1",
+   "?"
+  ]
+ },
+ {
+  "registro": 32999,
+  "id": 1,
+  "origem": "Microsoft-Windows-Power-Troubleshooter",
+  "quando": 1790416026.0,
+  "inserts": [
+   "2026-09-25T23:10:26.6258347Z",
+   "2026-09-26T09:47:05.9255318Z",
+   "1337",
+   "1425",
+   "1421",
+   "10315",
+   "1915",
+   "2595",
+   "395732",
+   "1979728129",
+   "6",
+   "5",
+   "0",
+   "0",
+   "",
+   "0",
+   "0",
+   "0",
+   "",
+   "",
+   "68"
+  ]
+ },
+ {
+  "registro": 33035,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1790416152.0,
+  "inserts": [
+   "2026-09-26T09:49:12.5991971Z",
+   "2026-09-26T09:49:12.5966335Z",
+   "2",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "23936",
+   "2026-09-26T06:49:12.5991971Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 33079,
+  "id": 12,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1790544598.0,
+  "inserts": [
+   "10",
+   "0",
+   "26100",
+   "9457",
+   "0",
+   "0",
+   "2026-09-27T21:29:58.5000000Z"
+  ]
+ },
+ {
+  "registro": 33090,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1790544598.0,
+  "inserts": [
+   "0",
+   " NOEXECUTE=OPTIN  HYPERVISORLAUNCHTYPE=AUTO  FVEBOOT=2666496"
+  ]
+ },
+ {
+  "registro": 33096,
+  "id": 6008,
+  "origem": "EventLog",
+  "quando": 1790544621.0,
+  "inserts": [
+   "16:50:49",
+   "‎26/‎09/‎2026",
+   "",
+   "",
+   "500930",
+   "",
+   ""
+  ]
+ },
+ {
+  "registro": 33098,
+  "id": 6005,
+  "origem": "EventLog",
+  "quando": 1790544621.0,
+  "inserts": null
+ },
+ {
+  "registro": 33116,
+  "id": 41,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1790544605.0,
+  "inserts": [
+   "0",
+   "0x0",
+   "0x0",
+   "0x0",
+   "0x0",
+   "6",
+   "0",
+   "3221225684",
+   "16",
+   "false",
+   "6",
+   "18",
+   "false",
+   "0",
+   "18",
+   "false",
+   "false",
+   "0",
+   "0",
+   "3",
+   "0"
+  ]
+ },
+ {
+  "registro": 33368,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1790579422.0,
+  "inserts": [
+   "2026-09-28T07:10:22.0270753Z",
+   "2026-09-28T07:10:22.0266012Z",
+   "0",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "14660",
+   "2026-09-28T04:10:22.0270753Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 33469,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1790666961.0,
+  "inserts": [
+   "2026-09-29T07:29:21.3460924Z",
+   "2026-09-29T07:29:21.3457435Z",
+   "0",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "2332",
+   "2026-09-29T04:29:21.3460924Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 33660,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1790760642.0,
+  "inserts": [
+   "2026-09-30T09:30:42.7919116Z",
+   "2026-09-30T09:30:42.7910032Z",
+   "0",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "1976",
+   "2026-09-30T06:30:42.7919116Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 33800,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1790850315.0,
+  "inserts": [
+   "2026-10-01T10:25:15.4458328Z",
+   "2026-10-01T10:25:15.4449781Z",
+   "0",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "16152",
+   "2026-10-01T07:25:15.4458328Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 33899,
+  "id": 6006,
+  "origem": "EventLog",
+  "quando": 1790896909.0,
+  "inserts": null
+ },
+ {
+  "registro": 33910,
+  "id": 6005,
+  "origem": "EventLog",
+  "quando": 1790896945.0,
+  "inserts": null
+ },
+ {
+  "registro": 33914,
+  "id": 109,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1790896910.0,
+  "inserts": [
+   "5",
+   "0",
+   "5"
+  ]
+ },
+ {
+  "registro": 33916,
+  "id": 13,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1790896911.0,
+  "inserts": [
+   "2026-10-01T23:21:51.7423912Z"
+  ]
+ },
+ {
+  "registro": 33917,
+  "id": 12,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1790896930.0,
+  "inserts": [
+   "10",
+   "0",
+   "26100",
+   "9457",
+   "0",
+   "0",
+   "2026-10-01T23:22:10.5000000Z"
+  ]
+ },
+ {
+  "registro": 33925,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1790896930.0,
+  "inserts": [
+   "0",
+   " NOEXECUTE=OPTIN  HYPERVISORLAUNCHTYPE=AUTO  FVEBOOT=2666496"
+  ]
+ },
+ {
+  "registro": 34089,
+  "id": 6006,
+  "origem": "EventLog",
+  "quando": 1790896954.0,
+  "inserts": null
+ },
+ {
+  "registro": 34096,
+  "id": 6005,
+  "origem": "EventLog",
+  "quando": 1790899799.0,
+  "inserts": null
+ },
+ {
+  "registro": 34102,
+  "id": 109,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1790896959.0,
+  "inserts": [
+   "4",
+   "0",
+   "5"
+  ]
+ },
+ {
+  "registro": 34105,
+  "id": 13,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1790896959.0,
+  "inserts": [
+   "2026-10-01T23:22:39.8945674Z"
+  ]
+ },
+ {
+  "registro": 34106,
+  "id": 12,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1790899783.0,
+  "inserts": [
+   "10",
+   "0",
+   "26100",
+   "9457",
+   "0",
+   "0",
+   "2026-10-02T00:09:43.5000000Z"
+  ]
+ },
+ {
+  "registro": 34114,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1790899783.0,
+  "inserts": [
+   "0",
+   " NOEXECUTE=OPTIN  HYPERVISORLAUNCHTYPE=AUTO  FVEBOOT=2666496"
+  ]
+ },
+ {
+  "registro": 34485,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1791022254.0,
+  "inserts": [
+   "2026-10-03T10:10:54.7002235Z",
+   "2026-10-03T10:10:53.6957505Z",
+   "1004",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "30444",
+   "2026-10-03T07:10:54.7002235Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 34488,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1791022254.0,
+  "inserts": [
+   "2026-10-03T10:10:54.7014308Z",
+   "2026-10-03T10:10:54.7010450Z",
+   "0",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "30444",
+   "2026-10-03T07:10:54.7014308Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 34490,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1791022254.0,
+  "inserts": [
+   "2026-10-03T10:10:54.7023950Z",
+   "2026-10-03T10:10:54.7020095Z",
+   "0",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "30444",
+   "2026-10-03T07:10:54.7023950Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 34538,
+  "id": 42,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1791075478.0,
+  "inserts": [
+   "6",
+   "5",
+   "4",
+   "0",
+   "1"
+  ]
+ },
+ {
+  "registro": 34548,
+  "id": 107,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1791075482.0,
+  "inserts": [
+   "6",
+   "5",
+   "5",
+   "1601-01-01T00:00:00.0000000Z",
+   "1601-01-01T00:00:00.0000000Z",
+   "0",
+   "0"
+  ]
+ },
+ {
+  "registro": 34549,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1791075521.0,
+  "inserts": [
+   "2026-10-04T00:58:41.5000000Z",
+   "2026-10-04T00:58:02.6372906Z",
+   "38862",
+   "2",
+   "",
+   "4",
+   "2026-10-03T21:58:41.5000000Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 34554,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1791075522.0,
+  "inserts": [
+   "1",
+   "?"
+  ]
+ },
+ {
+  "registro": 34564,
+  "id": 1,
+  "origem": "Microsoft-Windows-Power-Troubleshooter",
+  "quando": 1791075524.0,
+  "inserts": [
+   "2026-10-04T00:57:58.6223543Z",
+   "2026-10-04T00:58:42.9936866Z",
+   "1639",
+   "1493",
+   "1487",
+   "10416",
+   "2503",
+   "3489",
+   "517598",
+   "1979728129",
+   "6",
+   "5",
+   "0",
+   "0",
+   "",
+   "0",
+   "0",
+   "0",
+   "",
+   "",
+   "83"
+  ]
+ },
+ {
+  "registro": 34603,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1791105364.0,
+  "inserts": [
+   "2026-10-04T09:16:04.9448059Z",
+   "2026-10-04T09:16:04.9445538Z",
+   "0",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "28236",
+   "2026-10-04T06:16:04.9448059Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 34669,
+  "id": 12,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1791154266.0,
+  "inserts": [
+   "10",
+   "0",
+   "26100",
+   "9457",
+   "0",
+   "0",
+   "2026-10-04T22:51:05.5000000Z"
+  ]
+ },
+ {
+  "registro": 34677,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1791154266.0,
+  "inserts": [
+   "0",
+   " NOEXECUTE=OPTIN  HYPERVISORLAUNCHTYPE=AUTO  FVEBOOT=2666496"
+  ]
+ },
+ {
+  "registro": 34683,
+  "id": 6008,
+  "origem": "EventLog",
+  "quando": 1791154283.0,
+  "inserts": [
+   "17:50:40",
+   "‎04/‎10/‎2026",
+   "",
+   "",
+   "247255",
+   "",
+   ""
+  ]
+ },
+ {
+  "registro": 34685,
+  "id": 6005,
+  "origem": "EventLog",
+  "quando": 1791154283.0,
+  "inserts": null
+ },
+ {
+  "registro": 34702,
+  "id": 41,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1791154268.0,
+  "inserts": [
+   "0",
+   "0x0",
+   "0x0",
+   "0x0",
+   "0x0",
+   "0",
+   "0",
+   "0",
+   "16",
+   "false",
+   "1",
+   "2",
+   "false",
+   "0",
+   "2",
+   "false",
+   "false",
+   "0",
+   "0",
+   "3",
+   "0"
+  ]
+ },
+ {
+  "registro": 34918,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1791187754.0,
+  "inserts": [
+   "2026-10-05T08:09:14.9860083Z",
+   "2026-10-05T08:09:12.8699453Z",
+   "2116",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "10736",
+   "2026-10-05T05:09:14.9860083Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 34921,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1791187754.0,
+  "inserts": [
+   "2026-10-05T08:09:14.9871428Z",
+   "2026-10-05T08:09:14.9869518Z",
+   "0",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "10736",
+   "2026-10-05T05:09:14.9871428Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 34923,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1791187754.0,
+  "inserts": [
+   "2026-10-05T08:09:14.9879558Z",
+   "2026-10-05T08:09:14.9879193Z",
+   "0",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "10736",
+   "2026-10-05T05:09:14.9879558Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 35081,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1791273455.0,
+  "inserts": [
+   "2026-10-06T07:57:35.1758317Z",
+   "2026-10-06T07:57:35.1755119Z",
+   "0",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "25432",
+   "2026-10-06T04:57:35.1758317Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 35161,
+  "id": 42,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1791346516.0,
+  "inserts": [
+   "6",
+   "5",
+   "4",
+   "0",
+   "1"
+  ]
+ },
+ {
+  "registro": 35163,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1791346527.0,
+  "inserts": [
+   "2026-10-07T04:15:25.5000000Z",
+   "2026-10-07T04:15:27.0187042Z",
+   "-1518",
+   "2",
+   "",
+   "4",
+   "2026-10-07T01:15:25.5000000Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 35168,
+  "id": 107,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1791346529.0,
+  "inserts": [
+   "6",
+   "5",
+   "5",
+   "1601-01-01T00:00:00.0000000Z",
+   "1601-01-01T00:00:00.0000000Z",
+   "0",
+   "0"
+  ]
+ },
+ {
+  "registro": 35169,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1791368360.0,
+  "inserts": [
+   "2026-10-07T10:19:20.5000000Z",
+   "2026-10-07T04:15:29.3351105Z",
+   "21831164",
+   "2",
+   "",
+   "4",
+   "2026-10-07T07:19:20.5000000Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 35174,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1791368361.0,
+  "inserts": [
+   "1",
+   "?"
+  ]
+ },
+ {
+  "registro": 35181,
+  "id": 1,
+  "origem": "Microsoft-Windows-Power-Troubleshooter",
+  "quando": 1791368363.0,
+  "inserts": [
+   "2026-10-07T04:15:16.5831200Z",
+   "2026-10-07T10:19:21.9463008Z",
+   "10437",
+   "1446",
+   "1442",
+   "11182",
+   "2366",
+   "3151",
+   "462994",
+   "1979728129",
+   "6",
+   "5",
+   "0",
+   "0",
+   "",
+   "0",
+   "0",
+   "0",
+   "",
+   "",
+   "72"
+  ]
+ },
+ {
+  "registro": 35201,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1791368492.0,
+  "inserts": [
+   "2026-10-07T10:21:32.9416762Z",
+   "2026-10-07T10:21:31.5290005Z",
+   "1412",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "4252",
+   "2026-10-07T07:21:32.9416762Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 35204,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1791368492.0,
+  "inserts": [
+   "2026-10-07T10:21:32.9435878Z",
+   "2026-10-07T10:21:32.9423753Z",
+   "1",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "4252",
+   "2026-10-07T07:21:32.9435878Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 35206,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1791368492.0,
+  "inserts": [
+   "2026-10-07T10:21:32.9450522Z",
+   "2026-10-07T10:21:32.9444511Z",
+   "0",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "4252",
+   "2026-10-07T07:21:32.9450522Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 35257,
+  "id": 12,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1791402909.0,
+  "inserts": [
+   "10",
+   "0",
+   "26100",
+   "9457",
+   "0",
+   "0",
+   "2026-10-07T19:55:09.5000000Z"
+  ]
+ },
+ {
+  "registro": 35265,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1791402909.0,
+  "inserts": [
+   "0",
+   " NOEXECUTE=OPTIN  HYPERVISORLAUNCHTYPE=AUTO  FVEBOOT=2666496"
+  ]
+ },
+ {
+  "registro": 35275,
+  "id": 6008,
+  "origem": "EventLog",
+  "quando": 1791402926.0,
+  "inserts": [
+   "15:15:19",
+   "‎07/‎10/‎2026",
+   "",
+   "",
+   "242650",
+   "",
+   ""
+  ]
+ },
+ {
+  "registro": 35277,
+  "id": 6005,
+  "origem": "EventLog",
+  "quando": 1791402926.0,
+  "inserts": null
+ },
+ {
+  "registro": 35289,
+  "id": 41,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1791402912.0,
+  "inserts": [
+   "0",
+   "0x0",
+   "0x0",
+   "0x0",
+   "0x0",
+   "0",
+   "0",
+   "0",
+   "16",
+   "false",
+   "1",
+   "2",
+   "false",
+   "0",
+   "2",
+   "false",
+   "false",
+   "0",
+   "0",
+   "3",
+   "0"
+  ]
+ },
+ {
+  "registro": 35462,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1791456255.0,
+  "inserts": [
+   "2026-10-08T10:44:15.5293362Z",
+   "2026-10-08T10:44:15.5293542Z",
+   "0",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "15712",
+   "2026-10-08T07:44:15.5293362Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 35615,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1791531328.0,
+  "inserts": [
+   "2026-10-09T07:35:28.4887654Z",
+   "2026-10-09T07:35:28.4879965Z",
+   "0",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "5684",
+   "2026-10-09T04:35:28.4887654Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 35709,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1791616774.0,
+  "inserts": [
+   "2026-10-10T07:19:34.8298636Z",
+   "2026-10-10T07:19:34.8296544Z",
+   "0",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "18772",
+   "2026-10-10T04:19:34.8298636Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 35779,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1791708295.0,
+  "inserts": [
+   "2026-10-11T08:44:55.6918008Z",
+   "2026-10-11T08:44:54.5481951Z",
+   "1143",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "23980",
+   "2026-10-11T05:44:55.6918008Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 35782,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1791708295.0,
+  "inserts": [
+   "2026-10-11T08:44:55.6934484Z",
+   "2026-10-11T08:44:55.6925643Z",
+   "0",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "23980",
+   "2026-10-11T05:44:55.6934484Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 35784,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1791708295.0,
+  "inserts": [
+   "2026-10-11T08:44:55.6944863Z",
+   "2026-10-11T08:44:55.6943708Z",
+   "0",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "23980",
+   "2026-10-11T05:44:55.6944863Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 35852,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1791795699.0,
+  "inserts": [
+   "2026-10-12T09:01:39.1953825Z",
+   "2026-10-12T09:01:39.1945871Z",
+   "0",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "8348",
+   "2026-10-12T06:01:39.1953825Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 35905,
+  "id": 42,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1791851679.0,
+  "inserts": [
+   "6",
+   "5",
+   "4",
+   "0",
+   "1"
+  ]
+ },
+ {
+  "registro": 35918,
+  "id": 107,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1791851694.0,
+  "inserts": [
+   "6",
+   "5",
+   "5",
+   "1601-01-01T00:00:00.0000000Z",
+   "1601-01-01T00:00:00.0000000Z",
+   "0",
+   "0"
+  ]
+ },
+ {
+  "registro": 35919,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1792109214.0,
+  "inserts": [
+   "2026-10-16T00:06:54.5000000Z",
+   "2026-10-13T00:34:54.2241720Z",
+   "257520275",
+   "2",
+   "",
+   "4",
+   "2026-10-15T21:06:54.5000000Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 35922,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1792109215.0,
+  "inserts": [
+   "1",
+   "?"
+  ]
+ },
+ {
+  "registro": 35934,
+  "id": 1,
+  "origem": "Microsoft-Windows-Power-Troubleshooter",
+  "quando": 1792109217.0,
+  "inserts": [
+   "2026-10-13T00:34:38.8728319Z",
+   "2026-10-16T00:06:55.8947421Z",
+   "12152",
+   "1395",
+   "1386",
+   "11757",
+   "2453",
+   "3495",
+   "520446",
+   "1979728129",
+   "6",
+   "5",
+   "0",
+   "0",
+   "",
+   "0",
+   "0",
+   "0",
+   "",
+   "",
+   "91"
+  ]
+ },
+ {
+  "registro": 36027,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1792109345.0,
+  "inserts": [
+   "2026-10-16T00:09:05.4953996Z",
+   "2026-10-16T00:09:03.7620214Z",
+   "1733",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "24372",
+   "2026-10-15T21:09:05.4953996Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 36030,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1792109345.0,
+  "inserts": [
+   "2026-10-16T00:09:05.4999244Z",
+   "2026-10-16T00:09:05.4998736Z",
+   "0",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "24372",
+   "2026-10-15T21:09:05.4999244Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 36032,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1792109345.0,
+  "inserts": [
+   "2026-10-16T00:09:05.5007906Z",
+   "2026-10-16T00:09:05.4999244Z",
+   "0",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "24372",
+   "2026-10-15T21:09:05.5007906Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 36145,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1792145818.0,
+  "inserts": [
+   "2026-10-16T10:16:58.2153908Z",
+   "2026-10-16T10:16:58.2149731Z",
+   "0",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "24956",
+   "2026-10-16T07:16:58.2153908Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 36306,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1792241257.0,
+  "inserts": [
+   "2026-10-17T12:47:37.2351614Z",
+   "2026-10-17T12:47:37.2345041Z",
+   "0",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "9384",
+   "2026-10-17T09:47:37.2351614Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 36358,
+  "id": 12,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1792289162.0,
+  "inserts": [
+   "10",
+   "0",
+   "26100",
+   "9457",
+   "0",
+   "0",
+   "2026-10-18T02:06:01.5000000Z"
+  ]
+ },
+ {
+  "registro": 36364,
+  "id": 6008,
+  "origem": "EventLog",
+  "quando": 1792289292.0,
+  "inserts": [
+   "21:07:32",
+   "‎17/‎10/‎2026",
+   "",
+   "",
+   "879139",
+   "",
+   ""
+  ]
+ },
+ {
+  "registro": 36366,
+  "id": 6005,
+  "origem": "EventLog",
+  "quando": 1792289292.0,
+  "inserts": null
+ },
+ {
+  "registro": 36370,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1792289162.0,
+  "inserts": [
+   "0",
+   " NOEXECUTE=OPTIN  HYPERVISORLAUNCHTYPE=AUTO  FVEBOOT=2666496"
+  ]
+ },
+ {
+  "registro": 36392,
+  "id": 41,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1792289164.0,
+  "inserts": [
+   "0",
+   "0x0",
+   "0x0",
+   "0x0",
+   "0x0",
+   "0",
+   "0",
+   "0",
+   "16",
+   "false",
+   "1",
+   "2",
+   "false",
+   "0",
+   "2",
+   "false",
+   "false",
+   "0",
+   "0",
+   "3",
+   "0"
+  ]
+ },
+ {
+  "registro": 36466,
+  "id": 109,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1792289249.0,
+  "inserts": [
+   "5",
+   "0",
+   "5"
+  ]
+ },
+ {
+  "registro": 36468,
+  "id": 13,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1792289250.0,
+  "inserts": [
+   "2026-10-18T02:07:30.1717565Z"
+  ]
+ },
+ {
+  "registro": 36469,
+  "id": 12,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1792289263.0,
+  "inserts": [
+   "10",
+   "0",
+   "26100",
+   "9711",
+   "0",
+   "0",
+   "2026-10-18T02:07:43.5000000Z"
+  ]
+ },
+ {
+  "registro": 36477,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1792289263.0,
+  "inserts": [
+   "0",
+   " NOEXECUTE=OPTIN  HYPERVISORLAUNCHTYPE=AUTO  FVEBOOT=2666496"
+  ]
+ },
+ {
+  "registro": 36666,
+  "id": 6006,
+  "origem": "EventLog",
+  "quando": 1792289354.0,
+  "inserts": null
+ },
+ {
+  "registro": 36675,
+  "id": 6005,
+  "origem": "EventLog",
+  "quando": 1792289390.0,
+  "inserts": null
+ },
+ {
+  "registro": 36679,
+  "id": 109,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1792289359.0,
+  "inserts": [
+   "5",
+   "0",
+   "5"
+  ]
+ },
+ {
+  "registro": 36681,
+  "id": 13,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1792289359.0,
+  "inserts": [
+   "2026-10-18T02:09:19.7576923Z"
+  ]
+ },
+ {
+  "registro": 36682,
+  "id": 12,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1792289373.0,
+  "inserts": [
+   "10",
+   "0",
+   "26100",
+   "9711",
+   "0",
+   "0",
+   "2026-10-18T02:09:33.5000000Z"
+  ]
+ },
+ {
+  "registro": 36690,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1792289373.0,
+  "inserts": [
+   "0",
+   " NOEXECUTE=OPTIN  HYPERVISORLAUNCHTYPE=AUTO  FVEBOOT=2666496"
+  ]
+ },
+ {
+  "registro": 36788,
+  "id": 6006,
+  "origem": "EventLog",
+  "quando": 1792289439.0,
+  "inserts": null
+ },
+ {
+  "registro": 36797,
+  "id": 6005,
+  "origem": "EventLog",
+  "quando": 1792289474.0,
+  "inserts": null
+ },
+ {
+  "registro": 36801,
+  "id": 109,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1792289444.0,
+  "inserts": [
+   "5",
+   "0",
+   "5"
+  ]
+ },
+ {
+  "registro": 36803,
+  "id": 13,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1792289444.0,
+  "inserts": [
+   "2026-10-18T02:10:44.3936005Z"
+  ]
+ },
+ {
+  "registro": 36804,
+  "id": 12,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1792289457.0,
+  "inserts": [
+   "10",
+   "0",
+   "26100",
+   "9711",
+   "0",
+   "0",
+   "2026-10-18T02:10:57.5000000Z"
+  ]
+ },
+ {
+  "registro": 36812,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1792289457.0,
+  "inserts": [
+   "0",
+   " NOEXECUTE=OPTIN  HYPERVISORLAUNCHTYPE=AUTO  FVEBOOT=2666496"
+  ]
+ },
+ {
+  "registro": 37094,
+  "id": 12,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1792403449.0,
+  "inserts": [
+   "10",
+   "0",
+   "26100",
+   "9711",
+   "0",
+   "0",
+   "2026-10-19T09:50:49.5000000Z"
+  ]
+ },
+ {
+  "registro": 37105,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1792403449.0,
+  "inserts": [
+   "0",
+   " NOEXECUTE=OPTIN  HYPERVISORLAUNCHTYPE=AUTO  FVEBOOT=2666496"
+  ]
+ },
+ {
+  "registro": 37115,
+  "id": 6008,
+  "origem": "EventLog",
+  "quando": 1792403473.0,
+  "inserts": [
+   "06:31:14",
+   "‎19/‎10/‎2026",
+   "",
+   "",
+   "112816",
+   "",
+   ""
+  ]
+ },
+ {
+  "registro": 37117,
+  "id": 6005,
+  "origem": "EventLog",
+  "quando": 1792403473.0,
+  "inserts": null
+ },
+ {
+  "registro": 37130,
+  "id": 41,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1792403456.0,
+  "inserts": [
+   "0",
+   "0x0",
+   "0x0",
+   "0x0",
+   "0x0",
+   "6",
+   "0",
+   "3221225684",
+   "16",
+   "false",
+   "1",
+   "0",
+   "false",
+   "0",
+   "0",
+   "false",
+   "false",
+   "0",
+   "0",
+   "3",
+   "0"
+  ]
+ },
+ {
+  "registro": 37307,
+  "id": 42,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1792447969.0,
+  "inserts": [
+   "6",
+   "5",
+   "4",
+   "0",
+   "1"
+  ]
+ },
+ {
+  "registro": 37316,
+  "id": 107,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1792447975.0,
+  "inserts": [
+   "6",
+   "5",
+   "5",
+   "1601-01-01T00:00:00.0000000Z",
+   "1601-01-01T00:00:00.0000000Z",
+   "0",
+   "0"
+  ]
+ },
+ {
+  "registro": 37317,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1792620896.0,
+  "inserts": [
+   "2026-10-21T22:14:56.5000000Z",
+   "2026-10-19T22:12:55.3758669Z",
+   "172921124",
+   "2",
+   "",
+   "4",
+   "2026-10-21T19:14:56.5000000Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 37320,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1792620898.0,
+  "inserts": [
+   "1",
+   "?"
+  ]
+ },
+ {
+  "registro": 37326,
+  "id": 1,
+  "origem": "Microsoft-Windows-Power-Troubleshooter",
+  "quando": 1792620899.0,
+  "inserts": [
+   "2026-10-19T22:12:49.0947880Z",
+   "2026-10-21T22:14:58.5697999Z",
+   "4072",
+   "2069",
+   "1776",
+   "10605",
+   "2080",
+   "2939",
+   "438704",
+   "1979728129",
+   "6",
+   "5",
+   "0",
+   "0",
+   "",
+   "0",
+   "0",
+   "0",
+   "",
+   "",
+   "58"
+  ]
+ },
+ {
+  "registro": 37432,
+  "id": 6006,
+  "origem": "EventLog",
+  "quando": 1792647419.0,
+  "inserts": null
+ },
+ {
+  "registro": 37443,
+  "id": 6005,
+  "origem": "EventLog",
+  "quando": 1792659029.0,
+  "inserts": null
+ },
+ {
+  "registro": 37447,
+  "id": 109,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1792647420.0,
+  "inserts": [
+   "4",
+   "0",
+   "5"
+  ]
+ },
+ {
+  "registro": 37449,
+  "id": 13,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1792647422.0,
+  "inserts": [
+   "2026-10-22T05:37:02.8539125Z"
+  ]
+ },
+ {
+  "registro": 37450,
+  "id": 12,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1792659012.0,
+  "inserts": [
+   "10",
+   "0",
+   "26100",
+   "9711",
+   "0",
+   "0",
+   "2026-10-22T08:50:12.5000000Z"
+  ]
+ },
+ {
+  "registro": 37458,
+  "id": 27,
+  "origem": "Microsoft-Windows-Kernel-Boot",
+  "quando": 1792659012.0,
+  "inserts": [
+   "0",
+   " NOEXECUTE=OPTIN  HYPERVISORLAUNCHTYPE=AUTO  FVEBOOT=2666496"
+  ]
+ },
+ {
+  "registro": 37711,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1792746845.0,
+  "inserts": [
+   "2026-10-23T09:14:05.4753582Z",
+   "2026-10-23T09:14:01.7827423Z",
+   "3692",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "25856",
+   "2026-10-23T06:14:05.4753582Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 37714,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1792746845.0,
+  "inserts": [
+   "2026-10-23T09:14:05.4769968Z",
+   "2026-10-23T09:14:05.4753582Z",
+   "1",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "25856",
+   "2026-10-23T06:14:05.4769968Z",
+   "180",
+   "false",
+   "false"
+  ]
+ },
+ {
+  "registro": 37716,
+  "id": 1,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1792746845.0,
+  "inserts": [
+   "2026-10-23T09:14:05.4781470Z",
+   "2026-10-23T09:14:05.4769968Z",
+   "1",
+   "1",
+   "\\Device\\HarddiskVolume6\\Windows\\System32\\svchost.exe",
+   "25856",
+   "2026-10-23T06:14:05.4781470Z",
+   "180",
+   "false",
+   "false"
+  ]
+ }
+]

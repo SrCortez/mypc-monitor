@@ -1,0 +1,397 @@
+[
+ {
+  "id": 12,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1786831473.0
+ },
+ {
+  "id": 13,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1786831565.0
+ },
+ {
+  "id": 12,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1786831579.0
+ },
+ {
+  "id": 13,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1786831724.0
+ },
+ {
+  "id": 12,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1786846694.0
+ },
+ {
+  "id": 42,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1786970830.0
+ },
+ {
+  "id": 107,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1786970840.0
+ },
+ {
+  "id": 42,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1786987128.0
+ },
+ {
+  "id": 107,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1786987133.0
+ },
+ {
+  "id": 42,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1787009125.0
+ },
+ {
+  "id": 107,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1787009132.0
+ },
+ {
+  "id": 13,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1787042603.0
+ },
+ {
+  "id": 12,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1787042617.0
+ },
+ {
+  "id": 42,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1787060323.0
+ },
+ {
+  "id": 107,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1787060327.0
+ },
+ {
+  "id": 42,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1787080111.0
+ },
+ {
+  "id": 107,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1787080114.0
+ },
+ {
+  "id": 42,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1787094963.0
+ },
+ {
+  "id": 107,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1787094970.0
+ },
+ {
+  "id": 13,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1787130914.0
+ },
+ {
+  "id": 12,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1787130927.0
+ },
+ {
+  "id": 13,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1787132210.0
+ },
+ {
+  "id": 12,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1787132224.0
+ },
+ {
+  "id": 42,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1787134363.0
+ },
+ {
+  "id": 107,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1787134366.0
+ },
+ {
+  "id": 12,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1787260222.0
+ },
+ {
+  "id": 6008,
+  "origem": "EventLog",
+  "quando": 1787260239.0
+ },
+ {
+  "id": 12,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1787271498.0
+ },
+ {
+  "id": 6008,
+  "origem": "EventLog",
+  "quando": 1787271518.0
+ },
+ {
+  "id": 42,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1787271539.0
+ },
+ {
+  "id": 107,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1787271541.0
+ },
+ {
+  "id": 42,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1787297331.0
+ },
+ {
+  "id": 107,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1787297346.0
+ },
+ {
+  "id": 13,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1787317867.0
+ },
+ {
+  "id": 12,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1787342292.0
+ },
+ {
+  "id": 12,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1787342667.0
+ },
+ {
+  "id": 6008,
+  "origem": "EventLog",
+  "quando": 1787342680.0
+ },
+ {
+  "id": 42,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1787354388.0
+ },
+ {
+  "id": 107,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1787354392.0
+ },
+ {
+  "id": 13,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1787362081.0
+ },
+ {
+  "id": 12,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1787362095.0
+ },
+ {
+  "id": 13,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1787371210.0
+ },
+ {
+  "id": 12,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1787371222.0
+ },
+ {
+  "id": 13,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1787373488.0
+ },
+ {
+  "id": 12,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1787373501.0
+ },
+ {
+  "id": 13,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1787485289.0
+ },
+ {
+  "id": 12,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1787485302.0
+ },
+ {
+  "id": 42,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1787511072.0
+ },
+ {
+  "id": 107,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1787511076.0
+ },
+ {
+  "id": 13,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1787658841.0
+ },
+ {
+  "id": 12,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1787658854.0
+ },
+ {
+  "id": 13,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1787702147.0
+ },
+ {
+  "id": 12,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1787702160.0
+ },
+ {
+  "id": 42,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1787715600.0
+ },
+ {
+  "id": 107,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1787715613.0
+ },
+ {
+  "id": 42,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1787823795.0
+ },
+ {
+  "id": 107,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1787823799.0
+ },
+ {
+  "id": 42,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1787954765.0
+ },
+ {
+  "id": 107,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1787954774.0
+ },
+ {
+  "id": 13,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1788018060.0
+ },
+ {
+  "id": 12,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1788024347.0
+ },
+ {
+  "id": 42,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1788124176.0
+ },
+ {
+  "id": 107,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1788124179.0
+ },
+ {
+  "id": 13,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1788169574.0
+ },
+ {
+  "id": 12,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1788169587.0
+ },
+ {
+  "id": 42,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1788240941.0
+ },
+ {
+  "id": 107,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1788240946.0
+ },
+ {
+  "id": 13,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1788291146.0
+ },
+ {
+  "id": 12,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1788291159.0
+ },
+ {
+  "id": 42,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1788315097.0
+ },
+ {
+  "id": 107,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1788315105.0
+ },
+ {
+  "id": 13,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1788427825.0
+ },
+ {
+  "id": 12,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1788427839.0
+ },
+ {
+  "id": 13,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1788458735.0
+ },
+ {
+  "id": 12,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1788463712.0
+ },
+ {
+  "id": 13,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1788463760.0
+ },
+ {
+  "id": 12,
+  "origem": "Microsoft-Windows-Kernel-General",
+  "quando": 1788463773.0
+ },
+ {
+  "id": 42,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1788503991.0
+ },
+ {
+  "id": 107,
+  "origem": "Microsoft-Windows-Kernel-Power",
+  "quando": 1788503994.0
+ }
+]

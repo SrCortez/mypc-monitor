@@ -1,0 +1,1 @@
+[{"Nome": "MyPC Monitor - Coletor", "Existe": true, "Estado": "Running", "Resultado": 267009, "Limite": "PT0S", "Reinicios": 0, "Repete": false}, {"Nome": "MyPC Monitor - LibreHardwareMonitor", "Existe": true, "Estado": "Running", "Resultado": 267009, "Limite": "PT0S", "Reinicios": 0, "Repete": false}, {"Nome": "MyPC Monitor - Overlay", "Existe": false}]

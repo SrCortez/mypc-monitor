@@ -1,0 +1,6 @@
+PyQt6==6.7.1
+pyqtgraph==0.13.7
+psutil>=7.0
+pywin32>=306
+pytest>=8.0
+dissect.esedb==3.18

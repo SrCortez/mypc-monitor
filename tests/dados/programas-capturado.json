@@ -1,0 +1,1814 @@
+[
+ {
+  "DisplayName": null,
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "AMD Software",
+  "EstimatedSize": 96000,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": null,
+  "EstimatedSize": null,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "programa-22",
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": null,
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Docker Desktop",
+  "EstimatedSize": 3591716,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": null,
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": null,
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": null,
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Git",
+  "EstimatedSize": 344561,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": null,
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": null,
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": null,
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": null,
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "programa-35",
+  "EstimatedSize": 1278597,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": null,
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": null,
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": null,
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": null,
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "PawnIO",
+  "EstimatedSize": 10000,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": null,
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": null,
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "programa-39",
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": null,
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": null,
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "programa-49",
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": null,
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "programa-46",
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "programa-61",
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "programa-69",
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "programa-74",
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "programa-78",
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": null,
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "programa-81",
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "programa-82",
+  "EstimatedSize": 20610,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Microsoft Visual C++ 2013 x64 Additional Runtime - 12.0.40664",
+  "EstimatedSize": 11784,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Python 3.12.10 Executables (64-bit)",
+  "EstimatedSize": 2396,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Python 3.12.10 Test Suite (64-bit)",
+  "EstimatedSize": 32124,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": null,
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "ENE_AIC_Marvell_HAL",
+  "EstimatedSize": 1400,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "programa-31",
+  "EstimatedSize": 188982,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Microsoft Visual C++ 2022 X64 Debug Runtime - 14.50.35719",
+  "EstimatedSize": 29886,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Python 3.12.10 Documentation (64-bit)",
+  "EstimatedSize": 56796,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "programa-59",
+  "EstimatedSize": 7402,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Node.js",
+  "EstimatedSize": 104425,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Microsoft Visual C++ 2010  x64 Redistributable - 10.0.40219",
+  "EstimatedSize": 14199,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Microsoft Update Health Tools",
+  "EstimatedSize": 1050,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Windows App Certification Kit Native Components",
+  "EstimatedSize": 8656,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Microsoft Windows Application Compatibility Fix Database",
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "ENE_External_Device_HAL",
+  "EstimatedSize": 4016,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "programa-75",
+  "EstimatedSize": 1252,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "ENE_EHD_M2_HAL",
+  "EstimatedSize": 2732,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Microsoft Visual C++ 2012 x64 Additional Runtime - 11.0.61030",
+  "EstimatedSize": 12272,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Python 3.14.3 Standard Library (64-bit)",
+  "EstimatedSize": 24432,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "programa-29",
+  "EstimatedSize": 616652,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Python 3.12.10 Add to Path (64-bit)",
+  "EstimatedSize": 52,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Python 3.14.3 Core Interpreter (64-bit)",
+  "EstimatedSize": 6656,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Microsoft Visual C++ 2008 Redistributable - x64 9.0.30729.4148",
+  "EstimatedSize": 13512,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Microsoft Visual C++ 2013 x64 Minimum Runtime - 12.0.40664",
+  "EstimatedSize": 2524,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "ENE_DRAM_RGB_AIO",
+  "EstimatedSize": 4528,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Python 3.14.3 Tcl/Tk Support (64-bit)",
+  "EstimatedSize": 14036,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Python 3.14.3 Documentation (64-bit)",
+  "EstimatedSize": 64656,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Application Verifier x64 External Package (OnecoreUAP)",
+  "EstimatedSize": 5684,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Microsoft Visual C++ 2022 X64 Minimum Runtime - 14.50.35719",
+  "EstimatedSize": 2404,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Python 3.14.3 Development Libraries (64-bit)",
+  "EstimatedSize": 3084,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Microsoft Visual Studio Installer",
+  "EstimatedSize": 0,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Python 3.12.10 Tcl/Tk Support (64-bit)",
+  "EstimatedSize": 15800,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Microsoft Build of OpenJDK  21.0.11+10 (x64)",
+  "EstimatedSize": 336066,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "LibreOffice 26.2.2.2",
+  "EstimatedSize": 817565,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "GitHub CLI",
+  "EstimatedSize": 40497,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "programa-48",
+  "EstimatedSize": 2916,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Python 3.12.10 Core Interpreter (64-bit)",
+  "EstimatedSize": 6840,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "ENE_MousePad_HAL",
+  "EstimatedSize": 1420,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "ENE Video Capture Box HAL",
+  "EstimatedSize": 12416,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Python 3.14.3 Test Suite (64-bit)",
+  "EstimatedSize": 37500,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Microsoft Visual C++ 2022 X64 Additional Runtime - 14.50.35719",
+  "EstimatedSize": 11864,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "NVIDIA Driver de gráficos 616.56",
+  "EstimatedSize": null,
+  "SystemComponent": 0,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "NVIDIA App 11.0.9.251",
+  "EstimatedSize": null,
+  "SystemComponent": 0,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "NVIDIA MessageBus 3 for NvApp",
+  "EstimatedSize": null,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "NVIDIA Backend",
+  "EstimatedSize": null,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "NVIDIA App driver settings",
+  "EstimatedSize": null,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": null,
+  "EstimatedSize": null,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "NVIDIA Software do sistema PhysX 9.26.0703",
+  "EstimatedSize": null,
+  "SystemComponent": 0,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "NVIDIA FrameView SDK 1.9.12728.38614306",
+  "EstimatedSize": null,
+  "SystemComponent": 0,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "NVIDIA Driver de áudio HD 1.4.6.3",
+  "EstimatedSize": null,
+  "SystemComponent": 0,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "NVIDIA Install Application",
+  "EstimatedSize": null,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "NVIDIA Container",
+  "EstimatedSize": null,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "NVIDIA AIUser Container",
+  "EstimatedSize": null,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "NVIDIA LocalSystem Container",
+  "EstimatedSize": null,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "NVIDIA Session Container",
+  "EstimatedSize": null,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "NVIDIA User Container",
+  "EstimatedSize": null,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "NVIDIA NvDLISR",
+  "EstimatedSize": null,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "NVIDIA Watchdog Plugin for NvContainer",
+  "EstimatedSize": null,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "NVIDIA Telemetry Client",
+  "EstimatedSize": null,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "NVIDIA ShadowPlay 11.0.9.500",
+  "EstimatedSize": null,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "NVIDIA Virtual Audio 4.92.0.0",
+  "EstimatedSize": null,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Python 3.14.3 Executables (64-bit)",
+  "EstimatedSize": 2824,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Update for x64-based Windows Systems (KB5001716)",
+  "EstimatedSize": 864,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "programa-27",
+  "EstimatedSize": 563528,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Microsoft GameInput",
+  "EstimatedSize": 2294,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Universal CRT Tools x64",
+  "EstimatedSize": 2064,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Python 3.12.10 pip Bootstrap (64-bit)",
+  "EstimatedSize": 288,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Microsoft Visual C++ 2012 x64 Minimum Runtime - 11.0.61030",
+  "EstimatedSize": 2000,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "ENE_X_AIC_HAL",
+  "EstimatedSize": 1284,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Application Verifier x64 External Package (DesktopEditions)",
+  "EstimatedSize": 460,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Python 3.12.10 Standard Library (64-bit)",
+  "EstimatedSize": 24272,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Go Programming Language amd64 go1.26.4",
+  "EstimatedSize": 265002,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Python 3.14.3 pip Bootstrap (64-bit)",
+  "EstimatedSize": 288,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Python 3.14.3 Add to Path (64-bit)",
+  "EstimatedSize": 52,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "programa-79",
+  "EstimatedSize": 1244,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Python 3.12.10 Development Libraries (64-bit)",
+  "EstimatedSize": 2196,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Windows SDK DirectX x64 Remote",
+  "EstimatedSize": 576,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Windows Subsystem for Linux",
+  "EstimatedSize": 847460,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": null,
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "programa-03",
+  "EstimatedSize": 81372,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "AMD Chipset Software",
+  "EstimatedSize": 9931,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "programa-04",
+  "EstimatedSize": 7946916,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "programa-10",
+  "EstimatedSize": 2048,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "programa-15",
+  "EstimatedSize": 554158,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": null,
+  "EstimatedSize": 199716,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": null,
+  "EstimatedSize": null,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": null,
+  "EstimatedSize": 52460,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": null,
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": null,
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Ferramentas de Build do Visual Studio 2026",
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": null,
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "programa-32",
+  "EstimatedSize": 515493,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": null,
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": null,
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": null,
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": null,
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": null,
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "EasyTune",
+  "EstimatedSize": 18110,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "EasyTuneEngineService",
+  "EstimatedSize": 44285,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "programa-56",
+  "EstimatedSize": 25312,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "@BIOS",
+  "EstimatedSize": 25273,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "programa-14",
+  "EstimatedSize": 14530,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": null,
+  "EstimatedSize": 5249,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": null,
+  "EstimatedSize": 570477,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "programa-38",
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Microsoft Edge",
+  "EstimatedSize": 2877829,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": null,
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Microsoft Edge WebView2 Runtime",
+  "EstimatedSize": 2872033,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": null,
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": null,
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "programa-40",
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "programa-45",
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": null,
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "programa-60",
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": null,
+  "EstimatedSize": 18123,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": null,
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "programa-83",
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Microsoft Visual Studio Setup Configuration",
+  "EstimatedSize": 1324,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Universal CRT Extension SDK",
+  "EstimatedSize": 7540,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Microsoft Visual C++ 2013 Redistributable (x64) - 12.0.40664",
+  "EstimatedSize": 21062,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Universal CRT Redistributable",
+  "EstimatedSize": 5388,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Microsoft Visual C++ 2013 Redistributable (x64) - 12.0.30501",
+  "EstimatedSize": 21062,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "MSI Development Tools",
+  "EstimatedSize": 4336,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "programa-48",
+  "EstimatedSize": 4314,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "WinRT Intellisense UAP - Other Languages",
+  "EstimatedSize": 126512,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Windows SDK Desktop Headers arm64",
+  "EstimatedSize": 436,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Microsoft Visual C++ v14 Redistributable (x86) - 14.50.35719",
+  "EstimatedSize": 18671,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "programa-51",
+  "EstimatedSize": 3125,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Windows SDK DirectX x86 Remote",
+  "EstimatedSize": 444,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Windows SDK Desktop Libs x64",
+  "EstimatedSize": 69308,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Windows SDK AddOn",
+  "EstimatedSize": 152,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": null,
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": null,
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": null,
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": null,
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": null,
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": null,
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": null,
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Microsoft Visual C++ 2008 Redistributable - x86 9.0.30729.4148",
+  "EstimatedSize": 10432,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Windows Team Extension SDK",
+  "EstimatedSize": 436,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Windows SDK Modern Non-Versioned Developer Tools",
+  "EstimatedSize": 10584,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Windows SDK Desktop Libs arm64",
+  "EstimatedSize": 139528,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Windows SDK for Windows Store Apps Libs",
+  "EstimatedSize": 162852,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "WinRT Intellisense IoT - Other Languages",
+  "EstimatedSize": 436,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Microsoft Visual C++ 2012 Redistributable (x86) - 11.0.61030",
+  "EstimatedSize": 17800,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Universal CRT Redistributable",
+  "EstimatedSize": 6608,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "WinRT Intellisense Mobile - en-us",
+  "EstimatedSize": 192,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "ENE_EHD_M2_HAL",
+  "EstimatedSize": 4783,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "programa-27",
+  "EstimatedSize": 797738,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "programa-34",
+  "EstimatedSize": 436,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Windows SDK for Windows Store Apps Tools",
+  "EstimatedSize": 235364,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Windows SDK for Windows Store Managed Apps Libs",
+  "EstimatedSize": 5556,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Windows SDK EULA",
+  "EstimatedSize": 284,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "WinRT Intellisense Desktop - en-us",
+  "EstimatedSize": 720,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Windows SDK ARM64 Desktop Tools",
+  "EstimatedSize": 244,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Microsoft Visual C++ 2022 X86 Minimum Runtime - 14.50.35719",
+  "EstimatedSize": 2032,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "WinRT Intellisense UAP - en-us",
+  "EstimatedSize": 12900,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "vs_FileTracker_Singleton",
+  "EstimatedSize": 1492,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "ENE_DRAM_RGB_AIO",
+  "EstimatedSize": 7498,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Microsoft .NET Host FX Resolver - 6.0.36 (x86)",
+  "EstimatedSize": 288,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "programa-79",
+  "EstimatedSize": 2097,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Microsoft Visual C++ 2022 X86 Additional Runtime - 14.50.35719",
+  "EstimatedSize": 10348,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Windows SDK Desktop Tools arm64",
+  "EstimatedSize": 21900,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Universal CRT Headers Libraries and Sources",
+  "EstimatedSize": 362632,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Universal General MIDI DLS Extension SDK",
+  "EstimatedSize": 3044,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "EasyTune",
+  "EstimatedSize": 18110,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Windows SDK OnecoreUap Headers x64",
+  "EstimatedSize": 40,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Microsoft Visual C++ 2013 x86 Minimum Runtime - 12.0.40664",
+  "EstimatedSize": 2076,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Windows SDK OnecoreUap Headers arm64",
+  "EstimatedSize": 128,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Realtek Ethernet Controller Driver",
+  "EstimatedSize": 6579,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "ENE_AIC_Marvell_HAL",
+  "EstimatedSize": 2317,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Microsoft .NET Runtime - 6.0.36 (x86)",
+  "EstimatedSize": 64044,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "AMD_Chipset_Drivers",
+  "EstimatedSize": 9931,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": null,
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "WinRT Intellisense PPI - en-us",
+  "EstimatedSize": 436,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Microsoft Visual C++ v14 Redistributable (x64) - 14.50.35719",
+  "EstimatedSize": 21193,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "EasyTuneEngineService",
+  "EstimatedSize": 44285,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Windows SDK Redistributables",
+  "EstimatedSize": 4636,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "ENE Video Capture Box HAL",
+  "EstimatedSize": 18478,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "AMD PSP Driver",
+  "EstimatedSize": 977,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "vcpp_crt.redist.clickonce",
+  "EstimatedSize": 4,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Microsoft Windows Desktop Runtime - 6.0.36 (x86)",
+  "EstimatedSize": 83520,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Windows Team Extension SDK Contracts",
+  "EstimatedSize": 436,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "WinRT Intellisense PPI - Other Languages",
+  "EstimatedSize": 436,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Microsoft Visual C++ 2013 Redistributable (x86) - 12.0.40664",
+  "EstimatedSize": 17602,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Windows SDK Desktop Libs x86",
+  "EstimatedSize": 66728,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Windows Mobile Extension SDK Contracts",
+  "EstimatedSize": 436,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Windows IoT Extension SDK",
+  "EstimatedSize": 436,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Microsoft Visual C++ 2022 X86 Debug Runtime - 14.50.35719",
+  "EstimatedSize": 24622,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "AMD Ryzen Balanced Driver",
+  "EstimatedSize": 229,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Windows SDK",
+  "EstimatedSize": 3276,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "ENE_External_Device_HAL",
+  "EstimatedSize": 6549,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Windows IoT Extension SDK Contracts",
+  "EstimatedSize": 436,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "SDK ARM64 Redistributables",
+  "EstimatedSize": 436,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "programa-56",
+  "EstimatedSize": 25312,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "AMD SBxxx SMBus Driver",
+  "EstimatedSize": 1,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Windows SDK for Windows Store Apps Metadata",
+  "EstimatedSize": 3876,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Microsoft Visual C++ 2012 x86 Additional Runtime - 11.0.61030",
+  "EstimatedSize": 9900,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Promontory_GPIO Driver",
+  "EstimatedSize": 109,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Windows SDK for Windows Store Apps Headers",
+  "EstimatedSize": 258716,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "programa-29",
+  "EstimatedSize": 978997,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Windows App Certification Kit x64",
+  "EstimatedSize": 80632,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Windows App Certification Kit x64 (OnecoreUAP)",
+  "EstimatedSize": 6640,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "programa-57",
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Microsoft Visual C++ 2012 x86 Minimum Runtime - 11.0.61030",
+  "EstimatedSize": 1772,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "ENE_MousePad_HAL",
+  "EstimatedSize": 2346,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Windows Software Development Kit - Windows 10.0.26100.7705",
+  "EstimatedSize": 2374627,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Microsoft Windows Desktop Runtime - 6.0.36 (x86)",
+  "EstimatedSize": 199431,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "ENE_X_AIC_HAL",
+  "EstimatedSize": 2838,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "@BIOS",
+  "EstimatedSize": 25273,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Microsoft Visual C++ 2012 Redistributable (x64) - 11.0.61030",
+  "EstimatedSize": 21014,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Windows SDK for Windows Store Apps Headers OnecoreUap",
+  "EstimatedSize": 5540,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Windows SDK Desktop Headers x64",
+  "EstimatedSize": 160,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Windows SDK for Windows Store Apps",
+  "EstimatedSize": 96,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "WinAppDeploy",
+  "EstimatedSize": 3012,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Windows SDK Desktop Headers x86",
+  "EstimatedSize": 89840,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Python Launcher",
+  "EstimatedSize": 1560,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Microsoft Visual C++ 2013 x86 Additional Runtime - 12.0.40664",
+  "EstimatedSize": 9456,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "programa-14",
+  "EstimatedSize": 14530,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "programa-75",
+  "EstimatedSize": 2786,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Microsoft XNA Framework Redistributable 4.0 Refresh",
+  "EstimatedSize": 9685,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Microsoft Visual Studio Setup WMI Provider",
+  "EstimatedSize": 4904,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "GService",
+  "EstimatedSize": 165,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Windows SDK Desktop Tools x86",
+  "EstimatedSize": 20788,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Windows App Certification Kit SupportedApiList x86",
+  "EstimatedSize": 2528,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Windows SDK for Windows Store Apps Contracts",
+  "EstimatedSize": 13844,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Windows Mobile Extension SDK",
+  "EstimatedSize": 436,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "SDK ARM64 Additions",
+  "EstimatedSize": 436,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "AMD GPIO2 Driver",
+  "EstimatedSize": 57,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "WinRT Intellisense Desktop - Other Languages",
+  "EstimatedSize": 7088,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Windows SDK Desktop Tools x64",
+  "EstimatedSize": 21780,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "WinRT Intellisense IoT - en-us",
+  "EstimatedSize": 436,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Windows SDK OnecoreUap Headers x86",
+  "EstimatedSize": 6756,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Microsoft Visual C++ 2010  x86 Redistributable - 10.0.40219",
+  "EstimatedSize": 11417,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": null,
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": null,
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": null,
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": null,
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": null,
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": null,
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": null,
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Realtek Audio Driver",
+  "EstimatedSize": 396404,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Windows SDK Modern Versioned Developer Tools",
+  "EstimatedSize": 8268,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Windows Desktop Extension SDK Contracts",
+  "EstimatedSize": 688,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Microsoft Visual C++ 2013 Redistributable (x86) - 12.0.30501",
+  "EstimatedSize": 17600,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Windows SDK for Windows Store Apps DirectX x86 Remote",
+  "EstimatedSize": 3252,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Windows SDK Signing Tools",
+  "EstimatedSize": 11160,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Windows SDK Facade Windows WinMD Versioned",
+  "EstimatedSize": 164,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Microsoft .NET Host - 6.0.36 (x86)",
+  "EstimatedSize": 380,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Universal CRT Tools x86",
+  "EstimatedSize": 1644,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Windows Desktop Extension SDK",
+  "EstimatedSize": 72,
+  "SystemComponent": 1,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "RGB Fusion",
+  "EstimatedSize": 156264,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "programa-68",
+  "EstimatedSize": 342033,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "programa-44",
+  "EstimatedSize": 1093872,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Deno",
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "programa-23",
+  "EstimatedSize": 141504,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "programa-54",
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "FFmpeg",
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Microsoft OneDrive",
+  "EstimatedSize": 570341,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "programa-55",
+  "EstimatedSize": 567276,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "programa-28",
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "programa-84",
+  "EstimatedSize": null,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Ollama version 0.34.2",
+  "EstimatedSize": 2891916,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "programa-67",
+  "EstimatedSize": 201142,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Microsoft Visual Studio Code (User)",
+  "EstimatedSize": 1048749,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Python 3.12.10 (64-bit)",
+  "EstimatedSize": 157077,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ },
+ {
+  "DisplayName": "Python 3.14.3 (64-bit)",
+  "EstimatedSize": 175518,
+  "SystemComponent": null,
+  "ParentKeyName": null
+ }
+]

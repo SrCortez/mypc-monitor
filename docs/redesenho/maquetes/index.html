@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>MyPC Monitor — maquetes do visual novo</title>
+<script src="dados.js"></script>
+<style>
+:root{
+  --font:"Segoe UI Variable Text","Segoe UI Variable","Segoe UI",system-ui,sans-serif;
+  --font-num:"Segoe UI Variable Display","Segoe UI Variable","Segoe UI",system-ui,sans-serif;
+  /* paleta unica dos graficos (validada p/ escuro e claro) */
+  --s-cpu:#3b8eea; --s-gpu:#e5a50a; --s-ram:#9a6cf0; --s-vram:#2fb67c; --s-temp:#e5534b; --s-off:#7b8794;
+}
+/* ---------- temas ---------- */
+body[data-tema=escuro]{--bg:#16181d;--bg2:#1d2027;--card:#22262e;--card2:#2a2f39;--borda:#ffffff12;--txt:#e8eaee;--txt2:#9aa3ae;--txt3:#6b7480;--acento:#4cc2ff;--grade:#ffffff10}
+body[data-tema=claro]{--bg:#f3f3f3;--bg2:#ebedf0;--card:#ffffff;--card2:#f6f7f9;--borda:#0000000f;--txt:#1b1d21;--txt2:#5d6570;--txt3:#8a929c;--acento:#0067c0;--grade:#0000000d;
+  --s-cpu:#1f6fd1; --s-gpu:#b77d00; --s-ram:#7a4bd6; --s-vram:#178a5b; --s-temp:#c83a33}
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--font);background:#0c0d10;color:var(--txt);font-size:14px}
+.topo{display:flex;gap:16px;align-items:center;padding:10px 18px;background:#0c0d10;color:#ccd;font-size:13px;flex-wrap:wrap}
+.topo b{color:#fff}
+.seg{display:inline-flex;background:#20232a;border-radius:8px;padding:3px}
+.seg button{background:none;border:0;color:#aab;padding:6px 12px;border-radius:6px;cursor:pointer;font:inherit}
+.seg button.on{background:#3a3f4b;color:#fff}
+.desc{color:#8a92a0;flex:1;min-width:300px}
+/* ---------- janela ---------- */
+.janela{margin:0 18px 18px;border-radius:10px;overflow:hidden;background:var(--bg);display:grid;grid-template-columns:auto 1fr;height:760px;box-shadow:0 10px 40px #0008;border:1px solid #ffffff14}
+nav{background:var(--bg2);padding:12px 8px;display:flex;flex-direction:column;gap:2px;width:210px;transition:width .2s}
+nav .marca{display:flex;align-items:center;gap:10px;padding:6px 10px 16px;font-weight:600}
+nav .marca i{width:22px;height:22px;border-radius:6px;background:linear-gradient(135deg,var(--acento),var(--s-ram));display:block}
+nav a{display:flex;align-items:center;gap:12px;padding:9px 12px;border-radius:6px;color:var(--txt2);cursor:pointer;position:relative;user-select:none}
+nav a:hover{background:var(--card)}
+nav a.on{background:var(--card);color:var(--txt)}
+nav a.on::before{content:"";position:absolute;left:0;top:10px;bottom:10px;width:3px;border-radius:3px;background:var(--acento)}
+nav svg{width:18px;height:18px;flex:none;stroke:currentColor;fill:none;stroke-width:1.6}
+nav .fim{margin-top:auto}
+.chave{display:flex;align-items:center;gap:10px;padding:9px 12px;color:var(--txt2)}
+.sw{width:36px;height:18px;border-radius:9px;border:1.5px solid var(--txt2);position:relative;cursor:pointer;flex:none}
+.sw::after{content:"";position:absolute;width:10px;height:10px;border-radius:50%;background:var(--txt2);top:2.5px;left:3px;transition:.15s}
+.sw.on{background:var(--acento);border-color:var(--acento)}.sw.on::after{left:20px;background:#fff}
+main{overflow:auto;padding:22px 26px}
+h1{font-family:var(--font-num);font-size:26px;font-weight:600;margin:0 0 4px}
+.sub{color:var(--txt2);font-size:13px;margin-bottom:18px}
+.grade{display:grid;gap:12px}
+.g4{grid-template-columns:repeat(4,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g2{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--card);border:1px solid var(--borda);border-radius:8px;padding:14px 16px;position:relative}
+.rot{font-size:12px;color:var(--txt2);display:flex;align-items:center;gap:6px}
+.rot .pt{width:8px;height:8px;border-radius:2px}
+.num{font-family:var(--font-num);font-size:34px;font-weight:600;line-height:1.1;margin:6px 0 2px;font-variant-numeric:tabular-nums}
+.num small{font-size:16px;color:var(--txt2);font-weight:500;margin-left:2px}
+.det{font-size:12px;color:var(--txt2);font-variant-numeric:tabular-nums}
+.tend{font-size:12px;font-variant-numeric:tabular-nums}
+.tend.sobe{color:var(--s-temp)}.tend.desce{color:var(--s-vram)}
+.spark{display:block;width:100%;height:42px;margin-top:8px}
+.titulo2{font-size:14px;font-weight:600;margin:20px 0 10px;display:flex;justify-content:space-between;align-items:baseline}
+.titulo2 span{font-weight:400;color:var(--txt2);font-size:12px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+td,th{padding:7px 8px;text-align:left;font-size:13px}
+th{color:var(--txt2);font-weight:500;font-size:12px;border-bottom:1px solid var(--borda)}
+tr+tr td{border-top:1px solid var(--borda)}
+td.n{text-align:right;white-space:nowrap}
+.barra{height:6px;border-radius:3px;background:var(--card2);overflow:hidden;min-width:80px}
+.barra i{display:block;height:100%;border-radius:3px}
+.pilulas{display:flex;gap:6px;margin-bottom:14px}
+.pilulas button{border:1px solid var(--borda);background:var(--card);color:var(--txt2);padding:5px 12px;border-radius:14px;font:inherit;font-size:12px;cursor:pointer}
+.pilulas button.on{background:var(--acento);color:#fff;border-color:transparent}
+.leg{display:flex;gap:14px;font-size:12px;color:var(--txt2);margin:4px 0 8px}
+.leg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+svg text{font-family:var(--font);fill:var(--txt3);font-size:11px}
+.aviso{color:var(--s-temp)}
+.disco-linha{display:grid;grid-template-columns:42px 1fr 150px;gap:12px;align-items:center;padding:8px 0}
+.disco-linha .barra{height:10px}
+.ovl-palco{height:260px;border-radius:8px;background:linear-gradient(135deg,#2a5a8a,#6a3a6a 60%,#c0703a);position:relative;overflow:hidden}
+.ovl-palco::after{content:"(janela de outro programa por trás)";position:absolute;bottom:10px;right:14px;color:#fff8;font-size:12px}
+.ovl{position:absolute;top:16px;right:16px;background:#101216cc;backdrop-filter:blur(8px);border-radius:8px;padding:8px 12px;font-variant-numeric:tabular-nums;color:#fff;font-size:13px;line-height:1.55}
+.ovl .l{display:grid;grid-template-columns:34px 44px 52px;gap:4px}
+.ovl .t{color:#8a929c}
+.ovl .r{text-align:right}
+
+/* ===== Direcao B: Cockpit (denso, so icones, numeros mono, cartoes com faixa) ===== */
+body[data-dir=B] nav{width:60px}
+body[data-dir=B] nav a span,body[data-dir=B] nav .marca span,body[data-dir=B] .chave span{display:none}
+body[data-dir=B] nav a{justify-content:center;padding:11px}
+body[data-dir=B] .chave{justify-content:center;padding:9px 0}
+body[data-dir=B] .card{border-radius:4px;border:0;border-top:2px solid var(--cor,var(--borda));padding:10px 12px}
+body[data-dir=B] .num{font-family:"Cascadia Mono","Consolas",monospace;font-size:30px;font-weight:500}
+body[data-dir=B] main{padding:16px 18px}
+body[data-dir=B] .grade{gap:8px}
+body[data-dir=B] h1{font-size:18px;text-transform:uppercase;letter-spacing:.08em}
+body[data-dir=B] .rot{text-transform:uppercase;letter-spacing:.06em;font-size:11px}
+
+/* ===== Direcao C: Editorial (sem cartoes, divisorias, numeros enormes) ===== */
+body[data-dir=C] .card{background:transparent;border:0;border-radius:0;border-left:1px solid var(--borda);padding:4px 18px}
+body[data-dir=C] .grade>.card:first-child{border-left:0;padding-left:0}
+body[data-dir=C] .num{font-size:46px;font-weight:300;letter-spacing:-.02em}
+body[data-dir=C] h1{font-size:34px;font-weight:300}
+body[data-dir=C] nav{background:var(--bg);border-right:1px solid var(--borda)}
+body[data-dir=C] nav a.on{background:transparent;color:var(--acento);font-weight:600}
+body[data-dir=C] nav a.on::before{display:none}
+body[data-dir=C] .painel{border-top:1px solid var(--borda);padding-top:6px}
+body[data-dir=C] main{padding:28px 40px}
+
+/* B: menu recolhido que abre ao passar o cursor; alfinete fixa aberto */
+body[data-dir=B] .janela{position:relative;grid-template-columns:60px 1fr}
+body[data-dir=B] nav{position:absolute;z-index:5;top:0;bottom:0;left:0;box-shadow:none;transition:width .2s .25s}
+body[data-dir=B] nav:hover{transition-delay:.1s}
+body[data-dir=B] nav:hover,body[data-dir=B].fixo nav{width:210px;box-shadow:4px 0 24px #0006}
+body[data-dir=B].fixo nav{position:static;box-shadow:none}
+body[data-dir=B].fixo .janela{grid-template-columns:210px 1fr}
+body[data-dir=B] main{grid-column:2}
+body[data-dir=B] nav:hover a span,body[data-dir=B] nav:hover .marca span,body[data-dir=B] nav:hover .chave span,
+body[data-dir=B].fixo nav a span,body[data-dir=B].fixo nav .marca span,body[data-dir=B].fixo .chave span{display:inline}
+body[data-dir=B] nav:hover a,body[data-dir=B].fixo nav a{justify-content:flex-start;padding:9px 12px}
+body[data-dir=B] nav:hover .chave,body[data-dir=B].fixo .chave{justify-content:flex-start;padding:9px 12px}
+body[data-dir=B] nav span{white-space:nowrap}
+.pino{margin-left:auto;cursor:pointer;opacity:.6;display:none;border:0;background:none;color:inherit;padding:2px}
+.pino:hover{opacity:1}
+body[data-dir=B] nav:hover .pino,body[data-dir=B].fixo .pino{display:block}
+body.fixo .pino{opacity:1;color:var(--acento)}
+nav .marca{white-space:nowrap}
+</style>
+</head>
+<body data-tema="escuro" data-dir="A">
+<div class="topo">
+  <b>Maquete</b>
+  <div class="seg" id="dirs"><button data-v="A" class="on">A · Fluent</button><button data-v="B">B · Cockpit</button><button data-v="C">C · Editorial</button></div>
+  <div class="seg" id="temas"><button data-v="escuro" class="on">Escuro</button><button data-v="claro">Claro</button></div>
+  <div class="desc" id="desc"></div>
+</div>
+<div class="janela">
+  <nav id="nav"></nav>
+  <main id="main"></main>
+</div>
+<script>
+const D = DADOS;
+const IC = {
+ aovivo:'<path d="M3 12h4l3-7 4 14 3-7h4"/>',
+ hw:'<rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/>',
+ hist:'<path d="M3 3v18h18"/><path d="M7 14l4-4 3 3 5-6"/>',
+ sess:'<rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/>',
+ prog:'<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>',
+ armaz:'<ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/>',
+ ovl:'<rect x="2" y="4" width="20" height="16" rx="2"/><rect x="13" y="7" width="6" height="5" rx="1"/>'
+};
+const PAGS=[['aovivo','Ao vivo'],['hw','Hardware'],['hist','Histórico'],['sess','Sessões'],['prog','Programas'],['armaz','Armazenamento'],['ovl','Overlay']];
+const DESC={A:'Estilo Windows 11: menu lateral com ícone + nome, cartões arredondados, acento azul do sistema. O mais "nativo".',
+ B:'Painel denso: menu só com ícones que abre ao passar o cursor (alfinete fixa aberto), números monoespaçados, cartões com faixa da cor da série. Cabe mais na tela.',
+ C:'Editorial: sem caixas, divisórias finas, números grandes e leves. O mais limpo e arejado.'};
+let pag='aovivo', subArm='resumo', periodo=14;
+const css=v=>getComputedStyle(document.body).getPropertyValue(v).trim();
+const gb=b=>(b/1e9).toLocaleString('pt-BR',{maximumFractionDigits:1})+' GB';
+const fmtH=s=>{const h=Math.floor(s/3600),m=Math.round(s%3600/60);return h+'h'+String(m).padStart(2,'0')};
+const pct=v=>v==null?'—':(v/10).toLocaleString('pt-BR',{maximumFractionDigits:0});
+const A=D.agora;
+
+function spark(vals,cor,max){
+  const w=300,h=42,n=vals.length;max=max||Math.max(...vals.filter(v=>v!=null),1);
+  let d='';vals.forEach((v,i)=>{if(v==null)return;const x=i/(n-1)*w,y=h-2-(v/max)*(h-4);d+=(d?'L':'M')+x.toFixed(1)+' '+y.toFixed(1)});
+  return `<svg class="spark" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none"><path d="${d} L${w} ${h} L0 ${h}Z" fill="${cor}" opacity=".12"/><path d="${d}" fill="none" stroke="${cor}" stroke-width="1.6" vector-effect="non-scaling-stroke"/></svg>`;
+}
+function tend(atual,serie){const ini=serie.slice(0,10).filter(v=>v!=null);const m=ini.reduce((a,b)=>a+b,0)/ini.length;const d=(atual-m)/10;
+  if(Math.abs(d)<1)return '<span class="tend">estável na última hora</span>';
+  return `<span class="tend ${d>0?'sobe':'desce'}">${d>0?'▲':'▼'} ${Math.abs(d).toFixed(0)} pts vs. 1 h atrás</span>`}
+function card(rot,cor,num,un,det,serie,max,extra){
+  return `<div class="card" style="--cor:${cor}"><div class="rot"><i class="pt" style="background:${cor}"></i>${rot}</div>
+  <div class="num">${num}<small>${un}</small></div><div class="det">${det}</div>${extra||''}${serie?spark(serie,cor,max):''}</div>`}
+const col=i=>D.hora.map(r=>r[i]);
+
+function aoVivo(){
+  const c=css('--s-cpu'),g=css('--s-gpu'),r=css('--s-ram'),v=css('--s-vram');
+  const top=(k,f)=>(D.top[k]||[]).slice(0,5).map(([n,x])=>`<tr><td>${n}</td><td class="n">${f(x)}</td></tr>`).join('');
+  return `<h1>Ao vivo</h1><div class="sub">Agora · leitura de ${new Date(A.timestamp*1000).toLocaleTimeString('pt-BR')}</div>
+  <div class="grade g4">
+   ${card('CPU',c,pct(A.cpu_uso),'%',`${(A.cpu_temp/10).toFixed(0)} °C · ${(A.cpu_clock/1000).toFixed(1).replace('.',',')} GHz · ${(A.cpu_watts/10).toFixed(0)} W`,col(1),null,'<div>'+tend(A.cpu_uso,col(1))+'</div>')}
+   ${card('GPU',g,pct(A.gpu_uso),'%',`${(A.gpu_temp/10).toFixed(0)} °C · ${(A.gpu_watts/10).toFixed(0)} W`,col(2),null,'<div>'+tend(A.gpu_uso,col(2))+'</div>')}
+   ${card('Memória',r,pct(A.ram_uso),'%',`${(A.ram_mb/1024).toFixed(1).replace('.',',')} de 31,9 GB`,col(3),null,'<div>'+tend(A.ram_uso,col(3))+'</div>')}
+   ${card('VRAM',v,(A.gpu_vram_mb/1024).toFixed(1).replace('.',','),' GB',`de ${(A.gpu_vram_total_mb/1024).toFixed(0)} GB`,col(4),A.gpu_vram_total_mb)}
+  </div>
+  <div class="titulo2">Quem está consumindo <span>última leitura do coletor</span></div>
+  <div class="grade g3">
+   <div class="card painel"><div class="rot"><i class="pt" style="background:${c}"></i>Mais CPU</div><table>${top('1',x=>(x/100).toFixed(1).replace('.',',')+'%')}</table></div>
+   <div class="card painel"><div class="rot"><i class="pt" style="background:${r}"></i>Mais memória</div><table>${top('2',x=>(x/1024).toFixed(1).replace('.',',')+' GB')}</table></div>
+   <div class="card painel"><div class="rot"><i class="pt" style="background:${g}"></i>Mais GPU</div><table>${top('3',x=>(x/100).toFixed(1).replace('.',',')+'%')}</table></div>
+  </div>`}
+
+function hardware(){
+  const t=css('--s-temp');
+  return `<h1>Hardware</h1><div class="sub">AMD Ryzen 5 PRO 4650G · NVIDIA RTX 3060 Ti · 32 GB</div>
+  <div class="grade g4">
+   ${card('Temperatura CPU',t,(A.cpu_temp/10).toFixed(0),' °C','Tctl/Tdie',col(5),1000)}
+   ${card('Temperatura GPU',t,(A.gpu_temp/10).toFixed(0),' °C','núcleo',col(6),1000)}
+   ${card('Consumo CPU',css('--s-cpu'),(A.cpu_watts/10).toFixed(0),' W','pacote')}
+   ${card('Consumo GPU',css('--s-gpu'),(A.gpu_watts/10).toFixed(0),' W','placa')}
+   ${card('Ventoinha CPU',css('--s-off'),A.ventoinha_cpu_rpm,' RPM','')}
+   ${card('Ventoinha GPU',css('--s-off'),A.ventoinha_gpu_rpm,' RPM','')}
+   ${card('Disco',css('--s-vram'),(A.disco_leitura_kbs/1024).toFixed(1).replace('.',','),' MB/s',`lendo · escrevendo ${(A.disco_escrita_kbs/1024).toFixed(1).replace('.',',')} MB/s`)}
+   ${card('Rede',css('--s-ram'),A.rede_baixada_kbs,' KB/s',`baixando · enviando ${A.rede_enviada_kbs} KB/s`)}
+  </div>`}
+
+function linhas(series,w,h,ymax,ts,unid){
+  let s=`<svg viewBox="0 0 ${w} ${h}" style="width:100%;height:${h}px">`;
+  for(let k=0;k<=4;k++){const y=10+(h-30)*k/4;s+=`<line x1="34" x2="${w}" y1="${y}" y2="${y}" stroke="${css('--grade')}"/><text x="0" y="${y+4}">${Math.round(ymax*(1-k/4))}${unid}</text>`}
+  const n=ts.length;
+  for(let k=0;k<n;k+=Math.floor(n/6)){const x=34+(w-34)*k/(n-1);s+=`<text x="${x}" y="${h-4}" text-anchor="middle">${new Date(ts[k]*1000).toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'})}</text>`}
+  series.forEach(([vals,cor,dash])=>{let d='';vals.forEach((v,i)=>{if(v==null){d+=' ';return}const x=34+(w-34)*i/(n-1),y=10+(h-30)*(1-v/ymax);d+=(d&&!d.endsWith(' ')?'L':'M')+x.toFixed(1)+' '+y.toFixed(1)});
+    s+=`<path d="${d}" fill="none" stroke="${cor}" stroke-width="1.6" ${dash?'stroke-dasharray="4 3"':''}/>`});
+  return s+'</svg>'}
+function historico(){
+  const ts=D.dia.map(r=>r[0]*60>1e10?r[0]:r[0]*60);
+  const um=D.dia.map(r=>r[1]==null?null:r[1]/10),gp=D.dia.map(r=>r[3]==null?null:r[3]/10),ra=D.dia.map(r=>r[4]==null?null:r[4]/10);
+  const tc=D.dia.map(r=>r[5]==null?null:r[5]/10),tg=D.dia.map(r=>r[6]==null?null:r[6]/10);
+  return `<h1>Histórico</h1><div class="sub">Últimas 24 horas · média de cada 5 minutos</div>
+  <div class="pilulas"><button>6 h</button><button class="on">24 h</button><button>7 dias</button><button>30 dias</button></div>
+  <div class="card"><div class="titulo2" style="margin-top:0">Uso <span></span></div>
+   <div class="leg"><span><i style="background:${css('--s-cpu')}"></i>CPU</span><span><i style="background:${css('--s-gpu')}"></i>GPU</span><span><i style="background:${css('--s-ram')}"></i>Memória</span></div>
+   ${linhas([[um,css('--s-cpu')],[gp,css('--s-gpu')],[ra,css('--s-ram')]],900,200,100,ts,'%')}</div>
+  <div class="card" style="margin-top:12px"><div class="titulo2" style="margin-top:0">Temperatura <span></span></div>
+   <div class="leg"><span><i style="background:${css('--s-cpu')}"></i>CPU</span><span><i style="background:${css('--s-gpu')}"></i>GPU</span></div>
+   ${linhas([[tc,css('--s-cpu')],[tg,css('--s-gpu')]],900,170,100,ts,'°')}</div>`}
+
+function porDia(){
+  const dias={};const fim=D.agora.timestamp;
+  for(let k=periodo-1;k>=0;k--){const d=new Date((fim-k*86400)*1000);d.setHours(0,0,0,0);dias[d.getTime()/1000]={lig:0,uso:0,susp:0}}
+  D.sessoes.forEach(([i,f,e])=>{Object.keys(dias).forEach(d0=>{d0=+d0;const a=Math.max(i,d0),b=Math.min(f,d0+86400);if(b>a){
+    if(e==='ligado')dias[d0].lig+=b-a;else if(e==='em_uso')dias[d0].uso+=b-a;else if(e==='suspenso')dias[d0].susp+=b-a}})});
+  return dias}
+function sessoes(){
+  const dias=porDia();const ks=Object.keys(dias);const w=900,h=260,bw=(w-40)/ks.length;
+  let lig=0,uso=0;let s=`<svg viewBox="0 0 ${w} ${h}" style="width:100%;height:${h}px">`;
+  [0,6,12,18,24].forEach(v=>{const y=10+(h-40)*(1-v/24);s+=`<line x1="30" x2="${w}" y1="${y}" y2="${y}" stroke="${css('--grade')}"/><text x="0" y="${y+4}">${v}h</text>`});
+  ks.forEach((k,i)=>{const d=dias[k];lig+=d.lig;uso+=d.uso;const x=34+i*bw;const hl=(h-40)*d.lig/86400,hu=(h-40)*d.uso/86400;
+    s+=`<rect x="${x+bw*.15}" y="${10+(h-40)-hl}" width="${bw*.7}" height="${hl}" rx="3" fill="${css('--s-cpu')}" opacity=".35"/>`;
+    s+=`<rect x="${x+bw*.15}" y="${10+(h-40)-hu}" width="${bw*.7}" height="${hu}" rx="3" fill="${css('--s-cpu')}"/>`;
+    const dt=new Date(k*1000);s+=`<text x="${x+bw/2}" y="${h-12}" text-anchor="middle">${String(dt.getDate()).padStart(2,'0')}/${String(dt.getMonth()+1).padStart(2,'0')}</text>`});
+  s+='</svg>';
+  return `<h1>Sessões</h1><div class="sub">Quanto tempo o computador ficou ligado e em uso por dia</div>
+  <div class="pilulas"><button class="${periodo==14?'on':''}" onclick="periodo=14;render()">14 dias</button><button class="${periodo==30?'on':''}" onclick="periodo=30;render()">30 dias</button></div>
+  <div class="grade g3" style="margin-bottom:12px">
+   ${card('Ligado no período',css('--s-cpu'),fmtH(lig),'',`média ${fmtH(lig/ks.length)} por dia`)}
+   ${card('Em uso',css('--s-cpu'),fmtH(uso),'',`${Math.round(uso/lig*100)}% do tempo ligado`)}
+   ${card('Quedas sem aviso',css('--s-temp'),D.sessoes.filter(x=>x[3]==='inesperado'||x[3]==='queda').length,'','dias marcados com ⚠ no gráfico')}
+  </div>
+  <div class="card"><div class="leg"><span><i style="background:${css('--s-cpu')};opacity:.35"></i>Ligado</span><span><i style="background:${css('--s-cpu')}"></i>Em uso</span></div>${s}</div>`}
+
+function programas(){
+  const mx=D.foco7d[0][1];
+  return `<h1>Programas</h1><div class="sub">Tempo com o programa na frente · últimos 7 dias</div>
+  <div class="pilulas"><button>Hoje</button><button class="on">7 dias</button><button>30 dias</button></div>
+  <div class="card"><table><tr><th>Programa</th><th style="width:45%"></th><th class="n">Na frente</th></tr>
+  ${D.foco7d.map(([n,s])=>`<tr><td>${n}</td><td><div class="barra"><i style="width:${s/mx*100}%;background:${css('--s-ram')}"></i></div></td><td class="n">${fmtH(s)}</td></tr>`).join('')}</table></div>`}
+
+function armaz(){
+  const subs=[['resumo','Resumo'],['pastas','Pastas'],['tipo','Por tipo'],['limpeza','Limpeza']];
+  let corpo='';
+  if(subArm==='resumo'){
+    corpo=`<div class="card">${D.discos.map(([d,t,l,u])=>{const p=u/t*100,baixo=l<20e9;return `<div class="disco-linha"><b>${d}</b><div class="barra"><i style="width:${p}%;background:${baixo?css('--s-temp'):css('--s-cpu')}"></i></div><div class="det ${baixo?'aviso':''}">${gb(l)} livres de ${gb(t)}${baixo?' ⚠':''}</div></div>`}).join('')}</div>`;
+  } else if(subArm==='pastas'){
+    const mx=D.pastas[0][2];
+    corpo=`<div class="card"><table><tr><th>Maiores pastas do C:</th><th style="width:35%"></th><th class="n">Tamanho</th></tr>${D.pastas.map(([d,c,b])=>`<tr><td>${c}</td><td><div class="barra"><i style="width:${b/mx*100}%;background:${css('--s-cpu')}"></i></div></td><td class="n">${gb(b)}</td></tr>`).join('')}</table></div>`;
+  } else if(subArm==='tipo'){
+    const tot=D.tipos.reduce((a,x)=>a+x[1],0);const pal=[css('--s-cpu'),css('--s-gpu'),css('--s-ram'),css('--s-vram'),css('--s-temp'),css('--s-off')];
+    let ac=0;const anel=D.tipos.slice(0,6).map((x,i)=>{const f=x[1]/tot;const a0=ac*2*Math.PI,a1=(ac+f)*2*Math.PI;ac+=f;
+      const p=(a)=>[90+70*Math.sin(a),90-70*Math.cos(a)];const [x0,y0]=p(a0),[x1,y1]=p(a1-.01);
+      return `<path d="M${x0} ${y0} A70 70 0 ${f>.5?1:0} 1 ${x1} ${y1}" stroke="${pal[i]}" stroke-width="22" fill="none"/>`}).join('');
+    corpo=`<div class="grade" style="grid-template-columns:220px 1fr"><div class="card" style="text-align:center"><svg viewBox="0 0 180 180" width="180">${anel}<path d="M${90+70*Math.sin(ac*2*Math.PI)} ${90-70*Math.cos(ac*2*Math.PI)} A70 70 0 0 1 90 20" stroke="${css('--card2')}" stroke-width="22" fill="none"/><text x="90" y="88" text-anchor="middle" style="font-size:18px;fill:var(--txt);font-weight:600">${(tot/1e12).toFixed(1).replace('.',',')} TB</text><text x="90" y="106" text-anchor="middle">nos 14 maiores tipos</text></svg></div>
+    <div class="card"><table><tr><th>Tipo</th><th style="width:35%"></th><th class="n">Espaço</th><th class="n">Arquivos</th><th class="n">%</th></tr>
+    ${D.tipos.map(([e,b,n],i)=>`<tr><td><i class="pt" style="display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:6px;background:${i<6?pal[i]:css('--s-off')}"></i>${e}</td><td><div class="barra"><i style="width:${b/D.tipos[0][1]*100}%;background:${i<6?pal[i]:css('--s-off')}"></i></div></td><td class="n">${gb(b)}</td><td class="n">${n.toLocaleString('pt-BR')}</td><td class="n">${(b/tot*100).toFixed(1).replace('.',',')}</td></tr>`).join('')}</table></div></div>`;
+  } else {
+    corpo=`<div class="card"><div class="det">Sugestões de limpeza (nunca apaga nada — só mostra). Mesma tabela de hoje, com o visual dos cartões.</div></div>`;
+  }
+  return `<h1>Armazenamento</h1><div class="sub">Foto diária de cada disco · ${D.discos.length} discos</div>
+  <div class="grade g4" style="margin-bottom:12px">${D.discos.map(([d,t,l])=>card('Disco '+d,l<20e9?css('--s-temp'):css('--s-cpu'),gb(l).replace(' GB',''),' GB',`livres de ${gb(t)}`+(l<20e9?' · <span class=aviso>abaixo do limite</span>':''))).join('')}</div>
+  <div class="pilulas">${subs.map(([k,n])=>`<button class="${subArm===k?'on':''}" onclick="subArm='${k}';render()">${n}</button>`).join('')}</div>${corpo}`}
+
+function overlay(){
+  const l=(t,u,te)=>`<div class="l"><span class="t">${t}</span><span class="r">${u}</span><span class="r">${te}</span></div>`;
+  return `<h1>Overlay</h1><div class="sub">Caixinha sobre outras janelas — uma linha por peça, título em cinza (mesmo desenho decidido na produção)</div>
+  <div class="ovl-palco"><div class="ovl">${l('CPU',pct(A.cpu_uso)+'%',(A.cpu_temp/10).toFixed(0)+' °C')}${l('GPU',pct(A.gpu_uso)+'%',(A.gpu_temp/10).toFixed(0)+' °C')}${l('RAM',pct(A.ram_uso)+'%','')}</div></div>
+  <div class="det" style="margin-top:10px">Fundo translúcido com desfoque (acrílico) onde o Windows permitir; sem desfoque, a caixa escura de hoje.</div>`}
+
+const PG={aovivo:aoVivo,hw:hardware,hist:historico,sess:sessoes,prog:programas,armaz:armaz,ovl:overlay};
+function render(){
+  document.getElementById('nav').innerHTML=`<div class="marca"><i></i><span>MyPC Monitor</span><button class="pino" title="Fixar menu aberto" onclick="document.body.classList.toggle('fixo')"><svg viewBox='0 0 24 24' style='width:16px;height:16px'><path d='M9 3h6l-1 6 4 4H6l4-4zM12 13v8'/></svg></button></div>`+
+   PAGS.map(([k,n])=>`<a class="${pag===k?'on':''}" onclick="pag='${k}';render()" title="${n}"><svg viewBox="0 0 24 24">${IC[k]}</svg><span>${n}</span></a>`).join('')+
+   `<div class="fim"></div><div class="chave"><div class="sw on" onclick="this.classList.toggle('on')"></div><span>Overlay</span></div>`;
+  document.getElementById('main').innerHTML=PG[pag]();
+  document.getElementById('desc').textContent=DESC[document.body.dataset.dir]+'  ·  Dados reais desta máquina, '+D.gerado+'.';
+}
+function seg(id,attr){document.querySelectorAll('#'+id+' button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#'+id+' button').forEach(x=>x.classList.remove('on'));b.classList.add('on');document.body.dataset[attr]=b.dataset.v;render()})}
+seg('dirs','dir');seg('temas','tema');render();
+</script>
+</body>
+</html>
