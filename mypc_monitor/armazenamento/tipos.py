@@ -15,31 +15,37 @@ from pathlib import Path
 
 from mypc_monitor.armazenamento import foto
 
-TIPOS = ("videos", "musicas", "imagens", "imagens_de_disco", "instaladores",
-         "compactados", "documentos", "outros")
+TIPOS = ("videos", "musicas", "imagens", "imagens_de_disco", "programas",
+         "instaladores", "compactados", "documentos", "outros")
 
 ROTULOS = {
     "videos": "Vídeos", "musicas": "Músicas e áudio", "imagens": "Imagens",
-    "imagens_de_disco": "Imagens de disco (ISO, VHD)", "instaladores": "Instaladores",
+    "imagens_de_disco": "Imagens de disco (ISO, VHD)",
+    "programas": "Programas e bibliotecas (EXE, DLL)", "instaladores": "Instaladores",
     "compactados": "Compactados", "documentos": "Documentos", "outros": "Outros",
 }
 
 # Paleta categorica distinguivel no tema claro e no escuro.
 CORES = {
     "videos": "#4e79a7", "musicas": "#f28e2b", "imagens": "#59a14f",
-    "imagens_de_disco": "#e15759", "instaladores": "#b07aa1",
+    "imagens_de_disco": "#e15759", "programas": "#ff9da7", "instaladores": "#b07aa1",
     "compactados": "#edc948", "documentos": "#76b7b2", "outros": "#9c9c9c",
 }
 
+# Mapa UNICO de extensoes do projeto: `categorias` deriva o seu daqui
+# (CATEGORIA_DO_TIPO) e `extensoes.descrever` cai aqui quando nao tem texto
+# proprio. Antes eram dois mapas diferentes, e um .dll ou .vhdx fora de
+# Program Files caia em "Outros" com a descricao dizendo outra coisa.
 _POR_EXTENSAO = {}
 for _tipo, _extensoes in (
     ("videos", "mp4 mkv mov avi webm m4v wmv flv ts mts m2ts mpg mpeg 3gp vob"),
     ("musicas", "mp3 flac wav m4a aac ogg opus wma aiff aif alac mid midi"),
     ("imagens", "jpg jpeg png gif webp bmp tif tiff heic heif raw cr2 nef arw dng psd svg ico avif"),
-    ("imagens_de_disco", "iso img vhd vhdx vmdk vdi qcow2 dmg bin cue nrg"),
-    ("instaladores", "exe msi msix msixbundle appx appxbundle apk"),
+    ("imagens_de_disco", "iso img vhd vhdx vmdk vdi qcow2 dmg cue nrg avhdx"),
+    ("programas", "exe dll sys ocx drv cpl scr com so dylib pyd node jar"),
+    ("instaladores", "msi msix msixbundle appx appxbundle apk pkg"),
     ("compactados", "zip rar 7z tar gz tgz bz2 xz zst cab"),
-    ("documentos", "pdf doc docx xls xlsx ppt pptx odt ods odp txt md rtf csv epub"),
+    ("documentos", "pdf doc docx xls xlsx ppt pptx odt ods odp txt md rtf csv epub json"),
 ):
     for _extensao in _extensoes.split():
         _POR_EXTENSAO["." + _extensao] = _tipo

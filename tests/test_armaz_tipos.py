@@ -20,13 +20,14 @@ def test_classifica_pela_extensao_sem_caixa():
     assert tipos.classificar("faixa.flac") == "musicas"
     assert tipos.classificar("win11.iso") == "imagens_de_disco"
     assert tipos.classificar("disco.vhdx") == "imagens_de_disco"
-    assert tipos.classificar("setup.exe") == "instaladores"
+    assert tipos.classificar("setup.exe") == "programas"
     assert tipos.classificar("pacote.msi") == "instaladores"
     assert tipos.classificar("backup.7z") == "compactados"
     assert tipos.classificar("relatorio.pdf") == "documentos"
     assert tipos.classificar("foto.heic") == "imagens"
     assert tipos.classificar("sem_extensao") == "outros"
-    assert tipos.classificar("biblioteca.dll") == "outros"
+    assert tipos.classificar("biblioteca.dll") == "programas"
+    assert tipos.classificar("dados.bin") == "outros"
 
 
 def test_todo_tipo_tem_rotulo_e_cor():
@@ -73,7 +74,7 @@ def test_foto_antiga_sem_tabela_de_tipos_devolve_vazio(tmp_path):
 
 
 def _duas_fotos(tmp_path):
-    for disco, arquivos in (("Q", {"v.mp4": 4 * MB, "s.exe": MB}), ("R", {"i.iso": 3 * MB})):
+    for disco, arquivos in (("Q", {"v.mp4": 4 * MB, "s.msi": MB}), ("R", {"i.iso": 3 * MB})):
         raiz = tmp_path / ("raiz" + disco)
         for nome, tamanho in arquivos.items():
             escrever(raiz / nome, tamanho)

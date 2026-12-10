@@ -42,7 +42,7 @@ def test_foto_le_extensoes_de_uma_categoria_do_maior_para_o_menor(tmp_path):
     finally:
         con.close()
     assert [(l["extensao"], l["bytes"], l["arquivos"]) for l in linhas] == [
-        (".pak", 7 * MB, 2), (".dll", 3 * MB, 1), ("", 10, 1)]
+        (".pak", 7 * MB, 2), ("", 10, 1)]
 
 
 def test_foto_le_extensoes_por_filtro_de_extensao(tmp_path):
@@ -86,3 +86,29 @@ def test_descricao_de_extensoes_comuns_e_desconhecida():
 def test_rotulo_da_extensao():
     assert extensoes.rotulo(".pak") == ".pak"
     assert extensoes.rotulo("") == "(sem extensão)"
+
+
+def test_dll_e_vhdx_fora_de_program_files_tem_categoria_certa():
+    from mypc_monitor.armazenamento import categorias
+    assert categorias.classificar("C:\\Users\\u\\AppData\\Local\\x\\chrome.dll") == "programas"
+    assert categorias.classificar("C:\\Users\\u\\AppData\\Local\\Docker\\docker_data.vhdx") == "imagens_de_disco"
+    assert categorias.classificar("D:\\isos\\win.iso") == "imagens_de_disco"
+    assert categorias.classificar("C:\\Windows\\System32\\x.dll") == "sistema"
+
+
+def test_dll_tem_tipo_proprio_em_por_tipo():
+    from mypc_monitor.armazenamento import tipos
+    assert tipos.classificar("chrome.dll") == "programas"
+    assert tipos.classificar("x.vhdx") == "imagens_de_disco"
+
+
+def test_categoria_e_tipo_usam_o_mesmo_mapa():
+    from mypc_monitor.armazenamento import categorias, tipos
+    for ext, tipo in tipos._POR_EXTENSAO.items():
+        esperado = categorias.CATEGORIA_DO_TIPO[tipo]
+        assert categorias.classificar("D:\\x\\a" + ext) == esperado, ext
+
+
+def test_jsonl_tem_descricao():
+    assert extensoes.descrever(".jsonl") != ""
+    assert extensoes.descrever(".ndjson") != ""

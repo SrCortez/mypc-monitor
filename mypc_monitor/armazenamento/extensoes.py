@@ -34,7 +34,8 @@ DESCRICOES = {
     ".part": "download incompleto", ".partial": "download incompleto",
     ".pst": "caixa de e-mail (Outlook)", ".ost": "caixa de e-mail (Outlook, cópia local)",
     ".blob": "dados de programa", ".idx": "índice", ".pack": "pacote do git",
-    ".lock": "trava de programa", ".json": "configuração/dados (JSON)", ".xml": "dados (XML)",
+    ".lock": "trava de programa", ".json": "configuração/dados (JSON)",
+    ".jsonl": "dados em linhas JSON (logs, conversas)", ".ndjson": "dados em linhas JSON", ".xml": "dados (XML)",
     ".ini": "configuração", ".cfg": "configuração", ".dat_old": "dados antigos",
     # desenvolvimento
     ".pdb": "símbolos de depuração", ".lib": "biblioteca de compilação", ".obj": "arquivo de compilação",

@@ -31,4 +31,4 @@ def test_sem_extensao_ou_desconhecida_e_outros():
 
 def test_toda_categoria_tem_rotulo():
     assert set(categorias.ROTULOS) == set(categorias.CATEGORIAS)
-    assert len(categorias.CATEGORIAS) == 8
+    assert len(categorias.CATEGORIAS) == 9
