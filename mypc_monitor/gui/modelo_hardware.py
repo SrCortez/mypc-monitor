@@ -13,6 +13,7 @@ calcular uma taxa sobre o intervalo de minutos em que a aba ficou escondida
 seria mentir (mesma familia da suspensao).
 """
 
+from mypc_monitor import local
 from mypc_monitor.gui.modelo_ao_vivo import ler_sensores_gui
 from mypc_monitor.maquina import LeitorMaquina
 from mypc_monitor.processos import LeitorProcessos
@@ -58,6 +59,8 @@ class ModeloHardware:
         self._criar_processos = (
             criar_processos if criar_processos is not None else LeitorProcessos
         )
+        # Sem cartao para o que o `local.json` diz que a maquina nao tem.
+        self._sem_sensor = local.campos_sem_sensor()
         self._ativo = False
         self._maquina = None
         self._processos = None
@@ -143,6 +146,7 @@ class ModeloHardware:
                 "fracao": None,
             }
             for chave, titulo, campo, unidade, cor in CARTOES
+            if campo not in self._sem_sensor
         ]
 
     def processos(self):

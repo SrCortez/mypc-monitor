@@ -158,7 +158,7 @@ class AbaAoVivo(QWidget):
 
     def _montar_grade(self, classe, colunas):
         grade = QGridLayout(self._area)
-        for indice in range(4):
+        for indice in range(len(self._modelo.cartoes())):
             widget = classe()
             grade.addWidget(widget, indice // colunas, indice % colunas)
             self._widgets.append(widget)

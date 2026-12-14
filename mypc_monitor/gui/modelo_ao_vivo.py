@@ -10,7 +10,7 @@ parado.
 
 import time
 
-from mypc_monitor import sensores
+from mypc_monitor import local, sensores
 from mypc_monitor.maquina import LeitorMaquina
 from mypc_monitor.processos import LeitorProcessos
 
@@ -40,6 +40,13 @@ _CORES = {
     "vram": estilo.SERIES["vram"],
 }
 
+_CAMPO_PRINCIPAL = {
+    "cpu": "cpu_uso",
+    "gpu": "gpu_uso",
+    "ram": "ram_uso",
+    "vram": "gpu_vram_mb",
+}
+
 
 class ModeloAoVivo:
     def __init__(self, ler_sensores=None, leitor_maquina=None,
@@ -50,6 +57,9 @@ class ModeloAoVivo:
             leitor_processos if leitor_processos is not None else LeitorProcessos()
         )
         self._relogio = relogio if relogio is not None else time.time
+        # O que o `local.json` diz que esta maquina nao tem (GPU dedicada num
+        # mini PC) nao ganha cartao: um traco eterno parecia defeito.
+        self._sem_sensor = local.campos_sem_sensor()
         self._series = {chave: [] for chave in _CORES}
         # A mesma serie em fracao de 0 a 1, amostra por amostra, pela regra
         # de `_fracao`: e' o que o layout "Graficos grandes" desenha numa
@@ -92,12 +102,14 @@ class ModeloAoVivo:
 
     def cartoes(self):
         valores = self._ultimo
-        return [
+        cartoes = [
             self._cartao("cpu", "CPU", "%", self._detalhe_cpu(valores)),
             self._cartao("gpu", "GPU", "%", self._detalhe_gpu(valores)),
             self._cartao("ram", "Memória", "%", self._detalhe_ram(valores)),
             self._cartao("vram", "VRAM", "MB", self._detalhe_vram(valores)),
         ]
+        return [c for c in cartoes
+                if _CAMPO_PRINCIPAL[c["chave"]] not in self._sem_sensor]
 
     def processos(self):
         return self._processos_atuais
@@ -138,13 +150,7 @@ class ModeloAoVivo:
 
     @staticmethod
     def _valor_principal(chave, valores):
-        origem = {
-            "cpu": "cpu_uso",
-            "gpu": "gpu_uso",
-            "ram": "ram_uso",
-            "vram": "gpu_vram_mb",
-        }[chave]
-        return valores.get(origem)
+        return valores.get(_CAMPO_PRINCIPAL[chave])
 
     def _detalhe_cpu(self, valores):
         return self._juntar([

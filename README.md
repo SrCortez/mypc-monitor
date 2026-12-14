@@ -96,7 +96,7 @@ To move it — preferably off the system disk and **never** into a cloud-synced 
 
 Other keys: `"armazenamento": false` turns off disk scans, and `"campos_sem_sensor"` lists
 sensor fields your machine does not have (for example a mini PC without a dedicated GPU),
-so `diagnostico` does not report them as failures.
+so `diagnostico` does not report them as failures and the window and overlay hide them.
 
 Cleanup rules and the low-space threshold are in `regras.json` inside the data folder,
 created on first use with generic rules (temporary files, old installers and archives in

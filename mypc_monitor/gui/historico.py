@@ -13,6 +13,7 @@ from PyQt6.QtWidgets import (
     QComboBox, QHBoxLayout, QLabel, QVBoxLayout, QWidget,
 )
 
+from mypc_monitor import local
 from mypc_monitor.gui import estilo
 from mypc_monitor.gui.componentes import Pilulas
 from mypc_monitor.gui.frescor import texto_atualizado
@@ -139,14 +140,16 @@ def texto_do_ponto(instante, valores, resolucao, janela_s=None, ate=None):
             quando = f"{quando}–{fim} · pico"
         elif marca_pico:
             quando = f"{quando} · pico"
-    return (
-        f"{quando}   "
-        f"CPU {_numero(valores.get('cpu_uso'), SUFIXOS['cpu_uso'])}"
-        f" · {_numero(valores.get('cpu_temp'), SUFIXOS['cpu_temp'])}"
-        f"   ·   "
-        f"GPU {_numero(valores.get('gpu_uso'), SUFIXOS['gpu_uso'])}"
-        f" · {_numero(valores.get('gpu_temp'), SUFIXOS['gpu_temp'])}"
-    )
+    # Peca que o `local.json` diz que a maquina nao tem sai do rodape.
+    sem_sensor = local.campos_sem_sensor()
+    pecas = []
+    for nome, campos in (("CPU", ("cpu_uso", "cpu_temp")),
+                         ("GPU", ("gpu_uso", "gpu_temp"))):
+        numeros = [_numero(valores.get(c), SUFIXOS[c])
+                   for c in campos if c not in sem_sensor]
+        if numeros:
+            pecas.append(f"{nome} {' · '.join(numeros)}")
+    return f"{quando}   {'   ·   '.join(pecas)}"
 
 
 def _formatar_fim(desde, ate, resolucao):
@@ -269,7 +272,10 @@ class AbaHistorico(QWidget):
         # Legenda fora do grafico: a do pyqtgraph fica DENTRO da area de
         # desenho e, no periodo de 30 dias, cobria as curvas.
         legenda = QHBoxLayout()
+        sem_sensor = local.campos_sem_sensor()
         for chave in CORES:
+            if chave in sem_sensor:
+                continue
             item = QLabel(f'<span style="color:{CORES[chave]}">━━</span> {ROTULOS[chave]}')
             item.setObjectName("detalhe")
             legenda.addWidget(item)

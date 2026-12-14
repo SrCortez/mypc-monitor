@@ -13,7 +13,7 @@ ligado. Para outra pasta (de preferencia fora do disco do sistema), crie o
   sao genericas (Temp, Downloads, lixeira).
 - `campos_sem_sensor`: lista de campos de `amostras_5s` que a maquina nao
   tem (GPU dedicada, ventoinhas); o `diagnostico` os mostra a parte, sem
-  falhar. Qualquer outro campo vazio continua sendo FALHOU.
+  falhar, e as telas e o overlay os escondem. Qualquer outro campo vazio continua sendo FALHOU.
 
 Arquivo ilegivel ou invalido vale como ausente (regra 2: nunca derruba nada).
 """

@@ -22,6 +22,8 @@ _CAMPOS = (
     ("gpu_temp", "gpu_temp", "°C"),
 )
 
+CAMPO_POR_CHAVE = {chave: campo for chave, campo, _unidade in _CAMPOS}
+
 _TRACOS = {chave: "—" for chave, _campo, _unidade in _CAMPOS}
 
 

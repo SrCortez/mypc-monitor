@@ -18,8 +18,9 @@ from PyQt6.QtWidgets import (
     QGridLayout, QLabel, QMenu, QSystemTrayIcon, QWidget,
 )
 
+from mypc_monitor import local
 from mypc_monitor.gui import overlay_preferencias
-from mypc_monitor.gui.overlay_modelo import ModeloOverlay
+from mypc_monitor.gui.overlay_modelo import CAMPO_POR_CHAVE, ModeloOverlay
 
 INTERVALO_MS = 1000
 MARGEM_PADRAO = 20
@@ -101,7 +102,14 @@ class JanelaOverlay(QWidget):
         grade.setVerticalSpacing(2)
         fonte = QFont("Consolas", 12)
         self._rotulos = {}
+        sem_sensor = local.campos_sem_sensor()
         for linha, (titulo, *chaves) in enumerate(_LINHAS):
+            # Sem sensor nesta maquina (`local.json`): a celula some, e a linha
+            # inteira quando nao sobra nenhuma.
+            chaves = [None if CAMPO_POR_CHAVE.get(c) in sem_sensor else c
+                      for c in chaves]
+            if not any(chaves):
+                continue
             # So' a cor -- nunca "background: transparent;" aqui. Um QLabel
             # sem folha propria simplesmente nao pinta fundo, e basta; com
             # "background: transparent" a folha da janela deixa de casar

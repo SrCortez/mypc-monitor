@@ -13,7 +13,7 @@ from PyQt6.QtCore import QTimer
 from PyQt6.QtWidgets import QGridLayout, QLabel, QVBoxLayout, QWidget
 
 from mypc_monitor.gui.cartao import Cartao
-from mypc_monitor.gui.modelo_hardware import CARTOES, TOP_PROCESSOS, ModeloHardware
+from mypc_monitor.gui.modelo_hardware import TOP_PROCESSOS, ModeloHardware
 from mypc_monitor.gui.processos_painel import PainelProcessos
 
 INTERVALO_MS = 1000
@@ -30,7 +30,7 @@ class AbaHardware(QWidget):
 
         grade = QGridLayout()
         self._cartoes = []
-        for indice in range(len(CARTOES)):
+        for indice in range(len(self._modelo.cartoes())):
             cartao = Cartao()
             grade.addWidget(cartao, indice // COLUNAS, indice % COLUNAS)
             self._cartoes.append(cartao)
