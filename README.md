@@ -15,6 +15,27 @@ SQLite database. A PyQt6 window reads it.
 
 > The code, comments and UI are in Brazilian Portuguese. This README is in English.
 
+![Live tab: CPU, GPU, memory and VRAM cards and the programs using them](docs/screenshots/ao-vivo.png)
+
+## Download
+
+**[Download the installer for Windows 10/11 (x64)](https://github.com/SrCortez/mypc-monitor/releases/latest)**
+— no Python or command line needed. Website: [mypcmonitor.pages.dev](https://mypcmonitor.pages.dev)
+
+- LibreHardwareMonitor 0.9.6 is included and configured. On its first run it may ask to
+  install its sensor driver (PawnIO).
+- The installer asks for administrator rights once, to create the scheduled tasks. It shows
+  up in *Installed apps*, and uninstalling removes the tasks (your data stays in
+  `%LOCALAPPDATA%\mypc-monitor`).
+- **The installer is not code-signed**, so SmartScreen will say "Windows protected your PC".
+  Click *More info* → *Run anyway*. Each release publishes the SHA-256 of the file.
+
+| | |
+| --- | --- |
+| ![Hardware tab](docs/screenshots/hardware.png) | ![History tab](docs/screenshots/historico.png) |
+| ![Sessions tab](docs/screenshots/sessoes.png) | ![Programs tab](docs/screenshots/programas.png) |
+| ![Storage summary](docs/screenshots/armazenamento-resumo.png) | ![Space by file type](docs/screenshots/armazenamento-por-tipo.png) |
+
 ## Features
 
 | Tab | What it shows |
@@ -56,7 +77,7 @@ item opens it in Explorer.
   (`python monitor.py instalar-lhm` does the same). Without it, everything else still works
   and sensor fields stay empty.
 
-## Install
+## Install from source
 
 ```powershell
 git clone https://github.com/SrCortez/mypc-monitor.git
@@ -122,6 +143,16 @@ hand-written mocks.
   state transitions.
 - Sensor values are stored as scaled integers; timestamps are `REAL`.
 
+## Building the installer
+
+```powershell
+python -m pip install -r requirements.txt pyinstaller
+powershell -ExecutionPolicy Bypass -File empacotar\construir.ps1
+```
+
+Needs [Inno Setup 6](https://jrsoftware.org/isdl.php). The result is in `dist\`.
+
 ## License
 
-[MIT](LICENSE)
+[MIT](LICENSE). The Windows installer bundles PyQt6 (GPL-3.0), so the binary build is
+distributed under the GPL-3.0; see [third-party notices](empacotar/THIRD-PARTY-NOTICES.txt).

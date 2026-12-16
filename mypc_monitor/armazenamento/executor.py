@@ -12,11 +12,11 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 from mypc_monitor import banco
+from mypc_monitor import congelado
 from mypc_monitor.armazenamento import foto, historico, varredura
 
 LIMIAR_PASTA_HISTORICO = 100 * 1024 * 1024
 DRIVE_FIXED = 3
-MONITOR_PY = Path(__file__).resolve().parents[2] / "monitor.py"
 
 
 def discos_fixos():
@@ -98,7 +98,7 @@ def executar(pedido_id, caminho_db=None, diretorio_fotos=None, discos=None,
 def lancar(pedido_id, caminho_db=None, popen=subprocess.Popen):
     """Mesmo padrao de `importar_srum.lancar`: nao espera, sem janela, herda o
     admin da tarefa agendada."""
-    comando = [sys.executable, str(MONITOR_PY), "varrer-discos", "--pedido", str(pedido_id)]
+    comando = congelado.comando("varrer-discos", "--pedido", str(pedido_id))
     if caminho_db is not None:
         comando += ["--db", str(caminho_db)]
     popen(comando, creationflags=subprocess.CREATE_NO_WINDOW,

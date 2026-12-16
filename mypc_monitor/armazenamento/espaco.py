@@ -19,6 +19,7 @@ import sys
 import time
 from pathlib import Path
 
+from mypc_monitor import congelado
 from mypc_monitor.armazenamento import historico
 
 GB = 1024 ** 3
@@ -38,10 +39,15 @@ def livre(raiz, uso=shutil.disk_usage):
         return None
 
 
-def python_com_console(executavel=sys.executable):
+def python_com_console(executavel=None, achar=None):
     """O `notificar.py` (script de notificacao opcional) faz `sys.stdout.reconfigure(...)` na
     primeira linha e morre sob `pythonw.exe` (stdout None) -- a mesma armadilha
     que o `monitor.py` ja pagou. Chamar sempre com o `python.exe` ao lado."""
+    executavel = executavel if executavel is not None else sys.executable
+    if congelado.ativo():
+        # Empacotado, `sys.executable` e' o proprio programa: o script de
+        # notificacao precisa de um Python instalado. None se nao houver.
+        return (achar or shutil.which)("python")
     pasta, nome = os.path.split(executavel)
     if nome.lower() == "pythonw.exe":
         return os.path.join(pasta, "python.exe")
@@ -53,9 +59,12 @@ def avisar_telegram(script, texto, rodar=subprocess.run):
     caminho = Path(script)
     if not caminho.exists():
         return f"notificar.py não existe em {script}"
+    python = python_com_console()
+    if python is None:
+        return "o script de notificação precisa do Python instalado e no PATH"
     try:
         feito = rodar(
-            [python_com_console(), str(caminho), "aviso", "--canal", "MyPC Monitor", "--texto", texto],
+            [python, str(caminho), "aviso", "--canal", "MyPC Monitor", "--texto", texto],
             cwd=str(caminho.parent), capture_output=True, text=True, timeout=60,
             creationflags=subprocess.CREATE_NO_WINDOW)
     except Exception as erro:

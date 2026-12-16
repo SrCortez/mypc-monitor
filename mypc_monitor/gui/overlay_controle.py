@@ -19,6 +19,7 @@ Tres pecas:
   proprio usuario entra).
 """
 
+import os
 import subprocess
 import sys
 import time
@@ -26,7 +27,7 @@ from pathlib import Path
 
 from PyQt6.QtNetwork import QLocalServer, QLocalSocket
 
-from mypc_monitor import instancia
+from mypc_monitor import congelado, instancia
 from mypc_monitor.gui import overlay_preferencias
 
 NOME_MUTEX = "Local\\MyPCMonitorOverlay"
@@ -54,12 +55,19 @@ def pythonw():
 
 
 def abrir_processo(popen=None):
-    """Abre `pythonw monitor.py overlay`. True se o processo foi criado."""
+    """Abre `pythonw monitor.py overlay` (ou `"MyPC Monitor.exe" overlay`).
+    True se o processo foi criado."""
     popen = popen if popen is not None else subprocess.Popen
+    ambiente = None
+    if congelado.ativo():
+        # O overlay vive mais que esta janela: o bootloader nao pode trata-lo
+        # como subprocesso dela.
+        ambiente = {**os.environ, "PYINSTALLER_RESET_ENVIRONMENT": "1"}
     try:
         popen(
-            [pythonw(), str(RAIZ / "monitor.py"), "overlay"],
-            cwd=str(RAIZ),
+            congelado.comando("overlay", python=pythonw()),
+            cwd=str(congelado.pasta_do_programa()),
+            env=ambiente,
             creationflags=DETACHED_PROCESS | CREATE_NEW_PROCESS_GROUP,
             close_fds=True,
         )

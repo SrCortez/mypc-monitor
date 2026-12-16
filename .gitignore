@@ -11,3 +11,7 @@ local.json
 docs/redesenho/maquetes/dados.js
 docs/redesenho/antes/
 docs/redesenho/depois/
+
+# build do instalador
+build/
+dist/

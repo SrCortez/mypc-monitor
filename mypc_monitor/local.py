@@ -22,8 +22,20 @@ import json
 import os
 from pathlib import Path
 
-ARQUIVO = Path(__file__).resolve().parent.parent / "local.json"
+from mypc_monitor import congelado
+
 PASTA_PADRAO = Path(os.environ.get("LOCALAPPDATA") or (Path.home() / "AppData" / "Local")) / "mypc-monitor"
+
+
+def arquivo_padrao():
+    """Do fonte, ao lado do `monitor.py`. Empacotado, na pasta de dados: a do
+    programa fica em Program Files, onde o usuario nao grava."""
+    if congelado.ativo():
+        return PASTA_PADRAO / "local.json"
+    return Path(__file__).resolve().parent.parent / "local.json"
+
+
+ARQUIVO = arquivo_padrao()
 
 
 def carregar(arquivo=None):

@@ -312,11 +312,25 @@ def cmd_overlay(_args):
 
 
 def cmd_setup(_args):
-    from mypc_monitor import instalacao
+    from mypc_monitor import congelado, instalacao, local
 
-    for nome, ok, detalhe in instalacao.registrar():
-        print(f"[{'ok' if ok else 'FALHOU'}] {nome} -- {detalhe}")
-    return 0
+    resultados = instalacao.registrar()
+    linhas = [f"[{'ok' if ok else 'FALHOU'}] {nome} -- {detalhe}"
+              for nome, ok, detalhe in resultados]
+    for linha in linhas:
+        print(linha)
+    if not congelado.ativo():
+        return 0
+    # Chamado pelo instalador, sem console: o resultado fica num arquivo e o
+    # codigo de saida diz se as tres tarefas foram criadas.
+    try:
+        pasta = local.pasta_dados()
+        pasta.mkdir(parents=True, exist_ok=True)
+        (pasta / "setup.log").write_text("\n".join(linhas) + "\n", encoding="utf-8")
+    except Exception:
+        pass
+    criadas = {nome for nome, ok, _d in resultados if ok}
+    return 0 if set(instalacao.NOMES_TAREFAS) <= criadas else 1
 
 
 def cmd_instalar_lhm(_args):
@@ -440,7 +454,15 @@ def cmd_picos(args):
 
 
 def main(argv=None):
+    from mypc_monitor import congelado
+    from mypc_monitor.versao import VERSAO
+
+    if argv is None:
+        argv = sys.argv[1:]
+    if not argv and congelado.ativo():
+        argv = ["interface"]  # duplo clique no `.exe` abre a janela
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--version", action="version", version=f"MyPC Monitor {VERSAO}")
     sub = parser.add_subparsers(dest="comando", required=True)
 
     p_coletar = sub.add_parser("coletar", help="laco de coleta 24/7")
@@ -492,5 +514,23 @@ def main(argv=None):
     return args.func(args)
 
 
+def _console_de_quem_chamou():
+    """O `.exe` e' sem console. Chamado de um terminal com `diagnostico` e
+    afins, escreve no console de quem chamou; saida redirecionada ja funciona."""
+    if not getattr(sys, "frozen", False) or sys.stdout is not None:
+        return
+    if len(sys.argv) < 2 or sys.argv[1] in ("interface", "overlay", "coletar"):
+        return
+    try:
+        import ctypes
+
+        if ctypes.windll.kernel32.AttachConsole(-1):
+            sys.stdout = open("CONOUT$", "w", encoding="utf-8", errors="replace")
+            sys.stderr = sys.stdout
+    except Exception:
+        pass
+
+
 if __name__ == "__main__":
+    _console_de_quem_chamou()
     sys.exit(main())

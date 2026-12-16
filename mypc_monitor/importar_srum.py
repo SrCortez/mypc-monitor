@@ -15,13 +15,12 @@ import sys
 import time
 from pathlib import Path
 
-from mypc_monitor import banco, srum
+from mypc_monitor import banco, congelado, srum
 from mypc_monitor import local
 
 ORIGEM = r"C:\Windows\System32\sru\SRUDB.dat"
 COPIA_PADRAO = local.pasta_dados() / "srum" / "SRUDB.dat"
 TEMPO_MAXIMO_DA_COPIA_S = 300
-MONITOR_PY = Path(__file__).resolve().parents[1] / "monitor.py"
 
 # Uma importacao leva ~20 s (medido). `rodando` ha mais de 1 h e' processo
 # que morreu sem fechar a linha -- o coletor dispara de novo, e o
@@ -114,7 +113,7 @@ def lancar(caminho_db=None, popen=subprocess.Popen):
     """Dispara `monitor.py importar-srum` e NAO espera. `sys.executable` e' o
     `pythonw.exe` da tarefa agendada, que roda com privilegio mais alto -- o
     processo filho herda, e e' isso que deixa o `esentutl /vss` funcionar."""
-    comando = [sys.executable, str(MONITOR_PY), "importar-srum"]
+    comando = congelado.comando("importar-srum")
     if caminho_db is not None:
         comando += ["--db", str(caminho_db)]
     popen(

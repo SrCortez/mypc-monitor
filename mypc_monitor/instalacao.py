@@ -10,7 +10,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-from mypc_monitor import banco, log as log_coletor, sensores
+from mypc_monitor import banco, congelado, lhm as lhm_mod, log as log_coletor, sensores
 
 NOME_TAREFA_COLETOR = "MyPC Monitor - Coletor"
 NOME_TAREFA_LHM = "MyPC Monitor - LibreHardwareMonitor"
@@ -208,6 +208,9 @@ def achar_lhm(pastas=None):
     ainda dentro da suite de testes.
     """
     pastas = pastas if pastas is not None else _PASTAS_PADRAO
+    if congelado.ativo():
+        # O instalador traz o LHM ao lado do `.exe`: esse vem primeiro.
+        pastas = (congelado.pasta_do_programa(), *pastas)
     for pasta in pastas:
         pasta = Path(pasta)
         candidatos = (
@@ -271,9 +274,14 @@ def registrar(executavel_python=None, raiz=None, executar=None, verificar_elevac
     abrir_banco = abrir_banco if abrir_banco is not None else banco.abrir
     ler_sensores = ler_sensores if ler_sensores is not None else sensores.ler
 
-    executavel_python = executavel_python or sys.executable
-    executavel_python, aviso_console = _executavel_sem_console(executavel_python)
-    raiz = Path(raiz) if raiz is not None else Path(__file__).resolve().parent.parent
+    if congelado.ativo():
+        # O `.exe` ja nao tem console e recebe o subcomando direto.
+        executavel_python, aviso_console, prefixo = sys.executable, None, ""
+    else:
+        executavel_python = executavel_python or sys.executable
+        executavel_python, aviso_console = _executavel_sem_console(executavel_python)
+        raiz = Path(raiz) if raiz is not None else Path(__file__).resolve().parent.parent
+        prefixo = f'"{raiz / "monitor.py"}" '
 
     resultados = []
 
@@ -288,12 +296,12 @@ def registrar(executavel_python=None, raiz=None, executar=None, verificar_elevac
     else:
         resultados.extend(_registrar_tarefa(
             executar, NOME_TAREFA_COLETOR, executavel_python,
-            f'"{raiz / "monitor.py"}" coletar', repetir=True,
+            f"{prefixo}coletar", repetir=True,
         ))
 
         resultados.extend(_registrar_tarefa(
             executar, NOME_TAREFA_OVERLAY, executavel_python,
-            f'"{raiz / "monitor.py"}" overlay',
+            f"{prefixo}overlay",
         ))
 
         lhm = achar_lhm(pastas_lhm)
@@ -303,6 +311,11 @@ def registrar(executavel_python=None, raiz=None, executar=None, verificar_elevac
                 "LibreHardwareMonitor.exe nao encontrado -- instale e rode o setup de novo",
             ))
         else:
+            if congelado.ativo() and lhm.parent.parent == congelado.pasta_do_programa():
+                try:
+                    lhm_mod.configurar(lhm.parent)
+                except Exception as erro:
+                    resultados.append(("LibreHardwareMonitor (configuração)", False, str(erro)))
             resultados.extend(_registrar_tarefa(executar, NOME_TAREFA_LHM, str(lhm), "",
                                                 repetir=True))
 
@@ -480,7 +493,9 @@ def itens_tarefas(tarefas, overlay_ligado=True):
         if nome in TAREFAS_COM_REPETICAO and not tarefa.get("Repete"):
             ajustes.append("sem o gatilho de repetição")
         if ajustes:
-            ajustes.append("rode `python monitor.py setup` como administrador")
+            comando_setup = ('"MyPC Monitor.exe" setup' if congelado.ativo()
+                             else "python monitor.py setup")
+            ajustes.append(f"rode `{comando_setup}` como administrador")
         ok = estado != "Disabled" and not problemas and not ajustes
         itens.append((rotulo, ok, "; ".join(partes + problemas + ajustes)))
     return itens

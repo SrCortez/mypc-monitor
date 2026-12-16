@@ -1,0 +1,39 @@
+MyPC Monitor - third-party notices
+==================================
+
+The MyPC Monitor source code is released under the MIT License:
+https://github.com/SrCortez/mypc-monitor
+
+This Windows build bundles PyQt6, which is licensed under the GNU General
+Public License v3.0. The combined binary distribution (the installer and the
+files it installs, except LibreHardwareMonitor) is therefore provided under the
+terms of the GPL-3.0: https://www.gnu.org/licenses/gpl-3.0.html
+The complete corresponding source code, including the build scripts, is in the
+repository above, at the tag of this release. The sources of the bundled
+libraries are available from their own projects, linked below.
+
+Bundled components
+------------------
+
+Python 3.12               PSF License            https://www.python.org/
+PyQt6 6.7.1               GPL-3.0                https://pypi.org/project/PyQt6/
+Qt 6.7 (PyQt6-Qt6)        LGPL-3.0               https://www.qt.io/
+PyQt6-sip                 BSD-2-Clause           https://pypi.org/project/PyQt6-sip/
+pyqtgraph 0.13.7          MIT                    https://www.pyqtgraph.org/
+NumPy                     BSD-3-Clause and others https://numpy.org/
+psutil                    BSD-3-Clause           https://github.com/giampaolo/psutil
+pywin32                   PSF License            https://github.com/mhammond/pywin32
+dissect.esedb, .cstruct,
+.util (Fox-IT)            Apache-2.0             https://github.com/fox-it/dissect.esedb
+PyInstaller bootloader    GPL-2.0 with bootloader exception
+                                                 https://pyinstaller.org/
+
+Separate program, redistributed unmodified
+------------------------------------------
+
+LibreHardwareMonitor 0.9.6   MPL-2.0
+https://github.com/LibreHardwareMonitor/LibreHardwareMonitor
+Official release archive, verified by SHA-256
+086d9f1b5a99e643edc2cfaaac16051685b551e4c5ac0b32a57c58c0e529c001
+Source code: https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/tree/v0.9.6
+MPL-2.0 text: https://www.mozilla.org/MPL/2.0/
