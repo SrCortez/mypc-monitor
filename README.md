@@ -122,6 +122,10 @@ hand-written mocks.
   state transitions.
 - Sensor values are stored as scaled integers; timestamps are `REAL`.
 
+## Support
+
+This project is free and stays free. If it helped you, a small donation keeps development going: [donate with Pix](https://livepix.gg/srcortez). Pix only works from a Brazilian bank account. Donating unlocks nothing extra.
+
 ## License
 
 [MIT](LICENSE)
