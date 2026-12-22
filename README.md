@@ -152,6 +152,10 @@ powershell -ExecutionPolicy Bypass -File empacotar\construir.ps1
 
 Needs [Inno Setup 6](https://jrsoftware.org/isdl.php). The result is in `dist\`.
 
+## Support
+
+This project is free and stays free. If it helped you, a small donation keeps development going: [donate with Pix](https://livepix.gg/srcortez). Pix only works from a Brazilian bank account. Donating unlocks nothing extra.
+
 ## License
 
 [MIT](LICENSE). The Windows installer bundles PyQt6 (GPL-3.0), so the binary build is
