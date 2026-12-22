@@ -19,8 +19,10 @@ SQLite database. A PyQt6 window reads it.
 
 ## Download
 
-**[Download the installer for Windows 10/11 (x64)](https://github.com/SrCortez/mypc-monitor/releases/latest)**
-— no Python or command line needed. Website: [mypcmonitor.pages.dev](https://mypcmonitor.pages.dev)
+**[Download the installer for Windows 10/11 (x64)](https://mypcmonitor.pages.dev/en/#download)**
+— no Python or command line needed. The link opens the project website, which has the install steps and the
+file checksum. Updating from an older version: [mypcmonitor.pages.dev/en/update/](https://mypcmonitor.pages.dev/en/update/).
+Every version is also on the [releases page](https://github.com/SrCortez/mypc-monitor/releases).
 
 - LibreHardwareMonitor 0.9.6 is included and configured. On its first run it may ask to
   install its sensor driver (PawnIO).

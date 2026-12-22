@@ -1,5 +1,11 @@
 # Mudanças
 
+## Ainda não lançado
+
+- O link de atualização que aparece em Aplicativos instalados passa a abrir a página Atualizar do site do
+  MyPC Monitor, em vez da página do GitHub. Vale a partir do próximo instalador.
+- README: o link de baixar leva ao site do projeto, que tem os passos de instalação e a soma do arquivo.
+
 ## 1.0.0 — 2026-12-16
 
 Primeira versão com instalador para Windows.
