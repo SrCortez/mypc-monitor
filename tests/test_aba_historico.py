@@ -781,3 +781,27 @@ def test_recarregar_no_mesmo_periodo_nao_desfaz_o_arraste(aplicacao):
     aba._plot.setXRange(BASE, BASE + 3600, padding=0)
     aba.atualizar()
     assert aba._plot.getViewBox().viewRange()[0][0] == pytest.approx(BASE, abs=1)
+
+
+def test_eixo_de_data_em_portugues(aplicacao):
+    import datetime
+    aba = AbaHistorico(conexao=None, modelo=ModeloFalso())
+    aba.show()
+    aplicacao.processEvents()
+    eixo = aba._plot.getAxis("bottom")
+    assert isinstance(eixo, historico.EixoData)
+    eixo.setZoomLevelForDensity(2 * 86400 / 1300)  # ~2 dias: rotulo "dia-da-semana dia"
+    # quinta, 17/12/2026 00:00 local; passo de 1 dia -> formato "%a %d"
+    quinta = datetime.datetime(2026, 12, 17).timestamp()
+    textos = eixo.tickStrings([quinta], 1, 86400)
+    assert textos == ["qui 17"]
+    eixo.setZoomLevelForDensity(365 * 86400 / 1300)  # um ano: rotulos de mes
+    meses = eixo.tickStrings([datetime.datetime(2026, 12, 1).timestamp()], 1, 30 * 86400)
+    assert meses == ["dez"]
+
+
+def test_traduz_dias_e_meses():
+    assert historico.traduzir_data("Thu 17") == "qui 17"
+    assert historico.traduzir_data("Sat 19") == "sáb 19"
+    assert historico.traduzir_data("Feb") == "fev"
+    assert historico.traduzir_data("10:00") == "10:00"

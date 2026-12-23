@@ -72,6 +72,27 @@ CONVITE_PROCESSOS = "passe o mouse no gráfico para ver quem estava consumindo"
 SEM_REGISTRO_PROCESSOS = "sem registro de processos neste trecho"
 
 
+# O `DateAxisItem` do pyqtgraph escreve dia da semana e mes pelo `strftime`
+# do processo, que fica em ingles ("Thu 17", "Dec"): achado do dono em
+# 23/12/2026. Traduzir o texto pronto vale em qualquer idioma do Windows.
+_DATA_EM_PORTUGUES = {
+    "Mon": "seg", "Tue": "ter", "Wed": "qua", "Thu": "qui", "Fri": "sex",
+    "Sat": "sáb", "Sun": "dom",
+    "Jan": "jan", "Feb": "fev", "Mar": "mar", "Apr": "abr", "May": "mai",
+    "Jun": "jun", "Jul": "jul", "Aug": "ago", "Sep": "set", "Oct": "out",
+    "Nov": "nov", "Dec": "dez",
+}
+
+
+def traduzir_data(texto):
+    return " ".join(_DATA_EM_PORTUGUES.get(parte, parte) for parte in texto.split(" "))
+
+
+class EixoData(pg.DateAxisItem):
+    def tickStrings(self, values, scale, spacing):
+        return [traduzir_data(t) for t in super().tickStrings(values, scale, spacing)]
+
+
 def indice_mais_proximo(instantes, x):
     """Indice do instante mais proximo de `x`, ou None se a lista e' vazia.
 
@@ -253,7 +274,7 @@ class AbaHistorico(QWidget):
         # as coisas aconteceram. Conferido na tela: era assim nas quatro
         # capturas da primeira rodada.
         self._plot = pg.PlotWidget(
-            axisItems={"bottom": pg.DateAxisItem(orientation="bottom")}
+            axisItems={"bottom": EixoData(orientation="bottom")}
         )
         self._plot.setMouseEnabled(x=True, y=False)
         self._plot.setMenuEnabled(False)
@@ -261,7 +282,7 @@ class AbaHistorico(QWidget):
         self._plot.setLabel("left", "uso %")
         # Temperatura: mesmo eixo do tempo (ligado ao de cima), Y proprio.
         self._plot_temp = pg.PlotWidget(
-            axisItems={"bottom": pg.DateAxisItem(orientation="bottom")}
+            axisItems={"bottom": EixoData(orientation="bottom")}
         )
         self._plot_temp.setMouseEnabled(x=True, y=False)
         self._plot_temp.setMenuEnabled(False)
