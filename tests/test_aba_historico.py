@@ -755,3 +755,29 @@ def test_dica_de_arrastar_so_nos_periodos_longos(aplicacao):
     assert not any(v for r, v in dicas.items() if r not in ("7 dias", "30 dias"))
     assert "arraste" in aba._dica_arrastar.text().lower()
     aba.close()
+
+
+def test_trocar_periodo_reenquadra_mesmo_depois_de_arrastar(aplicacao):
+    # Achado do dono (23/12/2026): arrastado em 7 dias, o grafico de 24 h e o
+    # de 6 h abriam na faixa antiga, vazios, com os dados fora da vista.
+    agora = BASE + 30 * 86400
+    aba = AbaHistorico(conexao=None, modelo=ModeloFalso(), relogio=lambda: agora)
+    aba.show()
+    aplicacao.processEvents()
+    for _rotulo, duracao in PERIODOS:
+        aba._plot.setXRange(BASE, BASE + 3600, padding=0)  # "arrastou"
+        aba.trocar_periodo(duracao)
+        aplicacao.processEvents()
+        inicio, fim = aba._plot.getViewBox().viewRange()[0]
+        assert inicio == pytest.approx(agora - duracao, abs=1)
+        assert fim == pytest.approx(agora, abs=1)
+    aba.close()
+
+
+def test_recarregar_no_mesmo_periodo_nao_desfaz_o_arraste(aplicacao):
+    agora = BASE + 30 * 86400
+    aba = AbaHistorico(conexao=None, modelo=ModeloFalso(), relogio=lambda: agora)
+    aba.trocar_periodo(PERIODOS[2][1])
+    aba._plot.setXRange(BASE, BASE + 3600, padding=0)
+    aba.atualizar()
+    assert aba._plot.getViewBox().viewRange()[0][0] == pytest.approx(BASE, abs=1)

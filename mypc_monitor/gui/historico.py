@@ -346,6 +346,12 @@ class AbaHistorico(QWidget):
                 self._seletor.setCurrentIndex(indice)
                 break
         self.atualizar()
+        # Depois de arrastar o grafico, o pyqtgraph deixa de enquadrar sozinho
+        # e a troca de periodo abria na faixa antiga: em 6 h, a vista de 24 h,
+        # vazia (achado do dono, 23/12/2026). Trocar de periodo mostra a
+        # janela inteira dele; recarregar no mesmo periodo nao mexe na vista.
+        agora = self._agora()
+        self._plot.setXRange(agora - duracao_s, agora, padding=0)
 
     def atualizar(self):
         try:
