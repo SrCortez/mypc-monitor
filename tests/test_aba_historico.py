@@ -740,3 +740,18 @@ def test_cursor_aparece_nos_dois_graficos(aplicacao):
     aba.sair_do_grafico()
     assert not aba._linha_temp.isVisible()
     _destruir(aba)
+
+
+def test_dica_de_arrastar_so_nos_periodos_longos(aplicacao):
+    aba = AbaHistorico(conexao=None, modelo=ModeloFalso())
+    aba.show()
+    aplicacao.processEvents()
+    dicas = {}
+    for rotulo, duracao in PERIODOS:
+        aba.trocar_periodo(duracao)
+        aplicacao.processEvents()
+        dicas[rotulo] = aba._dica_arrastar.isVisible()
+    assert dicas["7 dias"] and dicas["30 dias"]
+    assert not any(v for r, v in dicas.items() if r not in ("7 dias", "30 dias"))
+    assert "arraste" in aba._dica_arrastar.text().lower()
+    aba.close()

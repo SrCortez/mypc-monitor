@@ -321,6 +321,14 @@ class AbaHistorico(QWidget):
         topo.addWidget(QLabel("Período"))
         topo.addWidget(self._seletor)
         topo.addStretch()
+        # 7 e 30 dias: o grafico pode abrir mostrando so' o trecho mais
+        # recente, e o dono achou que o historico tinha sumido (23/12/2026).
+        self._dica_arrastar = QLabel(
+            "Arraste o gráfico para os lados para ver os dias anteriores "
+            "· a roda do mouse aproxima e afasta")
+        self._dica_arrastar.setObjectName("detalhe")
+        self._dica_arrastar.setVisible(False)
+        topo.addWidget(self._dica_arrastar)
 
         raiz = QVBoxLayout(self)
         raiz.addLayout(topo)
@@ -332,6 +340,7 @@ class AbaHistorico(QWidget):
 
     def trocar_periodo(self, duracao_s):
         self.periodo_atual = duracao_s
+        self._dica_arrastar.setVisible(duracao_s >= 7 * 86400)
         for indice in range(self._seletor.count()):
             if self._seletor.itemData(indice) == duracao_s:
                 self._seletor.setCurrentIndex(indice)
