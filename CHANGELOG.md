@@ -1,9 +1,13 @@
 # Mudanças
 
-## Ainda não lançado
+## 1.0.1 — 2026-12-27
 
+- Histórico: trocar de período mostra sempre o período inteiro, mesmo depois de arrastar o gráfico. Antes,
+  o gráfico podia abrir vazio, parado na faixa anterior.
+- Histórico: em 7 e 30 dias, uma dica avisa que dá para arrastar o gráfico e usar a roda do mouse.
+- Histórico: dias da semana e meses do eixo em português.
 - O link de atualização que aparece em Aplicativos instalados passa a abrir a página Atualizar do site do
-  MyPC Monitor, em vez da página do GitHub. Vale a partir do próximo instalador.
+  MyPC Monitor, em vez da página do GitHub.
 - README: o link de baixar leva ao site do projeto, que tem os passos de instalação e a soma do arquivo.
 
 ## 1.0.0 — 2026-12-16
